@@ -1200,17 +1200,17 @@
   based_on: [zcanann/SFA-Decomp, Cassieandstuff/SFA-Decomp]
   wikidata: Q2578717
   added: 2026-11-05
-- repo: xSNAIRZx/star-fox-assault-recomp
-  game: Star Fox Assault
-  platform: gc
-  kind: recomp
-  wikidata: Q2666042
-  added: 2026-11-29
 - repo: Elroy1995/starfox-assault-recomp
   game: "Star Fox: Assault"
   platform: gc
   kind: recomp
   based_on: [encounter/decomp-toolkit]
+  wikidata: Q2666042
+  added: 2026-11-29
+- repo: xSNAIRZx/star-fox-assault-recomp
+  game: "Star Fox: Assault"
+  platform: gc
+  kind: recomp
   wikidata: Q2666042
   added: 2026-11-29
 - repo: gminustwo/red_two
@@ -3413,6 +3413,7 @@
   tool: PSXRecomp
   based_on: [mstan/psxrecomp]
   wikidata: Q858391
+  note: All three PS1 Spyro games, PAL and NTSC.
   added: 2026-11-29
 - repo: SomeoneIsWorking/psx-spyro
   game: Spyro the Dragon
@@ -3933,10 +3934,12 @@
   wikidata: Q3790112
   added: 2026-11-09
 - repo: NfgOdin/Shadow-Hearts-Nocturne
-  game: "Shadow Hearts: Nocturne"
+  game: Shadow Hearts series
   platform: ps2
   kind: recomp
   tool: psxrecomp + ps2-native-recomp
+  wikidata: Q2410495
+  note: "Koudelka and Shadow Hearts (PS1), Shadow Hearts: Covenant and From the New World (PS2)."
   added: 2026-11-29
 - repo: Korvonordico/shadow-of-rome-recompiled
   game: Shadow of Rome
@@ -7654,12 +7657,6 @@
   kind: recomp
   wikidata: Q94671
   added: 2026-11-15
-- repo: FWGS/xash3d-fwgs
-  game: Half-Life
-  platform: pc
-  kind: port
-  wikidata: Q279744
-  added: 2026-11-29
 - repo: evilHazzarD/ReHoMM4
   game: Heroes of Might and Magic IV
   platform: pc
@@ -7834,6 +7831,7 @@
   platform: pc
   kind: recomp
   tool: Recomp-Framework
+  wikidata: Q66770729
   added: 2026-11-29
 - repo: bbelgg/rs-rearmed
   game: Rocksmith 2014
