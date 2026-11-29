@@ -982,3 +982,43 @@
   reason: A general Xbox Series X|S translation layer (Minecraft is its test
     title), not a port of one game or a recompiler.
   date: 2026-11-27
+- repo: lutris/lutris
+  reason: Lutris is a general game launcher and manager desktop client, not a
+    game-specific recompilation or source port.
+  date: 2026-11-29
+- repo: Rangi42/polishedcrystal
+  reason: This is a ROM hack based on a disassembly of Pokémon Crystal, which is
+    explicitly excluded from recomp.party.
+  date: 2026-11-29
+- repo: tonihele/OpenKeeper
+  reason: It is a game engine reimplementation in Java using original assets
+    rather than a static recompilation or decompilation-based source port.
+  date: 2026-11-29
+- repo: stefanhendriks/Dune-II---The-Maker
+  reason: It is a ground-up fan remake rather than a source port or static
+    recompilation.
+  date: 2026-11-29
+- repo: isledecomp/racers
+  reason: This is a matching decompilation project rather than a cross-platform
+    source port or static recompilation.
+  date: 2026-11-29
+- repo: xenosagaport/xenosaga-trilogy-port
+  reason: The repository is primarily a launcher/wrapper with insufficient code
+    footprint (168 kB C) to contain a native PS2 game port.
+  date: 2026-11-29
+- repo: ProjectLeonidaL/leonida
+  reason: The project explicitly states that the game is not playable yet and
+    suffers from severe performance and rendering issues.
+  date: 2026-11-29
+- repo: daniel-madrid-07/NSW-Home
+  reason: It is an emulator frontend/launcher, not a static recompilation or
+    source port of a console game.
+  date: 2026-11-29
+- repo: LuckyHead11/ViceLauncher
+  reason: It is a launcher for third-party GTA VI PC port projects, not a static
+    recompilation, source port, or recompiler toolchain.
+  date: 2026-11-29
+- repo: rogeriojunior31/CerberusLauncher
+  reason: Repo is a game launcher, not a static recompilation, source port, or
+    recompiler toolchain.
+  date: 2026-11-29
