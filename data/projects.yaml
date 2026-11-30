@@ -1159,6 +1159,12 @@
   based_on: [imyourhuckleberryponcho/Pokemon-XD-Decomp]
   wikidata: Q2088354
   added: 2026-11-13
+- repo: st4rwhx/Resident-Evil-4-Native-Port
+  game: Resident Evil 4
+  platform: gc
+  kind: port
+  wikidata: Q275950
+  added: 2026-11-30
 - repo: josiahg2502-glitch/Scooby-Doo-Refrightened
   game: Scooby-Doo! Night of 100 Frights
   platform: gc
@@ -1782,6 +1788,12 @@
   based_on: [SMM2Recomp, LASRecomp]
   wikidata: Q28321447
   added: 2026-11-11
+- repo: sumeriangod/mpsrecomp
+  game: Mario Party Superstars
+  platform: switch
+  kind: port
+  wikidata: Q107250201
+  added: 2026-11-30
 - repo: MTG9T4/strikers-recomp
   game: "Mario Strikers: Battle League"
   platform: switch
@@ -1887,6 +1899,12 @@
   based_on: [BelmanteGu/SuperMarioWonderRecomp]
   wikidata: Q63385672
   added: 2026-10-31
+- repo: TheDemandingNinja/Pluckomp
+  game: Pikmin 4
+  platform: switch
+  kind: recomp
+  wikidata: Q113956704
+  added: 2026-11-30
 - repo: u2-bot/uDPRE
   game: Pokémon Brilliant Diamond
   platform: switch
@@ -1963,6 +1981,13 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
+- repo: CyriacFR/Kalamar
+  game: Splatoon 3
+  platform: switch
+  kind: recomp
+  tool: totk-pc-recomp
+  wikidata: Q105552720
+  added: 2026-11-30
 - repo: xtamqispeak/KirbyRecomp
   game: Super Kirby Clash
   platform: switch
@@ -3670,6 +3695,12 @@
   kind: recomp
   wikidata: Q2735354
   added: 2026-11-09
+- repo: LegendarySavageGamer/ClockTower3Recompiled
+  game: Clock Tower 3
+  platform: ps2
+  kind: recomp
+  wikidata: Q2666295
+  added: 2026-11-30
 - repo: denzi-gh/crashwoc-nuworld
   game: "Crash Bandicoot: The Wrath of Cortex"
   platform: ps2
@@ -3698,6 +3729,13 @@
   based_on: [Smartkin/twinsanity-reversed]
   wikidata: Q1257775
   added: 2026-11-01
+- repo: TheBozos/DC_Recomp
+  game: Dark Cloud
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q1166169
+  added: 2026-11-30
 - repo: Red-tv141/DC2-PS2RECOMP
   game: Dark Cloud 2
   platform: ps2
@@ -3737,6 +3775,14 @@
   kind: recomp
   wikidata: Q3038896
   added: 2026-11-14
+- repo: Berry-Wilson/Drakengard-PC
+  game: Drakengard
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  based_on: [ran-j/PS2Recomp]
+  wikidata: Q1255566
+  added: 2026-11-30
 - repo: Mikompilation/MikuPan
   game: Fatal Frame
   platform: ps2
@@ -4261,6 +4307,14 @@
   kind: recomp
   wikidata: Q24300
   added: 2026-11-13
+- repo: ThiagoFraga761/infamous2-pc
+  game: inFAMOUS 2
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q24300
+  added: 2026-11-30
 - repo: undecuple/project-pyrrhus
   game: Killzone 2
   platform: ps3
@@ -4664,6 +4718,13 @@
   kind: port
   wikidata: Q126199700
   added: 2026-11-14
+- repo: KakaoXI/PlayroomNative
+  game: Astro's Playroom
+  platform: ps5
+  kind: port
+  tool: AnyKyty
+  wikidata: Q96240949
+  added: 2026-11-30
 - repo: SulphurS16/Regaliant
   game: Demon's Souls (2020)
   platform: ps5
@@ -4816,6 +4877,16 @@
   based_on: [luisxl15/vitaRT, luisxl15/GOD-OF-WAR-HD-COLLECTION]
   wikidata: Q5576061
   added: 2026-11-18
+- repo: luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT
+  game: God of War HD Collection
+  platform: vita
+  kind: port
+  added: 2026-11-30
+- repo: vita-recomps/utakata
+  game: "Shinobido 2: Revenge of Zen"
+  platform: vita
+  kind: recomp
+  added: 2026-11-30
 - repo: vita-recomps/ss-delta
   game: Soul Sacrifice Delta
   platform: vita
@@ -5270,6 +5341,11 @@
   tool: XboxXBERecomp
   wikidata: Q3179893
   added: 2026-11-15
+- repo: dalves408/mvsc2-recomp
+  game: Marvel vs. Capcom 2
+  platform: xbox
+  kind: recomp
+  added: 2026-11-30
 - repo: LegendaryXP/Mechassault2-recomp
   game: "MechAssault 2: Lone Wolf"
   platform: xbox
@@ -5884,6 +5960,14 @@
   tool: ReXGlue
   wikidata: Q4926943
   added: 2026-11-27
+- repo: nacholuver1/Blitz-TheLeague-II-Recomp
+  game: "Blitz: The League II"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  based_on: [nacholuver1/Blitz-TheLeague-Recomp]
+  wikidata: Q4926941
+  added: 2026-11-30
 - repo: zolaware/reblue
   game: Blue Dragon
   platform: x360
@@ -6111,6 +6195,13 @@
   tool: ReXGlue
   wikidata: Q244030
   added: 2026-11-12
+- repo: BanhMi93P/dmc_devil-nx
+  game: "DmC: Devil May Cry"
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  wikidata: Q1826997
+  added: 2026-11-30
 - repo: eandis/SDOJ-Recomp
   game: DoDonPachi Saidaioujou
   platform: x360
@@ -6875,6 +6966,12 @@
   tool: ReXGlue
   wikidata: Q379128
   added: 2026-11-03
+- repo: retrogameworld/ForgottenSandsRecomp-Android
+  game: "Prince of Persia: The Forgotten Sands"
+  platform: x360
+  kind: recomp
+  wikidata: Q917588
+  added: 2026-11-30
 - repo: beatrixzy/PGR4-Recomp
   game: Project Gotham Racing 4
   platform: x360
@@ -7644,6 +7741,13 @@
   tool: winrecomp
   wikidata: Q94460
   added: 2026-11-27
+- repo: almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android
+  game: Grand Theft Auto 2
+  platform: pc
+  kind: port
+  based_on: [almost-drowned-rat/Grand-Theft-Auto-2-Recompiled]
+  wikidata: Q94460
+  added: 2026-11-30
 - repo: Awis13/liberty-pro-max
   game: Grand Theft Auto IV
   platform: pc
@@ -7875,6 +7979,12 @@
   wikidata: Q579708
   note: Decompilation of the Retro Engine v3 mobile/PC release.
   added: 2026-10-28
+- repo: Player124413/Sonic-Generations-recomp-android-and-pc-edition
+  game: Sonic Generations
+  platform: pc
+  kind: recomp
+  tool: rexauto
+  added: 2026-11-30
 - repo: jnmartin84/sonic-r
   game: Sonic R
   platform: pc
@@ -8472,6 +8582,12 @@
   platform: n64
   kind: tool
   added: 2026-11-16
+- repo: macielrecomp/triunit-recomp
+  game: triunit-recomp
+  platform: arcade
+  kind: tool
+  tool: TriUnit Recomp
+  added: 2026-11-30
 - repo: PabloVSouza/typex2-recomp
   game: typex2-recomp
   platform: arcade

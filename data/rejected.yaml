@@ -1023,6 +1023,18 @@
     recompiler toolchain.
   date: 2026-11-29
 - repo: FWGS/xash3d-fwgs
-  reason: A GoldSrc-compatible engine written from scratch, like OpenKeeper; not
-    a port built from the game's code or a recompilation.
+  reason: A GoldSrc-compatible engine written from scratch, like OpenKeeper; not a
+    port built from the game's code or a recompilation.
   date: 2026-11-29
+- repo: Balemuni/pulse-of-time
+  reason: Provides haptic support for an emulator, not a playable recompilation or
+    a recompiler toolchain.
+  date: 2026-11-30
+- repo: irori-app/irori
+  reason: It's a generic game launcher, not a game-specific recompilation, port,
+    or tool.
+  date: 2026-11-30
+- repo: Matt-Wood-23/mh3u-revival
+  reason: The repo provides a Cemu-based launcher/emulator bundle for online play,
+    not a static recompilation or source port of the game.
+  date: 2026-11-30
