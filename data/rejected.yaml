@@ -1038,3 +1038,11 @@
   reason: The repo provides a Cemu-based launcher/emulator bundle for online play,
     not a static recompilation or source port of the game.
   date: 2026-11-30
+- repo: KakaoXI/PlayroomNative
+  reason: A thin launcher/wrapper around the third-party AnyKyty/Kyty PS5 emulator,
+    not an original static recompilation or source port.
+  date: 2026-11-30
+- repo: Decomp-And-Recomp/Call-Of-Mini-Squad
+  reason: A Unity fan game distributed via itch.io, not a static recompilation or
+    source port of a specific game.
+  date: 2026-11-30
