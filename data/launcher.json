@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:22:14.869Z",
+ "generatedAt": "2026-12-01T02:18:32.942Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -722,7 +722,7 @@
   "d4rksp4rt4n/HMBTN-ReFarmed": {
    "id": "hmbtn-refarmed",
    "easy": false,
-   "own": false
+   "own": true
   },
   "DahSidiAbdallah/ConkerBFDReloaded": {
    "id": "conkerbfdreloaded",
@@ -1580,7 +1580,7 @@
   "Hero88go/melee-unlocked": {
    "id": "melee-unlocked",
    "easy": true,
-   "own": false,
+   "own": true,
    "since": "2026-10-31"
   },
   "Heromachine/Breakdown-Recompilation": {
@@ -1985,7 +1985,7 @@
   "junminlee2004/GR2port": {
    "id": "gr2port",
    "easy": true,
-   "own": false,
+   "own": true,
    "since": "2026-11-15"
   },
   "K0NL/B2recomp": {
@@ -2865,7 +2865,7 @@
   "n64hub/rayman-2-recomp": {
    "id": "rayman-2-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "n64hub/rush-2049-recomp": {
    "id": "rush-2049-recomp",
@@ -3473,6 +3473,12 @@
    "easy": true,
    "own": false,
    "since": "2026-11-02"
+  },
+  "readmet3xt-lab/foxhound": {
+   "id": "foxhound",
+   "easy": true,
+   "own": false,
+   "since": "2026-11-30"
   },
   "recomp-code/street-recomp-v3": {
    "id": "street-recomp-v3",
@@ -4367,7 +4373,7 @@
   "TheBozos/TMB_Recomp": {
    "id": "tmb-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "thebradshaw/1080-Snowboarding-decomp": {
    "id": "1080-snowboarding-decomp",
@@ -4767,8 +4773,9 @@
   },
   "Wndwsqrrl/3on3NHL-recomp": {
    "id": "3on3nhl-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-01"
   },
   "woodys-workshop/SpaceRanger": {
    "id": "spaceranger",
