@@ -1090,3 +1090,19 @@
   reason: The project is a work-in-progress port that does not currently run the
     game, so it does not meet the add criteria for a playable release.
   date: 2026-12-02
+- repo: keklick1337/silent-hill-pc
+  reason: From-scratch engine that holds no code of the original game; a
+    reimplementation using the decomp only as reference, not a recomp or port.
+  date: 2026-12-02
+- repo: j0braun/overbright
+  reason: From-scratch reimplementation in Rust/wgpu, not a static recompilation
+    or decomp-based source port.
+  date: 2026-12-02
+- repo: BytesNRust/spirited-drive
+  reason: From-scratch open-source engine written again in C by its own account;
+    not a recompilation or decomp-based source port.
+  date: 2026-12-02
+- repo: bc160201983/Captain-America-Super-Soldier-PC
+  reason: Work in progress that crashes entering story mode; no playable build,
+    only a build harness. Not playable yet.
+  date: 2026-12-02

@@ -2723,9 +2723,10 @@
   wikidata: Q520192
   added: 2026-11-27
 - repo: official-kryo-to/ctw-native
-  game: "GTA: Chinatown Wars"
+  game: "Grand Theft Auto: Chinatown Wars"
   platform: nds
   kind: port
+  wikidata: Q94871
   added: 2026-12-02
 - repo: matheus2x/ie3ogre-nds-recomp
   game: "Inazuma Eleven 3: Sekai heno Chousen!! The Ogre"
@@ -3291,7 +3292,7 @@
 - repo: rash-pro/lionheart
   game: Final Fantasy VIII
   platform: ps1
-  kind: port
+  kind: recomp
   tool: lionheart-gen
   wikidata: Q245006
   added: 2026-12-02
@@ -3544,13 +3545,6 @@
   based_on: [psxrecomp/psxrecomp]
   wikidata: Q6150799
   added: 2026-11-01
-- repo: keklick1337/silent-hill-pc
-  game: Silent Hill
-  platform: ps1
-  kind: port
-  based_on: [shdecompilations/silent-hill-decomp]
-  wikidata: Q753164
-  added: 2026-12-02
 - repo: SlickAmogus/silent-hill-decomp
   game: Silent Hill
   platform: ps1
@@ -4038,6 +4032,7 @@
   platform: ps2
   kind: port
   based_on: [Voicedrew11/kfiv-decomp]
+  wikidata: Q6410942
   added: 2026-12-02
 - repo: BioRhythmicStudios/Maximo-GTG
   game: "Maximo: Ghosts to Glory"
@@ -4068,7 +4063,7 @@
 - repo: ZloiKILLER/nfshp2-port-win
   game: "Need for Speed: Hot Pursuit 2"
   platform: ps2
-  kind: port
+  kind: recomp
   wikidata: Q866397
   added: 2026-12-02
 - repo: jjmhalew/RampageRE
@@ -6054,7 +6049,7 @@
 - repo: PepperBelly01/GR2-XBERecomp
   game: Tom Clancy's Ghost Recon 2
   platform: xbox
-  kind: port
+  kind: recomp
   tool: Xbox XBE Recomp
   based_on: [TGP482/XboxXBE-Recomp]
   wikidata: Q1826891
@@ -6373,14 +6368,6 @@
   tool: XenonRecomp
   wikidata: Q207797
   added: 2026-12-02
-- repo: bc160201983/Captain-America-Super-Soldier-PC
-  game: "Captain America: Super Soldier"
-  platform: x360
-  kind: recomp
-  tool: ReXGlue
-  based_on: [m1ndcrap/Captain-America-Super-Soldier-Recompiled]
-  wikidata: Q796139
-  added: 2026-12-02
 - repo: Wrexxial/HarmonyRecomp
   game: "Castlevania: Harmony of Despair"
   platform: x360
@@ -6631,7 +6618,7 @@
 - repo: hardsilinder/FableDroid
   game: Fable II
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   based_on: [himdo/Fable-2-Recomp]
   wikidata: Q984024
@@ -7905,6 +7892,13 @@
   kind: port
   tool: ReXGlue
   added: 2026-11-15
+- repo: CrownParkComputing/Xbox360-Native-Ports
+  game: Xbox 360 native recompilations
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  note: "Burnout Revenge, Ridge Racer Unbounded, Midnight Club: Los Angeles, Split/Second, Banjo-Kazooie, Banjo-Tooie, Geometry Wars 1–3, Rez HD, SoulCalibur II HD, After Burner Climax, Hydro Thunder Hurricane, Space Giraffe, OutRun Online Arcade and Daytona USA, each behind the shared rexmenu launcher."
+  added: 2026-12-02
 
 # --- Xbox Series X|S -------------------------------------------------------------
 - repo: readmet3xt-lab/foxhound
@@ -8216,12 +8210,6 @@
   based_on: [motor-dev/nfs-recompiled]
   wikidata: Q1139007
   added: 2026-11-01
-- repo: BytesNRust/spirited-drive
-  game: Need for Speed Special Edition
-  platform: pc
-  kind: port
-  wikidata: Q120835702
-  added: 2026-12-02
 - repo: codepdbh/nfsu1-recompiled
   game: Need for Speed Underground
   platform: pc
@@ -8229,12 +8217,6 @@
   based_on: [codepdbh/nfsu2-recompiled]
   wikidata: Q247210
   added: 2026-10-31
-- repo: j0braun/overbright
-  game: Need for Speed Underground 2
-  platform: pc
-  kind: port
-  wikidata: Q726190
-  added: 2026-12-02
 - repo: elforeign/nfs-carbon-mac
   game: "Need for Speed: Carbon"
   platform: pc
@@ -8789,6 +8771,7 @@
   game: The Simpsons Arcade Game
   platform: arcade
   kind: port
+  wikidata: Q1707018
   added: 2026-12-02
 - repo: spita90/konami-viper-recomp
   game: Thrill Drive 2 & GTI Club 2
