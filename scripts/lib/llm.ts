@@ -5,10 +5,11 @@
  * Every provider below exposes /chat/completions with the same request shape and has a free tier.
  * Providers whose key is not set are skipped. Requests are paced per provider; a per-minute 429 moves
  * the provider to the back of the queue (the next one answers right away), a daily-quota 429 or repeated
- * 429s drop it for the rest of the run.
+ * 429s drop it for the rest of the run, and so do 401/403 (bad key, plan ended) and three failures in a
+ * row (timeouts, 5xx), so a dead provider costs one log line instead of one per repo.
  * Order matters: earlier providers gave better classifications in testing (2026-10-28). Command Code's
- * free Beam leads since 2026-11-03: on 25 listed + 25 rejected repos it answered all, rejected 84 %
- * (Groq 68 %), got every platform and 92 % of kinds right, in 2.3 s per repo.
+ * free Beam led from 2026-11-03 until its free tier ended (403, early December 2026); Command Code now
+ * runs only when COMMAND_CODE_MODEL names one of its models (e.g. a free one like Flint or Glyph Cluster).
  * With no keys at all, `chatJSON` returns null and callers fall back to heuristics.
  */
 import type { z } from "zod";
@@ -26,11 +27,11 @@ function providers(): Provider[] {
       name: "commandcode",
       minGapMs: 500,
       url: "https://api.commandcode.ai/provider/v1/chat/completions",
-      // Pro plan's free models: Beam has no daily cap ("free while capacity lasts"); Glyph Cluster
-      // (1000 requests a day) is the alternative but doesn't take JSON mode. Paid models draw on plan credits.
-      model: env.COMMAND_CODE_MODEL ?? "reflection/beam:free",
-      key: env.COMMAND_CODE_API_KEY,
-      extra: (env.COMMAND_CODE_MODEL ?? "reflection/beam:free").startsWith("reflection/") ? { response_format: { type: "json_object" } } : undefined,
+      // The free Beam tier ended in December 2026, so there is no default model: set COMMAND_CODE_MODEL to
+      // use it. Glyph Cluster (free, 1000 requests a day) doesn't take JSON mode; paid models draw on credits.
+      model: env.COMMAND_CODE_MODEL ?? "",
+      key: env.COMMAND_CODE_MODEL ? env.COMMAND_CODE_API_KEY : undefined,
+      extra: env.COMMAND_CODE_MODEL?.startsWith("reflection/") ? { response_format: { type: "json_object" } } : undefined,
     },
     {
       name: "gemini",
@@ -87,6 +88,9 @@ export function llmAvailable(): boolean {
 
 /** Providers that ran out of quota (or kept failing) are skipped for the rest of the run. */
 const exhausted = new Set<string>();
+/** Failures in a row per provider (timeouts, 5xx, bad replies); a success resets it. */
+const strikes = new Map<string, number>();
+const MAX_STRIKES = 3;
 const lastCall = new Map<string, number>();
 /** Provider names in the order they are asked; a rate-limited one moves to the back until it has cooled down. */
 const queue: string[] = [];
@@ -162,6 +166,12 @@ export async function chatJSON<T>(
         console.warn(`  [llm] ${p.name}: rate limited for ${Math.ceil(secs ?? 20)} s, moved to the back of the queue`);
         continue;
       }
+      if (res.status === 401 || res.status === 403) {
+        // Bad key or a plan that ended: it won't answer later in this run either.
+        exhausted.add(p.name);
+        console.warn(`  [llm] ${p.name}: HTTP ${res.status}, skipping for this run: ${(await res.text()).trim().slice(0, 160)}`);
+        continue;
+      }
       if (res.status >= 500) throw new Error(`HTTP ${res.status}`); // overloaded: try the next provider
       if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
       // Some gateways pass raw control characters through inside strings, which JSON.parse rejects.
@@ -169,10 +179,16 @@ export async function chatJSON<T>(
       const body = JSON.parse(raw) as { choices?: { message?: { content?: string } }[] };
       const parsed = schema.safeParse(extractJSON(body.choices?.[0]?.message?.content ?? ""));
       if (!parsed.success) throw new Error(`reply failed validation: ${parsed.error.issues[0]?.message}`);
+      strikes.delete(p.name);
       return { data: parsed.data, provider: `${p.name}/${p.model}` };
     } catch (err) {
-      console.warn(`  [llm] ${p.name}: ${(err as Error).message}`);
       failed.add(p.name);
+      const n = (strikes.get(p.name) ?? 0) + 1;
+      strikes.set(p.name, n);
+      if (n >= MAX_STRIKES) {
+        exhausted.add(p.name);
+        console.warn(`  [llm] ${p.name}: ${(err as Error).message} (${n} failures in a row, skipping for this run)`);
+      } else console.warn(`  [llm] ${p.name}: ${(err as Error).message}`);
     }
   }
 }

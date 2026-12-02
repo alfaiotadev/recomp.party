@@ -36,6 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DISCOVER_DAYS: ${{ inputs.days || '30' }}
           COMMAND_CODE_API_KEY: ${{ secrets.COMMAND_CODE_API_KEY }}
+          COMMAND_CODE_MODEL: ${{ vars.COMMAND_CODE_MODEL }}
           DO_NOT_TRACK: "1" # Command Code: no telemetry
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           KAGI_API_KEY: ${{ secrets.KAGI_API_KEY }}
