@@ -1039,10 +1039,30 @@
     not a static recompilation or source port of the game.
   date: 2026-11-30
 - repo: KakaoXI/PlayroomNative
-  reason: A thin launcher/wrapper around the third-party AnyKyty/Kyty PS5 emulator,
-    not an original static recompilation or source port.
+  reason: A thin launcher/wrapper around the third-party AnyKyty/Kyty PS5
+    emulator, not an original static recompilation or source port.
   date: 2026-11-30
 - repo: Decomp-And-Recomp/Call-Of-Mini-Squad
   reason: A Unity fan game distributed via itch.io, not a static recompilation or
     source port of a specific game.
   date: 2026-11-30
+- repo: jsgroth/jgenesis
+  reason: It is a multi-console emulator, not a static recompilation or
+    game-specific source port.
+  date: 2026-12-02
+- repo: nexus382/Hollycast
+  reason: It is a general Sega Dreamcast/NAOMI emulator based on Flycast, not a
+    game-specific static recompilation or source port.
+  date: 2026-12-02
+- repo: atxoxx/GameIndex
+  reason: The repository is a PC game library manager, not a playable
+    recompilation, source port, or tool for such projects.
+  date: 2026-12-02
+- repo: Ajustor/dq9Recomp-releases
+  reason: A releases-only mirror of a private Dragon Quest IX recompilation; no
+    source code to check.
+  date: 2026-12-02
+- repo: starlyner-boop/GB-Solo-Legacy
+  reason: Its only release is a source zip from a two-week-old account; no build
+    to download and run.
+  date: 2026-12-02
