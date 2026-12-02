@@ -1066,3 +1066,43 @@
   reason: Its only release is a source zip from a two-week-old account; no build
     to download and run.
   date: 2026-12-02
+- repo: omarma/tekken3-expanded
+  reason: This repository is a mod/expansion that requires the base
+    Tekken3Recompilation and does not provide a standalone playable
+    recompilation.
+  date: 2026-12-02
+- repo: bymsec/victory-rx580
+  reason: Launcher for GTA VI, not a static recompilation or source port;
+    classified as launcher, which is reject.
+  date: 2026-12-02
+- repo: Laeresh/CSVM
+  reason: Fan remake engine using original game files, not a static recompilation
+    or source port.
+  date: 2026-12-02
+- repo: ggMartinez/CastlevaniaLOI-PC
+  reason: Game is not playable; early work in progress crashes after intro.
+  date: 2026-12-02
+- repo: MarcPique/mario-kart-wii-pc-builder
+  reason: Repository is a launcher/builder that creates a Windows EXE from a
+    user's Wii disc; not a static recompilation or source port.
+  date: 2026-12-02
+- repo: thegh0sts/Deadpool-PS4-PORT
+  reason: The project is a work-in-progress port that does not currently run the
+    game, so it does not meet the add criteria for a playable release.
+  date: 2026-12-02
+- repo: keklick1337/silent-hill-pc
+  reason: From-scratch engine that holds no code of the original game; a
+    reimplementation using the decomp only as reference, not a recomp or port.
+  date: 2026-12-02
+- repo: j0braun/overbright
+  reason: From-scratch reimplementation in Rust/wgpu, not a static recompilation
+    or decomp-based source port.
+  date: 2026-12-02
+- repo: BytesNRust/spirited-drive
+  reason: From-scratch open-source engine written again in C by its own account;
+    not a recompilation or decomp-based source port.
+  date: 2026-12-02
+- repo: bc160201983/Captain-America-Super-Soldier-PC
+  reason: Work in progress that crashes entering story mode; no playable build,
+    only a build harness. Not playable yet.
+  date: 2026-12-02
