@@ -9,7 +9,11 @@
  * row (timeouts, 5xx), so a dead provider costs one log line instead of one per repo.
  * Order matters: earlier providers gave better classifications in testing (2026-10-28). Command Code's
  * free Beam led from 2026-11-03 until its free tier ended (403, early December 2026); Command Code now
- * runs only when COMMAND_CODE_MODEL names one of its models (e.g. a free one like Flint or Glyph Cluster).
+ * runs only when COMMAND_CODE_MODEL names one of its models. The repo variable is set to Glyph Cluster
+ * (stealth/glyph-cluster:free) after a 2026-12-02 run of the discovery prompt on 25 listed + 25 rejected
+ * repos: of those it answered (42/50, the rest upstream 429s) it rejected 84 % of the rejected ones and
+ * added 87 % of the listed, in 4.3 s; Nemotron answered all but rejected only 72 % (7 false adds), in
+ * 10.7 s; Flint was as selective but took 31 s and timed out on 14.
  * With no keys at all, `chatJSON` returns null and callers fall back to heuristics.
  */
 import type { z } from "zod";
