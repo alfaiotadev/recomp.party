@@ -1067,6 +1067,12 @@
   tool: DolRecomp
   wikidata: Q1258080
   added: 2026-11-01
+- repo: haegemonia76/fepor-recomp
+  game: "Fire Emblem: Path of Radiance"
+  platform: gc
+  kind: recomp
+  wikidata: Q2463814
+  added: 2026-12-02
 - repo: sabishii-bit/Gauntlet-Dark-Legacy-PC-Port
   game: "Gauntlet: Dark Legacy"
   platform: gc
@@ -1432,6 +1438,12 @@
   tool: WiiCompiled
   wikidata: Q66770124
   added: 2026-11-23
+- repo: darkuni/resident-evil-darkside-chronicles-recomp
+  game: "Resident Evil: The Darkside Chronicles"
+  platform: wii
+  kind: recomp
+  wikidata: Q1152909
+  added: 2026-12-02
 - repo: solleo95/reuc-recomp
   game: "Resident Evil: The Umbrella Chronicles"
   platform: wii
@@ -1628,6 +1640,12 @@
   based_on: [BelmanteGu/SuperMarioWonderRecomp]
   wikidata: Q64566657
   added: 2026-10-30
+- repo: Nycolazs/ProjectDodo
+  game: "Animal Crossing: New Horizons"
+  platform: switch
+  kind: recomp
+  wikidata: Q64566657
+  added: 2026-12-02
 - repo: VirtuaQuest/Arms-Rearmed
   game: ARMS
   platform: switch
@@ -2654,6 +2672,13 @@
   platform: nds
   kind: recomp
   added: 2026-11-05
+- repo: sonofskywalker3/khdays-358-android
+  game: Kingdom Hearts 358/2 Days
+  platform: nds
+  kind: port
+  based_on: [Yokimitsuro/khdays-port, Yokimitsuro/khdays-decomp]
+  wikidata: Q938641
+  added: 2026-12-02
 - repo: Yokimitsuro/khdays-port
   game: Kingdom Hearts 358/2 Days
   platform: nds
@@ -4502,6 +4527,20 @@
   based_on: [T3CHNOLOG1C/SacredFire]
   wikidata: Q42568165
   added: 2026-10-28
+- repo: ps4star/AlbaRecomp
+  game: FINAL FANTASY XIII-2
+  platform: ps4
+  kind: port
+  tool: XRC
+  wikidata: Q1416043
+  added: 2026-12-02
+- repo: saulob/god-of-war-sons-of-sparta-pc
+  game: "God of War: Sons of Sparta"
+  platform: ps4
+  kind: port
+  based_on: [shadps4-emu/shadPS4]
+  wikidata: Q138241917
+  added: 2026-12-02
 - repo: gminustwo/minustwo
   game: Godzilla
   platform: ps4
@@ -4772,6 +4811,13 @@
   tool: PSPRecomp
   wikidata: Q94778
   added: 2026-10-28
+- repo: Khagatai/Lord-of-Apocalypse-Recompiled
+  game: Lord of Apocalypse
+  platform: psp
+  kind: recomp
+  tool: Nakagawa Recomp
+  wikidata: Q11350994
+  added: 2026-12-02
 - repo: Tzeentchnet/MetalGearAcid2-Recomp
   game: Metal Gear Acid 2
   platform: psp
@@ -4953,6 +4999,19 @@
   tool: XboxXBE-Recomp
   wikidata: Q2308021
   added: 2026-11-24
+- repo: PepperBelly01/AARoaS-XBERecomp
+  game: "America's Army: Rise of a Soldier"
+  platform: xbox
+  kind: port
+  tool: Xbox XBE Recomp
+  wikidata: Q4742500
+  added: 2026-12-02
+- repo: apexJCL/automodellista-recomp
+  game: Auto Modellista
+  platform: xbox
+  kind: recomp
+  wikidata: Q2713879
+  added: 2026-12-02
 - repo: christiansmmc/BatmanBeginsRecomp
   game: Batman Begins
   platform: xbox
@@ -5057,6 +5116,13 @@
   kind: recomp
   wikidata: Q2079604
   added: 2026-10-28
+- repo: jbond2003/COD2-BRO-XBERecomp
+  game: "Call of Duty 2: Big Red One"
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  wikidata: Q784143
+  added: 2026-12-02
 - repo: SmokeDoggy044/CoD2-BRO-Native-Loader
   game: "Call of Duty 2: Big Red One"
   platform: xbox
@@ -5809,6 +5875,12 @@
   tool: XboxXBERecomp
   wikidata: Q2057596
   added: 2026-11-03
+- repo: devall96/Unchained
+  game: Whiplash
+  platform: xbox
+  kind: recomp
+  wikidata: Q7993709
+  added: 2026-12-02
 - repo: GTTeancum/XML1-recomp
   game: X-Men Legends
   platform: xbox
@@ -6008,6 +6080,13 @@
   tool: XenonRecomp
   wikidata: Q76255
   added: 2026-11-27
+- repo: yassinsolim/aw-nx
+  game: "Call of Duty: Advanced Warfare"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q16743064
+  added: 2026-12-02
 - repo: yassinsolim/aw-recomp
   game: "Call of Duty: Advanced Warfare"
   platform: x360
@@ -6944,6 +7023,13 @@
   based_on: [rexglue/rexglue-sdk]
   wikidata: Q524661
   added: 2026-10-31
+- repo: PDZRestored/PerfectDarkZeroRestored
+  game: Perfect Dark Zero
+  platform: x360
+  kind: recomp
+  based_on: [nikolaygorb/PerfectDarkZeroRecomp]
+  wikidata: Q524661
+  added: 2026-12-02
 - repo: TekRantGaming/king-kong-recompiled
   game: Peter Jackson's King Kong
   platform: x360
@@ -6964,6 +7050,12 @@
   tool: ReXGlue
   wikidata: Q379128
   added: 2026-11-03
+- repo: retrogameworld/ForgottenSandsRecomp
+  game: "Prince of Persia: The Forgotten Sands"
+  platform: x360
+  kind: recomp
+  wikidata: Q917588
+  added: 2026-12-02
 - repo: retrogameworld/ForgottenSandsRecomp-Android
   game: "Prince of Persia: The Forgotten Sands"
   platform: x360
@@ -7162,6 +7254,14 @@
   based_on: [hedge-dev/XenonRecomp]
   wikidata: Q2072189
   added: 2026-10-31
+- repo: ZinexDa/sonic-the-fighters-recomp
+  game: Sonic the Fighters
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  based_on: [player124413/fightersrecomp]
+  wikidata: Q2270653
+  added: 2026-12-02
 - repo: SansNope/MarathonRecomp-Android
   game: Sonic the Hedgehog (2006)
   platform: x360
@@ -8008,6 +8108,12 @@
   kind: recomp
   wikidata: Q121008904
   added: 2026-11-18
+- repo: kingpinzero/SSF2T-DOS-Edition-Remastered
+  game: Super Street Fighter II Turbo
+  platform: pc
+  kind: port
+  wikidata: Q1909895
+  added: 2026-12-02
 - repo: Buyukcaglar/synd
   game: Syndicate Plus
   platform: pc
@@ -8317,6 +8423,12 @@
   based_on: [gibletto/sfIII2-cps3-decomp]
   wikidata: Q3500246
   added: 2026-11-21
+- repo: gibletto/sfIII-cps3-port
+  game: "Street Fighter III: New Generation"
+  platform: arcade
+  kind: port
+  based_on: [gibletto/sfIII-cps3-decomp]
+  added: 2026-12-02
 - repo: gibletto/sfiii3-cps3-port
   game: "Street Fighter III: Third Strike"
   platform: arcade
@@ -8411,6 +8523,12 @@
   platform: ps5
   kind: tool
   added: 2026-10-28
+- repo: Cloudiny/dkb-ps5-recomp
+  game: Donkey Kong Bananza
+  platform: ps5
+  kind: tool
+  based_on: [Lucas-blip-png/dkb-pc-recomp]
+  added: 2026-12-02
 - repo: arcanite24/gb-recompiled
   game: GB Recompiled
   platform: gb
