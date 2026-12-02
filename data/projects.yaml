@@ -658,6 +658,14 @@
   tool: N64Recomp
   wikidata: Q3179262
   added: 2026-10-28
+- repo: leonzordhue/N64-3DS-Ports
+  game: Mischief Makers
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  wikidata: Q3089600
+  note: On the New 3DS; the repo also builds Pokémon Stadium 2.
+  added: 2026-12-02
 - repo: ThiagoLira/trouble-makers-pc-recomp
   game: Mischief Makers
   platform: n64
@@ -2245,6 +2253,13 @@
   added: 2026-11-01
 
 # --- Switch 2 --------------------------------------------------------------------
+- repo: Cloudiny/dkb-ps5-recomp
+  game: Donkey Kong Bananza
+  platform: switch2
+  kind: recomp
+  based_on: [Lucas-blip-png/dkb-pc-recomp]
+  wikidata: Q133804475
+  added: 2026-12-02
 - repo: Lucas-blip-png/dkb-pc-recomp
   game: Donkey Kong Bananza
   platform: switch2
@@ -2298,6 +2313,13 @@
   kind: recomp
   wikidata: Q131767872
   added: 2026-11-11
+- repo: elmonomalvad0/PortWorld-PS5
+  game: Mario Kart World
+  platform: switch2
+  kind: recomp
+  wikidata: Q131767872
+  note: Runs on the PS5.
+  added: 2026-12-02
 - repo: MIXIDtheSilly/kart-recomp
   game: Mario Kart World
   platform: switch2
@@ -2966,6 +2988,14 @@
   kind: recomp
   wikidata: Q3281068
   added: 2026-11-03
+
+# --- Philips CD-i ----------------------------------------------------------------
+- repo: tools81/hotel-mario-static-recomp
+  game: Hotel Mario
+  platform: cdi
+  kind: recomp
+  wikidata: Q1368183
+  added: 2026-12-02
 
 # --- Dreamcast -------------------------------------------------------------------
 - repo: DCRecomp/BlueStingerRecomp
@@ -3839,12 +3869,6 @@
   kind: recomp
   tool: VitaRT
   added: 2026-11-09
-- repo: OverkillLabs3/SoS-PS5
-  game: "God of War: Sons of Sparta"
-  platform: ps2
-  kind: port
-  wikidata: Q138241917
-  added: 2026-11-10
 - repo: matt-pulsipher/GT3-revisited
   game: Gran Turismo 3 A-Spec
   platform: ps2
@@ -4527,13 +4551,12 @@
   based_on: [T3CHNOLOG1C/SacredFire]
   wikidata: Q42568165
   added: 2026-10-28
-- repo: ps4star/AlbaRecomp
-  game: FINAL FANTASY XIII-2
+- repo: OverkillLabs3/SoS-PS5
+  game: "God of War: Sons of Sparta"
   platform: ps4
   kind: port
-  tool: XRC
-  wikidata: Q1416043
-  added: 2026-12-02
+  wikidata: Q138241917
+  added: 2026-11-10
 - repo: saulob/god-of-war-sons-of-sparta-pc
   game: "God of War: Sons of Sparta"
   platform: ps4
@@ -5002,7 +5025,7 @@
 - repo: PepperBelly01/AARoaS-XBERecomp
   game: "America's Army: Rise of a Soldier"
   platform: xbox
-  kind: port
+  kind: recomp
   tool: Xbox XBE Recomp
   wikidata: Q4742500
   added: 2026-12-02
@@ -7821,6 +7844,13 @@
   kind: recomp
   wikidata: Q390595
   added: 2026-11-20
+- repo: ps4star/AlbaRecomp
+  game: Final Fantasy XIII-2
+  platform: pc
+  kind: recomp
+  tool: XRC
+  wikidata: Q1416043
+  added: 2026-12-02
 - repo: Sergey004/FNAF1-Recomp-proj
   game: Five Nights at Freddy's
   platform: pc
@@ -8111,7 +8141,7 @@
 - repo: kingpinzero/SSF2T-DOS-Edition-Remastered
   game: Super Street Fighter II Turbo
   platform: pc
-  kind: port
+  kind: recomp
   wikidata: Q1909895
   added: 2026-12-02
 - repo: Buyukcaglar/synd
@@ -8523,12 +8553,6 @@
   platform: ps5
   kind: tool
   added: 2026-10-28
-- repo: Cloudiny/dkb-ps5-recomp
-  game: Donkey Kong Bananza
-  platform: ps5
-  kind: tool
-  based_on: [Lucas-blip-png/dkb-pc-recomp]
-  added: 2026-12-02
 - repo: arcanite24/gb-recompiled
   game: GB Recompiled
   platform: gb

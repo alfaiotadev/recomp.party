@@ -28,6 +28,7 @@ const ALIASES: Partial<Record<PlatformId, string[]>> = {
   vita: ["psvita", "playstation vita"],
   xbox: ["og xbox", "original xbox"],
   x360: ["xbox 360", "360"],
+  cdi: ["cd-i", "cdi", "philips"],
   xsx: ["xbox series", "series x", "series s", "scarlett"],
   sms: ["master system", "sega master system", "sms", "game gear"],
   pc: ["dos", "windows"],

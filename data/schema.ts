@@ -20,6 +20,7 @@ export const PLATFORMS = {
   sms: "Master System",
   genesis: "Mega Drive / Genesis",
   saturn: "Saturn",
+  cdi: "Philips CD-i",
   dc: "Dreamcast",
   ps1: "PlayStation",
   ps2: "PlayStation 2",
