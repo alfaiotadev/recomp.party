@@ -285,11 +285,25 @@ const report = [
     : "",
   table("Rejected", rejectedNow, "Added to `data/rejected.yaml` so they are not proposed again. Delete a line to give a repo another chance."),
   table("Needs a human look", review, `${opensPr ? "Not changed in this PR" : "Not added"} — add by hand if they belong.`),
-  skipped.length ? `<details><summary>Skipped by filters (${skipped.length})</summary>\n\n${skipped.map((s) => `- ${link(s.repo)} — ${s.why}`).join("\n")}\n</details>\n` : "",
+  skipped.length ? skippedSection() : "",
   opensPr
     ? "AI output is a suggestion only; it may be wrong. Merging this PR is the human review."
     : "Nothing was added or rejected, so there is no pull request for this run.",
 ].join("\n");
+
+/**
+ * The skipped repos, counted by reason and listed up to SKIPPED_LISTED: the full list (250+ on a busy day) pushed
+ * the PR body past GitHub's 65,536 characters.
+ */
+function skippedSection(): string {
+  const SKIPPED_LISTED = 60;
+  const byWhy = new Map<string, number>();
+  for (const s of skipped) byWhy.set(s.why, (byWhy.get(s.why) ?? 0) + 1);
+  const counts = [...byWhy].sort((a, b) => b[1] - a[1]).map(([why, n]) => `${n} ${why}`).join(" · ");
+  const shown = skipped.slice(0, SKIPPED_LISTED).map((s) => `- ${link(s.repo)} — ${s.why}`);
+  const more = skipped.length > SKIPPED_LISTED ? `\n- … and ${skipped.length - SKIPPED_LISTED} more` : "";
+  return `<details><summary>Skipped by filters (${skipped.length})</summary>\n\n${counts}\n\n${shown.join("\n")}${more}\n</details>\n`;
+}
 
 mkdirSync("tmp", { recursive: true });
 writeFileSync("tmp/discover-report.md", report);
