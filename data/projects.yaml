@@ -709,13 +709,6 @@
   based_on: [pmret/papermario]
   wikidata: Q149998
   added: 2026-11-19
-- repo: DabDavis/perfect-dark-dabs-mod
-  game: Perfect Dark
-  platform: n64
-  kind: port
-  based_on: [n64decomp/perfect_dark]
-  wikidata: Q1408723
-  added: 2026-12-02
 - repo: perfect-dark-pc-port/perfect_dark
   game: Perfect Dark
   platform: n64
@@ -1378,6 +1371,13 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q838707
   added: 2026-10-31
+- repo: MarcPique/mario-kart-wii-pc-builder
+  game: Mario Kart Wii
+  platform: wii
+  kind: recomp
+  wikidata: Q838707
+  note: A builder that compiles your own PAL disc into a Windows game.
+  added: 2026-12-02
 - repo: MiniBandit/MKW-3DS
   game: Mario Kart Wii
   platform: wii
@@ -4711,8 +4711,7 @@
 - repo: cuesta4/GOW3rehooked
   game: God of War III Remastered
   platform: ps4
-  kind: recomp
-  tool: shadPS4
+  kind: port
   based_on: [shadps4/shadps4]
   wikidata: Q107424186
   added: 2026-12-02
@@ -7901,6 +7900,14 @@
   added: 2026-12-02
 
 # --- Xbox Series X|S -------------------------------------------------------------
+- repo: bymsec/victory-rx580
+  game: Grand Theft Auto VI
+  platform: xsx
+  kind: port
+  based_on: [Marvisak/VIctory]
+  wikidata: Q23648408
+  note: "Old Wolf: a VIctory fork for GPUs without mesh shaders (tested on an RX 580), about 10–18 fps."
+  added: 2026-12-02
 - repo: readmet3xt-lab/foxhound
   game: Grand Theft Auto VI
   platform: xsx

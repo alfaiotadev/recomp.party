@@ -1071,20 +1071,12 @@
     Tekken3Recompilation and does not provide a standalone playable
     recompilation.
   date: 2026-12-02
-- repo: bymsec/victory-rx580
-  reason: Launcher for GTA VI, not a static recompilation or source port;
-    classified as launcher, which is reject.
-  date: 2026-12-02
 - repo: Laeresh/CSVM
   reason: Fan remake engine using original game files, not a static recompilation
     or source port.
   date: 2026-12-02
 - repo: ggMartinez/CastlevaniaLOI-PC
   reason: Game is not playable; early work in progress crashes after intro.
-  date: 2026-12-02
-- repo: MarcPique/mario-kart-wii-pc-builder
-  reason: Repository is a launcher/builder that creates a Windows EXE from a
-    user's Wii disc; not a static recompilation or source port.
   date: 2026-12-02
 - repo: thegh0sts/Deadpool-PS4-PORT
   reason: The project is a work-in-progress port that does not currently run the
@@ -1105,4 +1097,7 @@
 - repo: bc160201983/Captain-America-Super-Soldier-PC
   reason: Work in progress that crashes entering story mode; no playable build,
     only a build harness. Not playable yet.
+  date: 2026-12-02
+- repo: DabDavis/perfect-dark-dabs-mod
+  reason: A gameplay mod of the listed Perfect Dark PC port, not a port of its own.
   date: 2026-12-02
