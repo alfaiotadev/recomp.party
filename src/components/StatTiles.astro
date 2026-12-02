@@ -1,6 +1,7 @@
 ---
 import { entryPath, fitLogoArea, PLATFORMS, platformMark } from "../lib/data.ts";
 import { stats, type Delta } from "../lib/stats.ts";
+import { launcherParts } from "../lib/launcher.ts";
 import CoverStack from "./CoverStack.astro";
 import Spark from "./Spark.astro";
 
@@ -18,9 +19,10 @@ const FRESH_COVERS = 20;
 const dayMax = Math.max(1, ...days.days);
 /** Day labels shared by both 7-day charts: "Thu" … "today". */
 const weekday = (i: number, date: string) => (i === 6 ? "today" : new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", timeZone: "UTC" }));
-const gdMax = Math.max(1, ...games.days.days.map((d) => d.plus + d.minus));
-// a second label row for the games gone, on every day so the bars keep one baseline, only in weeks that have any
-const gdMinus = games.days.days.some((d) => d.minus > 0);
+/** Where the listed projects stand in RecompLauncher, most support first (same levels as the milestone chart). */
+const rl = launcherParts();
+const rlEasy = rl.filter((p) => p.id === "own" || p.id === "rl").reduce((a, p) => a + p.n, 0);
+const pct = (x: number) => `${Math.round(x * 100)}%`;
 ---
 
 <div class="stats">
@@ -81,32 +83,27 @@ const gdMinus = games.days.days.some((d) => d.minus > 0);
     <span class="cmp">
       <b>{games.multi}</b> have several projects
     </span>
-    <div class="wk gd">
-      <div class="wk-head mono">
-        <span>last <b>7</b> days</span>
-        <span>{signed(games.days.net)} games listed</span>
-      </div>
-      <ol class="wk-bars" aria-label="Different games added to and gone from the list per day, last 7 days">
+    <a class="rl" href="/m/recomplauncher-links/" title="Where the list stands in RecompLauncher">
+      <span class="wk-head mono">
+        <span>in <b>RecompLauncher</b></span>
+        <span><b>{rlEasy}</b> 1-click</span>
+      </span>
+      <span class="rl-bar" role="img" aria-label={rl.map((p) => `${p.name}: ${p.n} (${pct(p.share)})`).join("; ")}>
+        {rl.filter((p) => p.n > 0).map((p) => <span style={`flex:${p.n} 1 0;background:${p.color}`} title={`${p.name}: ${p.n} (${pct(p.share)})`} />)}
+      </span>
+      <ul class="rl-legend mono">
         {
-          games.days.days.map((d, i) => {
-            const wd = weekday(i, d.date);
-            return (
-              <li class={`day${i === 6 ? " today" : ""}`} title={`${d.date}: ${d.plus} new ${d.plus === 1 ? "game" : "games"}${d.minus ? `, ${d.minus} gone` : ""}`}>
-                <span class={`cnt ${d.plus ? "up" : ""}`}>{d.plus ? `+${d.plus}` : "±0"}</span>
-                {gdMinus && <span class="cnt down">{d.minus ? `−${d.minus}` : "\u00a0"}</span>}
-                <span class="col">
-                  <span class="stack" style={`height:${Math.max(4, ((d.plus + d.minus) / gdMax) * 100)}%`}>
-                    {d.plus > 0 && <span class="seg on" style={`flex:${d.plus}`} />}
-                    {d.minus > 0 && <span class="seg off" style={`flex:${d.minus}`} />}
-                  </span>
-                </span>
-                <span class="dl">{wd}</span>
-              </li>
-            );
-          })
+          rl.map((p) => (
+            <li>
+              <span class="sw" style={`background:${p.color}`} />
+              <span class="nm">{p.short}</span>
+              <b>{p.n}</b>
+              <span class="pc">{pct(p.share)}</span>
+            </li>
+          ))
         }
-      </ol>
-    </div>
+      </ul>
+    </a>
   </div>
 
   <div class="tile">
@@ -194,42 +191,55 @@ const gdMinus = games.days.days.some((d) => d.minus > 0);
 </script>
 
 <style>
-  .gd .day:has(.cnt.down) {
-    grid-template-rows: auto auto minmax(0, 1fr) auto;
-  }
-  .gd .cnt.down {
-    margin-top: -1px;
-  }
-  /* taller than the releases chart: up to two label rows above the bars */
-  .gd .wk-bars {
-    min-height: 4.6rem;
-  }
-  .gd .stack {
-    width: 100%;
-    min-height: 2px;
+  /* RecompLauncher status in the games tile: one segmented bar and a legend, linking to the milestone chart */
+  .rl {
+    flex: 1;
     display: flex;
     flex-direction: column;
-    border-radius: 2px 2px 0 0;
-    overflow: hidden;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+    color: inherit;
+    text-decoration: none;
   }
-  .gd .seg.on {
-    background: var(--muted);
-    opacity: 0.45;
+  .rl-bar {
+    display: flex;
+    gap: 2px;
+    height: 14px;
   }
-  .gd .today .seg.on {
-    background: var(--recomp);
-    opacity: 1;
+  .rl-bar > span {
+    min-width: 2px;
+    border-radius: 3px;
   }
-  /* the games gone that day: a red segment at the foot of the day's bar */
-  .gd .seg.off {
-    background: var(--accent);
-    min-height: 2px;
+  .rl-legend {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 0.2rem 0.5rem;
+    align-items: center;
+    font-size: 0.68rem;
+    color: var(--muted);
   }
-  .gd .cnt.up {
-    color: var(--recomp);
+  .rl-legend li {
+    display: contents;
   }
-  .gd .cnt.down {
-    color: var(--accent);
+  .rl-legend .sw {
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 2px;
+  }
+  .rl-legend b {
+    color: var(--fg);
+    font-weight: 600;
+    text-align: right;
+  }
+  .rl-legend .pc {
+    color: var(--faint);
+    text-align: right;
+  }
+  .rl:hover .nm {
+    color: var(--fg);
   }
   .label.sub {
     color: var(--faint);
