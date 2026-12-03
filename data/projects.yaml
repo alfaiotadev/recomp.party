@@ -143,6 +143,14 @@
   kind: recomp
   wikidata: Q1198491
   added: 2026-11-11
+- repo: TechnicallyComputers/GundamWingEndlessDuelSNESRecomp
+  game: "Gundam Wing: Endless Duel"
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  based_on: [mstan/snesrecomp]
+  wikidata: Q2440245
+  added: 2026-12-03
 - repo: RodoLy/HarvestMoonSnesDecomp
   game: Harvest Moon
   platform: snes
@@ -503,6 +511,13 @@
   tool: N64Recomp
   wikidata: Q774773
   added: 2026-10-28
+- repo: citrongames/Dora64
+  game: "Doraemon: Nobita to Mittsu no Seireiseki"
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  wikidata: Q1309618
+  added: 2026-12-03
 - repo: n64hub/excitebike-64-recomp
   game: Excitebike 64
   platform: n64
@@ -533,6 +548,14 @@
   based_on: [inspectredc/fzerox]
   wikidata: Q2609497
   added: 2026-10-28
+- repo: chrissotraidis/goldenpad
+  game: GoldenEye 007
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  based_on: [cblock85/GoldenEye64Recomp]
+  wikidata: Q369086
+  added: 2026-12-03
 - repo: jkdansereau/goldeneye-pc-port
   game: GoldenEye 007
   platform: n64
@@ -583,6 +606,12 @@
   based_on: [N64Recomp/N64Recomp]
   wikidata: Q1865940
   added: 2026-11-02
+- repo: riseio/Jet-Force-Capricorn
+  game: Jet Force Gemini
+  platform: n64
+  kind: recomp
+  wikidata: Q1688483
+  added: 2026-12-03
 - repo: TK22-26/JetForceGemini-Recomp
   game: Jet Force Gemini
   platform: n64
@@ -1152,6 +1181,13 @@
   based_on: [PrimeDecomp/PrimeDecomp]
   wikidata: Q2089035
   added: 2026-10-31
+- repo: mapleleafjack/ClashOfNinja-recomp
+  game: "Naruto: Clash of Ninja"
+  platform: gc
+  kind: recomp
+  wikidata: Q16201062
+  note: Also builds the other GameCube Clash of Ninja / Gekitou Ninja Taisen titles.
+  added: 2026-12-03
 - repo: LLCOOLT/paper-cut
   game: "Paper Mario: The Thousand-Year Door"
   platform: gc
@@ -1239,6 +1275,13 @@
   kind: recomp
   wikidata: Q54307
   added: 2026-11-22
+- repo: chrissotraidis/ballpad
+  game: Super Mario Strikers
+  platform: gc
+  kind: port
+  based_on: [new-coke/strikers, yannicksuter/smstrikers-decomp]
+  wikidata: Q1476209
+  added: 2026-12-03
 - repo: new-coke/strikers
   game: Super Mario Strikers
   platform: gc
@@ -1404,6 +1447,14 @@
   kind: recomp
   wikidata: Q2005910
   added: 2026-11-26
+- repo: HopeAero/MLBPowerPros2008Recomp
+  game: MLB Power Pros 2008
+  platform: wii
+  kind: recomp
+  tool: Wiicompiled
+  based_on: [patchzyy/Wiicompiled]
+  wikidata: Q6716555
+  added: 2026-12-03
 - repo: krisztsa/OceanTriRecomp
   game: Monster Hunter Tri
   platform: wii
@@ -1741,6 +1792,13 @@
   kind: port
   wikidata: Q105592900
   added: 2026-11-19
+- repo: loremipsum1077/NSD3Recomp
+  game: "Diablo III: Eternal Collection"
+  platform: switch
+  kind: port
+  based_on: [loremipsum1077/NSDiablo3Decomp]
+  wikidata: Q244030
+  added: 2026-12-03
 - repo: retrogameworld/Diablo-III-Switch-Recomp
   game: "Diablo III: Eternal Collection"
   platform: switch
@@ -1785,6 +1843,12 @@
   kind: recomp
   wikidata: Q98969837
   added: 2026-11-22
+- repo: mario-ttide/Inhale
+  game: Kirby and the Forgotten Land
+  platform: switch
+  kind: recomp
+  wikidata: Q108670544
+  added: 2026-12-03
 - repo: scarxity/kirby-forgotten-land-recompiled
   game: Kirby and the Forgotten Land
   platform: switch
@@ -3110,6 +3174,14 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q960773
   added: 2026-10-31
+- repo: alexbeavs-ps1-ports/armored-core-recomp
+  game: Armored Core
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q2450661
+  added: 2026-12-03
 - repo: omegakatana92/Armored-Core-Recomp
   game: Armored Core
   platform: ps1
@@ -3138,6 +3210,14 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q4940643
   added: 2026-11-17
+- repo: TechnicallyComputers/BombermanPartyEditionRecomp
+  game: Bomberman Party Edition
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q2909728
+  added: 2026-12-03
 - repo: TechnicallyComputers/Bomberman-World-Recomp
   game: Bomberman World
   platform: ps1
@@ -3322,6 +3402,13 @@
   tool: RecompOne
   wikidata: Q6188861
   added: 2026-11-20
+- repo: Acranon/kf1-enhanced
+  game: King's Field
+  platform: ps1
+  kind: port
+  based_on: [sushi-shi/kings-field-decomp]
+  wikidata: Q2427005
+  added: 2026-12-03
 - repo: Voicedrew11/verdite1
   game: King's Field
   platform: ps1
@@ -3351,6 +3438,12 @@
   tool: PSXrecomp
   based_on: [mstan/psxrecomp, mstan/recomp-ui]
   added: 2026-11-15
+- repo: Comfubar/KnowYourRoleRecomp
+  game: Know Your Role
+  platform: ps1
+  kind: recomp
+  tool: RecompOne
+  added: 2026-12-03
 - repo: AndrewAltimit/legend-of-legaia-re
   game: Legend of Legaia
   platform: ps1
@@ -3444,6 +3537,14 @@
   tool: psxrecomp
   wikidata: Q3327961
   added: 2026-11-03
+- repo: kirby1237/PaRappaTheRapperRecomp
+  game: PaRappa the Rapper
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q1340462
+  added: 2026-12-03
 - repo: khasinski/parasite-eve-pc
   game: Parasite Eve
   platform: ps1
@@ -3477,12 +3578,28 @@
   tool: PSXRecomp
   wikidata: Q3393331
   added: 2026-11-03
+- repo: kirby1237/PuyoPuyoBoxRecomp
+  game: Puyo Puyo Box
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp, mstan/recomp-ui]
+  wikidata: Q7262652
+  added: 2026-12-03
 - repo: khasinski/rage-racer-pc
   game: Rage Racer
   platform: ps1
   kind: port
   wikidata: Q2037482
   added: 2026-10-31
+- repo: TechnicallyComputers/Rampage---Through-Time-Recomp
+  game: Rampage - Through Time
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp, mstan/recomp-ui]
+  wikidata: Q7290005
+  added: 2026-12-03
 - repo: BrazilianHobbyist/Project-RE-Visited-RE3
   game: "Resident Evil 3: Nemesis"
   platform: ps1
@@ -3573,6 +3690,22 @@
   based_on: [SomeoneIsWorking/psxport]
   wikidata: Q858391
   added: 2026-11-20
+- repo: TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp
+  game: "Star Wars: Episode I - Jedi Power Battles"
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q54839
+  added: 2026-12-03
+- repo: TechnicallyComputers/MastersOfTerasKasiRecomp
+  game: "Star Wars: Masters of Teras Kasi"
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  based_on: [TechnicallyComputers/psxrecomp]
+  wikidata: Q55257
+  added: 2026-12-03
 - repo: TechnicallyComputers/Street-Fighter-Alpha-3-Recomp
   game: Street Fighter Alpha 3
   platform: ps1
@@ -4169,6 +4302,13 @@
   tool: PS2Recomp
   wikidata: Q7460610
   added: 2026-12-02
+- repo: Raikaru/Izanagi
+  game: "Shin Megami Tensei: Persona 4"
+  platform: ps2
+  kind: port
+  based_on: [Raikaru/Persona4-Decompilation]
+  wikidata: Q568609
+  added: 2026-12-03
 - repo: TheRealAfsan/Shinobi-PS2-Recomp
   game: Shinobi
   platform: ps2
@@ -4234,6 +4374,14 @@
   kind: recomp
   wikidata: Q1984059
   added: 2026-11-21
+- repo: projectedan/CrisisLauncher
+  game: Time Crisis II, Time Crisis 3 and Crisis Zone
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q3528933
+  note: "Light-gun ports built from your own discs: Time Crisis II, Time Crisis 3 and Crisis Zone."
+  added: 2026-12-03
 - repo: GTTeancum/Timesplitters
   game: TimeSplitters
   platform: ps2
@@ -4646,6 +4794,12 @@
   based_on: [deadinside28/bloodborne_pc, shadps4-emu/shadPS4]
   wikidata: Q17154554
   added: 2026-12-02
+- repo: FrankHUN88453/CTR-NitroFueled-PC
+  game: Crash Team Racing Nitro-Fueled
+  platform: ps4
+  kind: port
+  wikidata: Q59594323
+  added: 2026-12-03
 - repo: GetLostIn/CTR-NitroFueled-PC
   game: "Crash Team Racing: Nitro-Fueled"
   platform: ps4
@@ -4913,6 +5067,13 @@
   kind: port
   wikidata: Q13427968
   added: 2026-11-01
+- repo: lxnis/Order1886-PC
+  game: "The Order: 1886"
+  platform: ps4
+  kind: port
+  based_on: [GetLostIn/CTR-NitroFueled-PC]
+  wikidata: Q13427968
+  added: 2026-12-03
 - repo: mateussmeneses/theorder1886-port
   game: "The Order: 1886"
   platform: ps4
@@ -4974,6 +5135,14 @@
   tool: pspreco
   wikidata: Q339957
   added: 2026-11-11
+- repo: MikeTheSavage/chili-con-carnage-pc
+  game: Chili Con Carnage
+  platform: psp
+  kind: recomp
+  tool: PSPRecomp
+  based_on: [jessicanataliagta/PSPRecomp]
+  wikidata: Q3674689
+  added: 2026-12-03
 - repo: VCKing101/Dissidia012-pc
   game: Dissidia 012 Duodecim Final Fantasy
   platform: psp
@@ -4998,6 +5167,12 @@
   kind: recomp
   wikidata: Q573779
   added: 2026-10-31
+- repo: highcmd/chinatown-wars-psp-recomp
+  game: "Grand Theft Auto: Chinatown Wars"
+  platform: psp
+  kind: recomp
+  wikidata: Q94871
+  added: 2026-12-03
 - repo: elmasas/lcs-recomp
   game: "Grand Theft Auto: Liberty City Stories"
   platform: psp
@@ -5058,6 +5233,14 @@
   kind: recomp
   wikidata: Q3321551
   added: 2026-10-28
+- repo: zmbkilla/PSP2I_Recomp
+  game: Phantasy Star Portable 2 Infinity
+  platform: psp
+  kind: recomp
+  tool: allegrexrecomp
+  based_on: [zmbkilla/psprecomp]
+  wikidata: Q11332227
+  added: 2026-12-03
 - repo: SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp
   game: Ridge Racer
   platform: psp
@@ -5296,6 +5479,12 @@
   tool: xboxrecomp
   wikidata: Q2268695
   added: 2026-11-12
+- repo: Guuzzeji/sneaky-whopper-recomp
+  game: "Burger King: Sneak King"
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  added: 2026-12-03
 - repo: Heromachine/Burnout-Recompilation
   game: Burnout
   platform: xbox
@@ -5407,6 +5596,12 @@
   based_on: [TGP482/Xbox-XBERecomp]
   wikidata: Q2741916
   added: 2026-10-31
+- repo: vini1264/DOA1U-XBERecomp
+  game: Dead or Alive 1 Ultimate
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  added: 2026-12-03
 - repo: NoRain211/doa2u-re
   game: Dead or Alive 2 Ultimate
   platform: xbox
@@ -5482,6 +5677,20 @@
   tool: Xbox-XBERecomp
   wikidata: Q2667534
   added: 2026-11-11
+- repo: bassobr/Far-Cry-Instincts-Evolution-Recomp
+  game: Far Cry Instincts Evolution
+  platform: xbox
+  kind: recomp
+  based_on: [TGP482/SCDA-XBERecomp]
+  wikidata: Q31930791
+  added: 2026-12-03
+- repo: hk21x/fightnight2-recomp
+  game: Fight Night Round 2
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  wikidata: Q2982169
+  added: 2026-12-03
 - repo: DivxPlays/redline-recompiled
   game: Forza Motorsport
   platform: xbox
@@ -5494,6 +5703,14 @@
   kind: recomp
   wikidata: Q235710
   added: 2026-11-01
+- repo: abilliontokens/fuzionfrenzy-recomp
+  game: Fuzion Frenzy
+  platform: xbox
+  kind: recomp
+  tool: XboxXBERecomp
+  based_on: [abilliontokens/XboxXBERecomp]
+  wikidata: Q5222288
+  added: 2026-12-03
 - repo: rafaelkenedy/genma-recomp
   game: Genma Onimusha
   platform: xbox
@@ -5657,6 +5874,12 @@
   tool: xboxrecomp
   wikidata: Q1537200
   added: 2026-10-31
+- repo: tvall43/metal-arms-pc-port
+  game: "Metal Arms: Glitch in the System"
+  platform: xbox
+  kind: port
+  wikidata: Q6822579
+  added: 2026-12-03
 - repo: dea7hsmiless/Midnight-Club-3-ReDUB
   game: "Midnight Club 3: DUB Edition Remix"
   platform: xbox
@@ -5768,6 +5991,12 @@
   based_on: [GeneralAtrox/xemu_decomp]
   wikidata: Q7180560
   added: 2026-11-17
+- repo: ZacheerKour/desert-breeze-dust
+  game: Phantom Dust
+  platform: xbox
+  kind: recomp
+  wikidata: Q3285763
+  added: 2026-12-03
 - repo: Adolini1715/Concrete-Jungle-PC
   game: "Predator: Concrete Jungle"
   platform: xbox
@@ -5939,6 +6168,21 @@
   based_on: [TGP482/XboxXBE-Recomp]
   wikidata: Q153423
   added: 2026-11-03
+- repo: bromurok/TheKingofFightersNeowaveRecomp
+  game: The King of Fighters Neowave
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  wikidata: Q2332534
+  added: 2026-12-03
+- repo: Starkka15/spyro-anb-pc
+  game: "The Legend of Spyro: A New Beginning"
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  based_on: [sp00nznet/xboxrecomp]
+  wikidata: Q2578009
+  added: 2026-12-03
 - repo: Shagg88/Athelas
   game: "The Lord of the Rings: The Return of the King (and related LOTR games)"
   platform: xbox
@@ -6018,6 +6262,14 @@
   kind: port
   wikidata: Q1974230
   added: 2026-11-27
+- repo: projectedan/TigerWoods2004-XBE-Recomp
+  game: Tiger Woods PGA Tour 2004
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  based_on: [TGP482/XboxXBE-Recomp]
+  wikidata: Q7801510
+  added: 2026-12-03
 - repo: phobos665/split2-recomp
   game: Timesplitters 2
   platform: xbox
@@ -6037,6 +6289,11 @@
   kind: port
   wikidata: Q2528180
   added: 2026-10-30
+- repo: shihabal3amri/tom-jerry-war-of-the-whiskers-pc
+  game: "Tom & Jerry: War of the Whiskers"
+  platform: xbox
+  kind: port
+  added: 2026-12-03
 - repo: ElKev118/ghostrecon2-recomp
   game: Tom Clancy's Ghost Recon 2
   platform: xbox
@@ -6061,6 +6318,12 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q1402539
   added: 2026-11-16
+- repo: phobos665/Rainbow-six-three-recomp
+  game: Tom Clancy's Rainbow Six 3
+  platform: xbox
+  kind: recomp
+  tool: DirectXbox-Recomp
+  added: 2026-12-03
 - repo: almost-drowned-rat/THPS2X-Recompiled
   game: Tony Hawk's Pro Skater 2X
   platform: xbox
@@ -6108,6 +6371,14 @@
   tool: XboxRecomp
   wikidata: Q1957004
   added: 2026-11-12
+- repo: dennisabalo18-bot/yugioh-tdod-pc
+  game: Yu-Gi-Oh! The Dawn of Destiny
+  platform: xbox
+  kind: port
+  tool: xboxrecomp
+  based_on: [apexJCL/xboxrecomp, sp00nznet/xboxrecomp]
+  wikidata: Q3573060
+  added: 2026-12-03
 
 # --- Xbox 360 --------------------------------------------------------------------
 - repo: thefixinhixon/SplosionManRecomp
@@ -6435,6 +6706,13 @@
   tool: ReXGlue
   wikidata: Q507396
   added: 2026-11-04
+- repo: Claudio5702/Cristalis
+  game: Crystal Defenders
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q2558242
+  added: 2026-12-03
 - repo: florinp93/hells-gate-recomp
   game: Dante's Inferno
   platform: x360
@@ -6558,6 +6836,13 @@
   kind: recomp
   tool: ReXGlue
   added: 2026-11-09
+- repo: novapowers0/DBZ-Budokai-1-HD-Collection
+  game: "Dragon Ball Z: Budokai HD Collection"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q25403328
+  added: 2026-12-03
 - repo: iExplosiveRage/DBZ-Burst-Limit-Recompiled
   game: "Dragon Ball Z: Burst Limit"
   platform: x360
@@ -6952,6 +7237,13 @@
   tool: ReXGlue
   wikidata: Q2980741
   added: 2026-11-01
+- repo: josiahg2502-glitch/HexicHDRecompiled
+  game: Hexic HD
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q3055379
+  added: 2026-12-03
 - repo: monscriser/HydroThunderPORT
   game: Hydro Thunder Hurricane
   platform: x360
@@ -7133,6 +7425,13 @@
   tool: ReXGlue
   wikidata: Q3868510
   added: 2026-11-14
+- repo: WK2D/N3-Ninety-Nine-Nights-Recomp
+  game: "N3: Ninety-Nine Nights"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q3044976
+  added: 2026-12-03
 - repo: jorjbarbosa/naruto-rise-recomp
   game: "Naruto: Rise of a Ninja"
   platform: x360
@@ -7709,6 +8008,13 @@
   based_on: [masterspike52/reNut]
   wikidata: Q917272
   added: 2026-11-20
+- repo: dotGrx/TNA-IMPACT-Recomp
+  game: TNA iMPACT!
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1136162
+  added: 2026-12-03
 - repo: theokyr/Project8Recomp
   game: Tony Hawk's Project 8
   platform: x360
@@ -7736,6 +8042,13 @@
   tool: ReXGlue
   wikidata: Q201792
   added: 2026-11-21
+- repo: trev82usa/TrialsHD-Recomp
+  game: Trials HD
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q3538676
+  added: 2026-12-03
 - repo: TekRantGaming/Trials-ReVolution-Collection
   game: Trials HD, Trials Evolution and Trials Fusion
   platform: x360
@@ -7952,6 +8265,17 @@
   based_on: [yaz0r/FITD]
   wikidata: Q5075219
   added: 2026-11-03
+- repo: zwaetschge/assassins-creed-android
+  game: "Assassin's Creed: Director's Cut"
+  platform: pc
+  kind: recomp
+  added: 2026-12-03
+- repo: Plastiquewind/BatmanArkhamCityRecomp
+  game: "Batman: Arkham City GOTY"
+  platform: pc
+  kind: recomp
+  wikidata: Q288811
+  added: 2026-12-03
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
   platform: pc
@@ -8210,6 +8534,12 @@
   kind: recomp
   wikidata: Q1997345
   added: 2026-11-09
+- repo: Swisha33/NFSCVita
+  game: Need for Speed Carbon
+  platform: pc
+  kind: recomp
+  wikidata: Q219795
+  added: 2026-12-03
 - repo: ZloiKILLER/nfs3recompiled-android
   game: "Need for Speed III: Hot Pursuit"
   platform: pc
@@ -8411,6 +8741,13 @@
   kind: recomp
   wikidata: Q121345120
   added: 2026-11-14
+- repo: Buyukcaglar/TD2
+  game: "Test Drive II: The Duel"
+  platform: pc
+  kind: port
+  based_on: [kylofon/test-drive-2-sdl3]
+  wikidata: Q1442104
+  added: 2026-12-03
 - repo: whylurking/IsaacRecomp
   game: The Binding of Isaac
   platform: pc
@@ -8537,6 +8874,12 @@
   tool: armrecomp
   wikidata: Q339814
   added: 2026-12-02
+- repo: jessicanataliagta/BackStabRecomp
+  game: BackStab HD
+  platform: android
+  kind: recomp
+  tool: AndroidRecomp
+  added: 2026-12-03
 - repo: dafioram/dead-space-mobile-pc
   game: Dead Space (2011)
   platform: android
@@ -8837,6 +9180,11 @@
   platform: gba
   kind: tool
   added: 2026-10-31
+- repo: ant0-blase/GekkoAOT
+  game: GekkoAOT
+  platform: gc
+  kind: tool
+  added: 2026-12-03
 - repo: azmasm/hermit
   game: Hermit
   platform: multi
