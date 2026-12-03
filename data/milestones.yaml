@@ -10,6 +10,27 @@
 # `kind: count` entries (the list passing 1000, 2000, … projects or games) are written by
 # scripts/count-milestones.ts after each data fetch; don't add them by hand.
 
+- id: recomp-party-1000-games
+  date: 2026-12-03
+  kind: count
+  vendor: recompparty
+  label: 1,000 games
+  sub: on recomp.party
+  title: 1,000 different games playable natively
+  summary: |-
+    The list reached 1,000 different playable games on 3 December 2026, in 1,316 projects (some games
+    have several) across 37 platforms. Every one can be downloaded and run natively today with your own game files.
+
+    Counted in the order projects were added, the 1,000th game is Burger King: Sneak King
+    (Guuzzeji/sneaky-whopper-recomp, Xbox). Projects whose repo has gone missing without a confirmed new home
+    are not counted.
+  sources:
+    - label: "The 1,000th: Burger King: Sneak King"
+      url: https://recomp.party/p/Guuzzeji/sneaky-whopper-recomp/
+    - label: "recomp.party: every listed game"
+      url: https://recomp.party/#all-games
+  project: Guuzzeji/sneaky-whopper-recomp
+
 - id: gta-vi-takedowns
   date: 2026-11-24
   kind: takedown
