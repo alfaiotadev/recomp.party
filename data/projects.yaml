@@ -143,6 +143,14 @@
   kind: recomp
   wikidata: Q1198491
   added: 2026-11-11
+- repo: TechnicallyComputers/GundamWingEndlessDuelSNESRecomp
+  game: "Gundam Wing: Endless Duel"
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  based_on: [mstan/snesrecomp]
+  wikidata: Q2440245
+  added: 2026-12-03
 - repo: RodoLy/HarvestMoonSnesDecomp
   game: Harvest Moon
   platform: snes
@@ -503,6 +511,13 @@
   tool: N64Recomp
   wikidata: Q774773
   added: 2026-10-28
+- repo: citrongames/Dora64
+  game: "Doraemon: Nobita to Mittsu no Seireiseki"
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  wikidata: Q1309618
+  added: 2026-12-03
 - repo: n64hub/excitebike-64-recomp
   game: Excitebike 64
   platform: n64
@@ -536,7 +551,7 @@
 - repo: chrissotraidis/goldenpad
   game: GoldenEye 007
   platform: n64
-  kind: port
+  kind: recomp
   tool: N64Recomp
   based_on: [cblock85/GoldenEye64Recomp]
   wikidata: Q369086
@@ -1171,6 +1186,7 @@
   platform: gc
   kind: recomp
   wikidata: Q16201062
+  note: Also builds the other GameCube Clash of Ninja / Gekitou Ninja Taisen titles.
   added: 2026-12-03
 - repo: LLCOOLT/paper-cut
   game: "Paper Mario: The Thousand-Year Door"
@@ -1777,7 +1793,7 @@
   wikidata: Q105592900
   added: 2026-11-19
 - repo: loremipsum1077/NSD3Recomp
-  game: Diablo III
+  game: "Diablo III: Eternal Collection"
   platform: switch
   kind: port
   based_on: [loremipsum1077/NSDiablo3Decomp]
@@ -3582,6 +3598,7 @@
   kind: recomp
   tool: psxrecomp
   based_on: [mstan/psxrecomp, mstan/recomp-ui]
+  wikidata: Q7290005
   added: 2026-12-03
 - repo: BrazilianHobbyist/Project-RE-Visited-RE3
   game: "Resident Evil 3: Nemesis"
@@ -3679,6 +3696,7 @@
   kind: recomp
   tool: psxrecomp
   based_on: [mstan/psxrecomp]
+  wikidata: Q54839
   added: 2026-12-03
 - repo: TechnicallyComputers/MastersOfTerasKasiRecomp
   game: "Star Wars: Masters of Teras Kasi"
@@ -4287,8 +4305,9 @@
 - repo: Raikaru/Izanagi
   game: "Shin Megami Tensei: Persona 4"
   platform: ps2
-  kind: recomp
+  kind: port
   based_on: [Raikaru/Persona4-Decompilation]
+  wikidata: Q568609
   added: 2026-12-03
 - repo: TheRealAfsan/Shinobi-PS2-Recomp
   game: Shinobi
@@ -4355,6 +4374,14 @@
   kind: recomp
   wikidata: Q1984059
   added: 2026-11-21
+- repo: projectedan/CrisisLauncher
+  game: Time Crisis II, Time Crisis 3 and Crisis Zone
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q3528933
+  note: "Light-gun ports built from your own discs: Time Crisis II, Time Crisis 3 and Crisis Zone."
+  added: 2026-12-03
 - repo: GTTeancum/Timesplitters
   game: TimeSplitters
   platform: ps2
@@ -5572,7 +5599,7 @@
 - repo: vini1264/DOA1U-XBERecomp
   game: Dead or Alive 1 Ultimate
   platform: xbox
-  kind: port
+  kind: recomp
   tool: Xbox XBE Recomp
   added: 2026-12-03
 - repo: NoRain211/doa2u-re
@@ -5655,7 +5682,7 @@
   platform: xbox
   kind: recomp
   based_on: [TGP482/SCDA-XBERecomp]
-  wikidata: Q878492
+  wikidata: Q31930791
   added: 2026-12-03
 - repo: hk21x/fightnight2-recomp
   game: Fight Night Round 2
@@ -6144,14 +6171,14 @@
 - repo: bromurok/TheKingofFightersNeowaveRecomp
   game: The King of Fighters Neowave
   platform: xbox
-  kind: port
+  kind: recomp
   tool: XboxXBE-Recomp
   wikidata: Q2332534
   added: 2026-12-03
 - repo: Starkka15/spyro-anb-pc
   game: "The Legend of Spyro: A New Beginning"
   platform: xbox
-  kind: port
+  kind: recomp
   tool: xboxrecomp
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q2578009
@@ -6238,7 +6265,7 @@
 - repo: projectedan/TigerWoods2004-XBE-Recomp
   game: Tiger Woods PGA Tour 2004
   platform: xbox
-  kind: port
+  kind: recomp
   tool: Xbox XBE Recomp
   based_on: [TGP482/XboxXBE-Recomp]
   wikidata: Q7801510
@@ -6814,6 +6841,7 @@
   platform: x360
   kind: recomp
   tool: ReXGlue
+  wikidata: Q25403328
   added: 2026-12-03
 - repo: iExplosiveRage/DBZ-Burst-Limit-Recompiled
   game: "Dragon Ball Z: Burst Limit"
@@ -7214,6 +7242,7 @@
   platform: x360
   kind: recomp
   tool: ReXGlue
+  wikidata: Q3055379
   added: 2026-12-03
 - repo: monscriser/HydroThunderPORT
   game: Hydro Thunder Hurricane
@@ -7401,6 +7430,7 @@
   platform: x360
   kind: recomp
   tool: ReXGlue
+  wikidata: Q3044976
   added: 2026-12-03
 - repo: jorjbarbosa/naruto-rise-recomp
   game: "Naruto: Rise of a Ninja"
@@ -8244,6 +8274,7 @@
   game: "Batman: Arkham City GOTY"
   platform: pc
   kind: recomp
+  wikidata: Q288811
   added: 2026-12-03
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
@@ -8713,8 +8744,9 @@
 - repo: Buyukcaglar/TD2
   game: "Test Drive II: The Duel"
   platform: pc
-  kind: recomp
+  kind: port
   based_on: [kylofon/test-drive-2-sdl3]
+  wikidata: Q1442104
   added: 2026-12-03
 - repo: whylurking/IsaacRecomp
   game: The Binding of Isaac
