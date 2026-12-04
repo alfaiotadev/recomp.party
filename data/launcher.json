@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T10:24:41.076Z",
+ "generatedAt": "2026-12-04T08:10:00.712Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -937,6 +937,16 @@
    "own": true,
    "since": "2026-11-17"
   },
+  "dguillot-gh/phantom-hourglass-recomp": {
+   "id": "phantom-hourglass-recomp",
+   "easy": false,
+   "own": false
+  },
+  "dguillot-gh/spirit-tracks-recomp": {
+   "id": "spirit-tracks-recomp",
+   "easy": false,
+   "own": false
+  },
   "didslima/PokeV-Recomp": {
    "id": "pokev-recomp",
    "easy": true,
@@ -1250,12 +1260,6 @@
    "easy": false,
    "own": false
   },
-  "evaa-01/adam": {
-   "id": "adam",
-   "easy": true,
-   "own": false,
-   "since": "2026-11-05"
-  },
   "ExpansionPak/ModernGekko": {
    "id": "moderngekko",
    "easy": false,
@@ -1447,6 +1451,11 @@
    "own": false,
    "since": "2026-10-31"
   },
+  "gminustwo/mgs-snakes": {
+   "id": "mgs-snakes",
+   "easy": false,
+   "own": true
+  },
   "gminustwo/minustwo": {
    "id": "minustwo",
    "easy": true,
@@ -1462,7 +1471,7 @@
   "gminustwo/red_two": {
    "id": "red-two",
    "easy": true,
-   "own": false,
+   "own": true,
    "since": "2026-11-19"
   },
   "gminustwo/RondoRecomp": {
@@ -1525,9 +1534,8 @@
   },
   "Grunttanamo/KarPur": {
    "id": "karpur",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-08"
+   "easy": false,
+   "own": true
   },
   "GTTeancum/OpenH3M": {
    "id": "openh3m",
@@ -2380,6 +2388,12 @@
    "easy": true,
    "own": false,
    "since": "2026-10-31"
+  },
+  "loremipsum1077/NSD3Recomp": {
+   "id": "nsd3recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-03"
   },
   "LucaPazienza/gravityrush_pc": {
    "id": "gravityrush-pc",
@@ -3343,9 +3357,8 @@
   },
   "OpenSmash-Ultimate/OpenSmash-Ultimate": {
    "id": "opensmash-ultimate",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-28"
+   "easy": false,
+   "own": true
   },
   "opentyrian/opentyrian": {
    "id": "opentyrian",
@@ -3773,11 +3786,6 @@
    "own": false,
    "since": "2026-10-26"
   },
-  "robertoaraujo77/MC_LA_Recompiled": {
-   "id": "mc-la-recompiled",
-   "easy": false,
-   "own": false
-  },
   "RodoLy/HarvestMoonAnimalParadeRecomp": {
    "id": "harvestmoonanimalparaderecomp",
    "easy": true,
@@ -4026,6 +4034,11 @@
    "easy": false,
    "own": false
   },
+  "shad0w77-code/MC_LA_Recompiled": {
+   "id": "mc-la-recompiled",
+   "easy": false,
+   "own": false
+  },
   "Shagg88/Athelas": {
    "id": "athelas",
    "easy": false,
@@ -4074,8 +4087,9 @@
   },
   "SickSartori/mc3port": {
    "id": "mc3port",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-04"
   },
   "sidreshot/openMERC": {
    "id": "openmerc",
@@ -4135,12 +4149,6 @@
    "id": "blastcorps-recomp",
    "easy": false,
    "own": false
-  },
-  "SlickAmogus/silent-hill-decomp": {
-   "id": "silent-hill-decomp",
-   "easy": true,
-   "own": false,
-   "since": "2026-10-26"
   },
   "smm2recomp/smm2recomp": {
    "id": "smm2recomp",
@@ -4513,8 +4521,9 @@
   },
   "TekRantGaming/angry-birds-re-hatched-collection": {
    "id": "angry-birds-re-hatched-collection",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-04"
   },
   "TekRantGaming/Battlefield-1943-Reborn": {
    "id": "battlefield-1943-reborn",
@@ -4529,8 +4538,9 @@
   },
   "TekRantGaming/earthworm-jim-hd-recompiled": {
    "id": "earthworm-jim-hd-recompiled",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-04"
   },
   "TekRantGaming/king-kong-recompiled": {
    "id": "king-kong-recompiled",
@@ -4554,13 +4564,15 @@
   },
   "TekRantGaming/south-park-tenormans-revenge-recompiled": {
    "id": "south-park-tenormans-revenge-recompiled",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-04"
   },
   "TekRantGaming/south-park-tower-defense-recompiled": {
    "id": "south-park-tower-defense-recompiled",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-04"
   },
   "TekRantGaming/Trials-ReVolution-Collection": {
    "id": "trials-revolution-collection",
@@ -4897,9 +4909,8 @@
   },
   "vfjoo888/Super3D": {
    "id": "super3d",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-28"
+   "easy": false,
+   "own": false
   },
   "vfjoo888/SuperWonders": {
    "id": "superwonders",
@@ -4930,9 +4941,8 @@
   },
   "VinceIP/fci-recomp": {
    "id": "fci-recomp",
-   "easy": true,
-   "own": false,
-   "since": "2026-10-31"
+   "easy": false,
+   "own": true
   },
   "vini1264/DOA1U-XBERecomp": {
    "id": "doa1u-xberecomp",
