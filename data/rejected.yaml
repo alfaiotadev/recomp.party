@@ -1101,3 +1101,16 @@
 - repo: DabDavis/perfect-dark-dabs-mod
   reason: A gameplay mod of the listed Perfect Dark PC port, not a port of its own.
   date: 2026-12-02
+- repo: AETHER-AR/aether-ar
+  reason: This is a mixed-reality mod/distribution built on BT3-Recomp, not a
+    standalone static recompilation or source port repository with its own
+    playable build.
+  date: 2026-12-04
+- repo: EvilNathan/gow2-android-build-kit
+  reason: The project is still in active development and not yet fully playable
+    (character movement under stick input is currently blocked).
+  date: 2026-12-04
+- repo: sausage88/OrangeBox-PS4
+  reason: The repository lacks C/C++ source code to support a PS4 native engine
+    port, indicating a suspicious binary release.
+  date: 2026-12-04

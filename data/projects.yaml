@@ -1116,6 +1116,12 @@
   kind: port
   wikidata: Q2084001
   added: 2026-11-07
+- repo: RodoLy/HMMMGC
+  game: "Harvest Moon: Magical Melody"
+  platform: gc
+  kind: port
+  wikidata: Q2291672
+  added: 2026-12-04
 - repo: sonsegajp/Kirby-Air-Ride-Recompiled
   game: Kirby Air Ride
   platform: gc
@@ -1479,6 +1485,14 @@
   based_on: [WitherBlitz/NSMB-Wii-Multiplayer-Recompilation]
   wikidata: Q170410
   added: 2026-12-02
+- repo: timschneeb/nsmbw-nx
+  game: New Super Mario Bros. Wii
+  platform: wii
+  kind: port
+  tool: WiiCompiled
+  based_on: [WitherBlitz/NSMB-Wii-Recompilation]
+  wikidata: Q170410
+  added: 2026-12-04
 - repo: WitherBlitz/NSMB-Wii-Multiplayer-Recompilation
   game: New Super Mario Bros. Wii
   platform: wii
@@ -2085,6 +2099,12 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
+- repo: bangmcpe3321/sp2recomp
+  game: Splatoon 2
+  platform: switch
+  kind: recomp
+  wikidata: Q28129061
+  added: 2026-12-04
 - repo: CyriacFR/Kalamar
   game: Splatoon 3
   platform: switch
@@ -3000,6 +3020,12 @@
   kind: recomp
   wikidata: Q2421908
   added: 2026-11-13
+- repo: Fabiano-Gelain/YsRecomp
+  game: Ys Book I & II
+  platform: pce
+  kind: recomp
+  tool: PCERecomp
+  added: 2026-12-04
 
 # --- Master System ---------------------------------------------------------------
 - repo: mstan/SonicTheHedgehogSMSRecomp
@@ -3662,6 +3688,12 @@
   based_on: [psxrecomp/psxrecomp]
   wikidata: Q6150799
   added: 2026-11-01
+- repo: SlickAmogus/sh1pc
+  game: Silent Hill
+  platform: ps1
+  kind: port
+  wikidata: Q753164
+  added: 2026-12-04
 - repo: SlickAmogus/silent-hill-decomp
   game: Silent Hill
   platform: ps1
@@ -4236,6 +4268,12 @@
   based_on: [AshfordFamily/recvx-decomp]
   wikidata: Q1050284
   added: 2026-10-28
+- repo: sergiomanzur/Ashfords-Halberd
+  game: "Resident Evil Code: Veronica X"
+  platform: ps2
+  kind: port
+  wikidata: Q1050284
+  added: 2026-12-04
 - repo: danisandoval/fukami
   game: Ridge Racer V
   platform: ps2
@@ -4309,12 +4347,26 @@
   based_on: [Raikaru/Persona4-Decompilation]
   wikidata: Q568609
   added: 2026-12-03
+- repo: coasterpop/Project-GeoFortress
+  game: Shining Force EXA
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q3482223
+  added: 2026-12-04
 - repo: TheRealAfsan/Shinobi-PS2-Recomp
   game: Shinobi
   platform: ps2
   kind: recomp
   wikidata: Q2327011
   added: 2026-11-13
+- repo: TheBozos/Shinobido_WOTN_Recomp
+  game: "Shinobido: Way of the Ninja"
+  platform: ps2
+  kind: recomp
+  tool: BozoEngine
+  wikidata: Q5675917
+  added: 2026-12-04
 - repo: SirBraga/silent-hill-origins-recomp
   game: "Silent Hill: Origins"
   platform: ps2
@@ -4513,6 +4565,13 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q1153708
   added: 2026-10-31
+- repo: Leonardorobertomotalvao/demons-souls-pc
+  game: Demon's Souls
+  platform: ps3
+  kind: port
+  tool: XenonRecomp
+  wikidata: Q1153708
+  added: 2026-12-04
 - repo: timboat/demons-souls-recomp
   game: Demon's Souls
   platform: ps3
@@ -4856,6 +4915,13 @@
   based_on: [T3CHNOLOG1C/SacredFire]
   wikidata: Q42568165
   added: 2026-10-28
+- repo: finalpantasy/everybodys-golf-ps4-pc-port
+  game: Everybody's Golf
+  platform: ps4
+  kind: port
+  based_on: [rcostanza/resogun-recomp]
+  wikidata: Q15726993
+  added: 2026-12-04
 - repo: ItalianKuze/port-ga-gotoku
   game: "Fist of the North Star: Lost Paradise"
   platform: ps4
@@ -5233,6 +5299,11 @@
   kind: recomp
   wikidata: Q3321551
   added: 2026-10-28
+- repo: Saumayd/Persona2-PSP-Recomp
+  game: Persona 2
+  platform: psp
+  kind: recomp
+  added: 2026-12-04
 - repo: zmbkilla/PSP2I_Recomp
   game: Phantasy Star Portable 2 Infinity
   platform: psp
@@ -5307,6 +5378,13 @@
   based_on: [luisxl15/vitaRT, luisxl15/GOD-OF-WAR-HD-COLLECTION]
   wikidata: Q5576061
   added: 2026-11-30
+- repo: aggc01/phantasy-star-nova-recomp
+  game: Phantasy Star Nova
+  platform: vita
+  kind: recomp
+  based_on: [TheLostPantheon/nativ]
+  wikidata: Q16267738
+  added: 2026-12-04
 - repo: vita-recomps/utakata
   game: "Shinobido 2: Revenge of Zen"
   platform: vita
@@ -5341,6 +5419,14 @@
   tool: XboxXBE-Recomp
   wikidata: Q161202
   added: 2026-11-01
+- repo: M1LT0N3R2431/007-Project-Russia
+  game: "007: From Russia with Love"
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  based_on: [TGP482/007FRWL-XBERecomp]
+  wikidata: Q1783005
+  added: 2026-12-04
 - repo: TGP482/007FRWL-XBERecomp
   game: "007: From Russia With Love"
   platform: xbox
@@ -5402,6 +5488,12 @@
   tool: XboxXBE-Recomp
   wikidata: Q2891561
   added: 2026-11-17
+- repo: Katon17/black-linux
+  game: Black
+  platform: xbox
+  kind: recomp
+  wikidata: Q880040
+  added: 2026-12-04
 - repo: TGP482/BLACK-XBERecomp
   game: Black
   platform: xbox
@@ -5927,6 +6019,12 @@
   based_on: [OAleex/OpenShao]
   wikidata: Q1313975
   added: 2026-11-23
+- repo: spy-jam/MVP05-Plus
+  game: MVP Baseball 2005
+  platform: xbox
+  kind: recomp
+  wikidata: Q3841700
+  added: 2026-12-04
 - repo: antoxa2584x/nfsc-sw
   game: "Need for Speed: Carbon"
   platform: xbox
@@ -6061,6 +6159,12 @@
   tool: Xbox XBE Recomp
   wikidata: Q1139501
   added: 2026-11-20
+- repo: PanosK92/sega_gt_online_recompilation
+  game: Sega GT Online
+  platform: xbox
+  kind: recomp
+  wikidata: Q140529680
+  added: 2026-12-04
 - repo: FlyinRabit205/STH-Recompiled
   game: Shadow the Hedgehog
   platform: xbox
@@ -6605,6 +6709,27 @@
   kind: recomp
   wikidata: Q380918
   added: 2026-11-04
+- repo: arieco57/bo3-recomp
+  game: "Call of Duty: Black Ops III"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q19789342
+  added: 2026-12-04
+- repo: yassinsolim/bo3-recomp
+  game: "Call of Duty: Black Ops III"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q19789342
+  added: 2026-12-04
+- repo: yassinsolim/ghosts-recomp
+  game: "Call of Duty: Ghosts"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q12147068
+  added: 2026-12-04
 - repo: kyokoxdev/mw2nx
   game: "Call of Duty: Modern Warfare 2"
   platform: x360
@@ -7475,6 +7600,13 @@
   kind: port
   tool: ReXGlue
   added: 2026-11-01
+- repo: Kaays/nfscarbon-nx
+  game: "Need for Speed: Carbon"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q219795
+  added: 2026-12-04
 - repo: SpeedBreakerProject/speedbreaker-carbon
   game: "Need for Speed: Carbon"
   platform: x360
@@ -7786,6 +7918,13 @@
   based_on: [Ethanw05/DumbadsSkate3ModdingTools]
   wikidata: Q1653694
   added: 2026-11-12
+- repo: tsapZ/SSARecomp
+  game: "Skylanders: Spyro's Adventure"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q2360842
+  added: 2026-12-04
 - repo: BanhMi93P/sleeping-dogs-nx
   game: Sleeping Dogs
   platform: x360
@@ -7986,6 +8125,13 @@
   kind: recomp
   wikidata: Q2712152
   added: 2026-10-28
+- repo: nxoblivion/NXOblivion
+  game: "The Elder Scrolls IV: Oblivion"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q49607
+  added: 2026-12-04
 - repo: Minuteworld94/Dawn-of-the-dragon-recomp
   game: "The Legend of Spyro: Dawn of the Dragon"
   platform: x360
@@ -8204,6 +8350,12 @@
   kind: port
   tool: ReXGlue
   added: 2026-11-15
+- repo: ramonDias07/XMOW-nx
+  game: "X-Men Origins: Wolverine - Uncaged Edition"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  added: 2026-12-04
 - repo: CrownParkComputing/Xbox360-Native-Ports
   game: Xbox 360 native recompilations
   platform: x360
@@ -8481,6 +8633,13 @@
   kind: port
   wikidata: Q641684
   added: 2026-11-25
+- repo: LeoDeadware/HoMM4Deadware
+  game: Heroes of Might and Magic IV
+  platform: pc
+  kind: port
+  tool: x86recomp
+  wikidata: Q641684
+  added: 2026-12-04
 - repo: livmaster-dev/HommaRe-public
   game: Heroes of Might and Magic V
   platform: pc
@@ -8540,6 +8699,12 @@
   kind: recomp
   wikidata: Q219795
   added: 2026-12-03
+- repo: Buyukcaglar/NFS3
+  game: "Need for Speed III: Hot Pursuit"
+  platform: pc
+  kind: recomp
+  wikidata: Q1139007
+  added: 2026-12-04
 - repo: ZloiKILLER/nfs3recompiled-android
   game: "Need for Speed III: Hot Pursuit"
   platform: pc
@@ -8909,6 +9074,14 @@
   added: 2026-11-29
 
 # --- iOS -------------------------------------------------------------------------
+- repo: Tralalerotralala-png/Castlevania-GoS-Android
+  game: "Castlevania: Grimoire of Souls"
+  platform: ios
+  kind: recomp
+  tool: GoSRecomp
+  based_on: [BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp]
+  wikidata: Q76856840
+  added: 2026-12-04
 - repo: YuriDrak/mikuflick-recomp
   game: Miku Flick/02
   platform: ios
@@ -8917,6 +9090,11 @@
   added: 2026-11-27
 
 # --- Arcade ----------------------------------------------------------------------
+- repo: QuietClubGames/ReBusters2nd
+  game: "Beast Busters: Second Nightmare"
+  platform: arcade
+  kind: recomp
+  added: 2026-12-04
 - repo: tmcleroy/cps2recomp
   game: Capcom CPS-2 arcade games
   platform: arcade
@@ -9134,6 +9312,13 @@
   kind: recomp
   wikidata: Q7934911
   added: 2026-11-27
+- repo: lialan/chihiro-recomp
+  game: Virtua Cop 3
+  platform: arcade
+  kind: recomp
+  tool: xboxrecomp
+  wikidata: Q7934911
+  added: 2026-12-04
 - repo: mr-finster/vf1-recomp
   game: Virtua Fighter
   platform: arcade
