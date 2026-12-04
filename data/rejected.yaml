@@ -1114,3 +1114,20 @@
   reason: The repository lacks C/C++ source code to support a PS4 native engine
     port, indicating a suspicious binary release.
   date: 2026-12-04
+- repo: M1LT0N3R2431/007-Project-Russia
+  reason: Repackages TGP482's existing Xbox recomp onto a generic Android host
+    rather than doing its own recompilation; thin repo, APK-only debug build,
+    playability unproven.
+  date: 2026-12-04
+- repo: spy-jam/MVP05-Plus
+  reason: Launcher/enhancement wrapper built on Mad Dog's existing PC port (which
+    did the recompilation), not its own recompilation.
+  date: 2026-12-04
+- repo: sergiomanzur/Ashfords-Halberd
+  reason: Repackaging/enhancement of the already-listed recvx-enhanced-port, with
+    no published playable release.
+  date: 2026-12-04
+- repo: Tralalerotralala-png/Castlevania-GoS-Android
+  reason: Builder/GUI wrapper that repackages BLSNCVS/GoSRecomp's existing
+    recompilation for Android, not its own recompilation work.
+  date: 2026-12-04

@@ -1119,7 +1119,7 @@
 - repo: RodoLy/HMMMGC
   game: "Harvest Moon: Magical Melody"
   platform: gc
-  kind: port
+  kind: recomp
   wikidata: Q2291672
   added: 2026-12-04
 - repo: sonsegajp/Kirby-Air-Ride-Recompiled
@@ -1488,7 +1488,7 @@
 - repo: timschneeb/nsmbw-nx
   game: New Super Mario Bros. Wii
   platform: wii
-  kind: port
+  kind: recomp
   tool: WiiCompiled
   based_on: [WitherBlitz/NSMB-Wii-Recompilation]
   wikidata: Q170410
@@ -3025,6 +3025,7 @@
   platform: pce
   kind: recomp
   tool: PCERecomp
+  wikidata: Q3262153
   added: 2026-12-04
 
 # --- Master System ---------------------------------------------------------------
@@ -3693,12 +3694,6 @@
   platform: ps1
   kind: port
   wikidata: Q753164
-  added: 2026-12-04
-- repo: SlickAmogus/silent-hill-decomp
-  game: Silent Hill
-  platform: ps1
-  kind: port
-  wikidata: Q753164
   added: 2026-10-28
 - repo: GTTeancum/SpideyPS1recomp
   game: "Spider-Man (1995) / Spider-Man 2: Enter Electro"
@@ -4268,12 +4263,6 @@
   based_on: [AshfordFamily/recvx-decomp]
   wikidata: Q1050284
   added: 2026-10-28
-- repo: sergiomanzur/Ashfords-Halberd
-  game: "Resident Evil Code: Veronica X"
-  platform: ps2
-  kind: port
-  wikidata: Q1050284
-  added: 2026-12-04
 - repo: danisandoval/fukami
   game: Ridge Racer V
   platform: ps2
@@ -4568,8 +4557,9 @@
 - repo: Leonardorobertomotalvao/demons-souls-pc
   game: Demon's Souls
   platform: ps3
-  kind: port
-  tool: XenonRecomp
+  kind: recomp
+  tool: ps3recomp
+  based_on: [JonathanDC64/ps3recomp]
   wikidata: Q1153708
   added: 2026-12-04
 - repo: timboat/demons-souls-recomp
@@ -4920,7 +4910,7 @@
   platform: ps4
   kind: port
   based_on: [rcostanza/resogun-recomp]
-  wikidata: Q15726993
+  wikidata: Q30607545
   added: 2026-12-04
 - repo: ItalianKuze/port-ga-gotoku
   game: "Fist of the North Star: Lost Paradise"
@@ -5300,9 +5290,10 @@
   wikidata: Q3321551
   added: 2026-10-28
 - repo: Saumayd/Persona2-PSP-Recomp
-  game: Persona 2
+  game: "Persona 2: Innocent Sin / Eternal Punishment"
   platform: psp
   kind: recomp
+  note: Recompiles both PSP titles — Innocent Sin and Eternal Punishment — as native Windows games.
   added: 2026-12-04
 - repo: zmbkilla/PSP2I_Recomp
   game: Phantasy Star Portable 2 Infinity
@@ -5419,14 +5410,6 @@
   tool: XboxXBE-Recomp
   wikidata: Q161202
   added: 2026-11-01
-- repo: M1LT0N3R2431/007-Project-Russia
-  game: "007: From Russia with Love"
-  platform: xbox
-  kind: recomp
-  tool: XboxXBE-Recomp
-  based_on: [TGP482/007FRWL-XBERecomp]
-  wikidata: Q1783005
-  added: 2026-12-04
 - repo: TGP482/007FRWL-XBERecomp
   game: "007: From Russia With Love"
   platform: xbox
@@ -6019,12 +6002,6 @@
   based_on: [OAleex/OpenShao]
   wikidata: Q1313975
   added: 2026-11-23
-- repo: spy-jam/MVP05-Plus
-  game: MVP Baseball 2005
-  platform: xbox
-  kind: recomp
-  wikidata: Q3841700
-  added: 2026-12-04
 - repo: antoxa2584x/nfsc-sw
   game: "Need for Speed: Carbon"
   platform: xbox
@@ -8636,7 +8613,7 @@
 - repo: LeoDeadware/HoMM4Deadware
   game: Heroes of Might and Magic IV
   platform: pc
-  kind: port
+  kind: recomp
   tool: x86recomp
   wikidata: Q641684
   added: 2026-12-04
@@ -9074,14 +9051,6 @@
   added: 2026-11-29
 
 # --- iOS -------------------------------------------------------------------------
-- repo: Tralalerotralala-png/Castlevania-GoS-Android
-  game: "Castlevania: Grimoire of Souls"
-  platform: ios
-  kind: recomp
-  tool: GoSRecomp
-  based_on: [BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp]
-  wikidata: Q76856840
-  added: 2026-12-04
 - repo: YuriDrak/mikuflick-recomp
   game: Miku Flick/02
   platform: ios
