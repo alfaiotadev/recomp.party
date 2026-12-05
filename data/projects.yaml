@@ -1471,7 +1471,9 @@
 - repo: Grarak/mh3-wii
   game: Monster Hunter Tri
   platform: wii
-  kind: port
+  kind: recomp
+  based_on: [patchzyy/Wiicompiled]
+  wikidata: Q2312881
   added: 2026-12-05
 - repo: krisztsa/OceanTriRecomp
   game: Monster Hunter Tri
@@ -2471,6 +2473,14 @@
   based_on: [kayochiaradia/mtf-recomp, valentderah/totk-pc-recomp, peiikai/LASRecomp, ly05010419/MacNativeGames, seedds/nxnative, Revivedx/SavageWindRecomp]
   wikidata: Q136231667
   added: 2026-11-25
+- repo: Cloudiny/orb-ps5-recomp
+  game: Orbitals
+  platform: switch2
+  kind: recomp
+  tool: SwitchRecomp
+  based_on: [Dimi-Sama/OrbitalsPCRecomp]
+  wikidata: Q137363789
+  added: 2026-12-05
 - repo: Dimi-Sama/OrbitalsPCRecomp
   game: Orbitals
   platform: switch2
@@ -6921,6 +6931,7 @@
   platform: x360
   kind: recomp
   tool: ReXGlue
+  note: "Both Xbox 360 games in one Android app: Dark Souls and Dark Souls II: Scholar of the First Sin, statically recompiled with ReXGlue."
   added: 2026-12-05
 - repo: Lazaer-YZY/ds2-sotfs-recomp
   game: "Dark Souls II: Scholar of the First Sin"
@@ -8922,6 +8933,7 @@
   platform: pc
   kind: recomp
   tool: pcrecomp
+  wikidata: Q107424254
   added: 2026-12-05
 - repo: NightSightProductions/RE1-Remake-Recomp
   game: Resident Evil HD Remaster
@@ -9513,13 +9525,6 @@
   kind: tool
   based_on: [seedds/nxnative]
   added: 2026-11-19
-- repo: Cloudiny/orb-ps5-recomp
-  game: Orbitals
-  platform: switch2
-  kind: tool
-  tool: SwitchRecomp
-  based_on: [Dimi-Sama/OrbitalsPCRecomp]
-  added: 2026-12-05
 - repo: TheLostPantheon/nativ
   game: Project Nativ
   platform: vita
