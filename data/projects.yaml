@@ -1089,6 +1089,13 @@
   based_on: [ACreTeam/ac-decomp]
   wikidata: Q5345827
   added: 2026-10-28
+- repo: zwaetschge/ACGC-Android-Port
+  game: Animal Crossing
+  platform: gc
+  kind: port
+  based_on: [ACreTeam/ac-decomp]
+  wikidata: Q5345827
+  added: 2026-12-05
 - repo: kobayashi90/beach_recomp
   game: "Beach Spikers: Virtua Beach Volleyball"
   platform: gc
@@ -1461,6 +1468,13 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q6716555
   added: 2026-12-03
+- repo: Grarak/mh3-wii
+  game: Monster Hunter Tri
+  platform: wii
+  kind: recomp
+  based_on: [patchzyy/Wiicompiled]
+  wikidata: Q2312881
+  added: 2026-12-05
 - repo: krisztsa/OceanTriRecomp
   game: Monster Hunter Tri
   platform: wii
@@ -2410,6 +2424,13 @@
   tool: DKB Recomp
   wikidata: Q133804382
   added: 2026-11-09
+- repo: Cloudiny/hwai-ps5-recomp
+  game: "Hyrule Warriors: Age of Imprisonment"
+  platform: switch2
+  kind: recomp
+  based_on: [Alano6678/hwaoi-recomp]
+  wikidata: Q133804382
+  added: 2026-12-05
 - repo: iCosiSenpai/age-of-decomp
   game: "Hyrule Warriors: Age of Imprisonment"
   platform: switch2
@@ -2452,6 +2473,14 @@
   based_on: [kayochiaradia/mtf-recomp, valentderah/totk-pc-recomp, peiikai/LASRecomp, ly05010419/MacNativeGames, seedds/nxnative, Revivedx/SavageWindRecomp]
   wikidata: Q136231667
   added: 2026-11-25
+- repo: Cloudiny/orb-ps5-recomp
+  game: Orbitals
+  platform: switch2
+  kind: recomp
+  tool: SwitchRecomp
+  based_on: [Dimi-Sama/OrbitalsPCRecomp]
+  wikidata: Q137363789
+  added: 2026-12-05
 - repo: Dimi-Sama/OrbitalsPCRecomp
   game: Orbitals
   platform: switch2
@@ -2460,6 +2489,11 @@
   based_on: [MZ-Labs/SwitchRecomp]
   wikidata: Q137363789
   added: 2026-11-26
+- repo: sinedgiveaways/Orbitals-Together
+  game: Orbitals Deluxe Edition
+  platform: switch2
+  kind: recomp
+  added: 2026-12-05
 - repo: Dittobyte/Recompia
   game: Pokémon Pokopia
   platform: switch2
@@ -3586,6 +3620,13 @@
   based_on: [GabeRealB/parasite-eve-2-decomp]
   wikidata: Q2266405
   added: 2026-11-01
+- repo: omegakatana92/PepsimanRecomp
+  game: Pepsiman
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  wikidata: Q6071939
+  added: 2026-12-05
 - repo: sargon494/PersonaRM
   game: "Persona 2: Eternal Punishment"
   platform: ps1
@@ -3936,6 +3977,12 @@
   kind: port
   wikidata: Q2715810
   added: 2026-11-29
+- repo: YodaMMM/NightfirePort
+  game: "007: Nightfire"
+  platform: ps2
+  kind: port
+  wikidata: Q161188
+  added: 2026-12-05
 - repo: Onaga00/ProjectStonehenge
   game: "Ace Combat 04: Shattered Skies"
   platform: ps2
@@ -4140,6 +4187,13 @@
   kind: recomp
   wikidata: Q845695
   added: 2026-10-28
+- repo: emptystill/gta-lcs-recomp
+  game: "Grand Theft Auto: Liberty City Stories"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q94778
+  added: 2026-12-05
 - repo: batinium/gta-stories-recompiled
   game: "Grand Theft Auto: Liberty City Stories / Vice City Stories"
   platform: ps2
@@ -4201,6 +4255,13 @@
   tool: PS2Recomp
   wikidata: Q4043833
   added: 2026-11-09
+- repo: KushagraSingh78/MotorStormAEPS2Recomp
+  game: "MotorStorm: Arctic Edge"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q24071
+  added: 2026-12-05
 - repo: recomp-code/street-recomp-v3
   game: NBA Street V3
   platform: ps2
@@ -4711,6 +4772,13 @@
   tool: ps3recomp
   wikidata: Q107424221
   added: 2026-11-09
+- repo: nynjardin/motorstorm-apocalypse-recomp
+  game: "MotorStorm: Apocalypse"
+  platform: ps3
+  kind: recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q765985
+  added: 2026-12-05
 - repo: papand7/Motorstorm-PacificRift-Recompilation
   game: "MotorStorm: Pacific Rift"
   platform: ps3
@@ -4802,6 +4870,12 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q2287952
   added: 2026-12-02
+- repo: IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp
+  game: "Yakuza: Dead Souls"
+  platform: ps3
+  kind: recomp
+  wikidata: Q2423348
+  added: 2026-12-05
 
 # --- PlayStation 4 ---------------------------------------------------------------
 - repo: saulob/13-sentinels-aegis-rim-pc
@@ -5574,6 +5648,14 @@
   kind: recomp
   wikidata: Q1923111
   added: 2026-11-03
+- repo: sp00nznet/burnout3
+  game: "Burnout 3: Takedown"
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  based_on: [sp00nznet/xboxrecomp]
+  wikidata: Q2079604
+  added: 2026-12-05
 - repo: xenophobentx/takedawn
   game: "Burnout 3: Takedown"
   platform: xbox
@@ -5845,6 +5927,13 @@
   kind: recomp
   wikidata: Q749023
   added: 2026-12-02
+- repo: jeremybris/I-Ninja-Recompiled
+  game: I-Ninja
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  wikidata: Q3146451
+  added: 2026-12-05
 - repo: MertCNOZ/IndyPort
   game: Indiana Jones and the Emperor's Tomb
   platform: xbox
@@ -5852,6 +5941,14 @@
   based_on: [TGP482/XboxXBERecomp]
   wikidata: Q1661316
   added: 2026-11-25
+- repo: jeremybris/JadeEmpire-Recompiled
+  game: Jade Empire
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  based_on: [TGP482/XboxXBE-Recomp]
+  wikidata: Q1143738
+  added: 2026-12-05
 - repo: TGP482/007Nightfire-XBERecomp
   game: "James Bond 007: Nightfire"
   platform: xbox
@@ -6540,6 +6637,13 @@
   tool: ReXGlue
   wikidata: Q689877
   added: 2026-10-31
+- repo: OpenPortroid/The40thDayRecomp
+  game: "Army of Two: The 40th Day"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q2436570
+  added: 2026-12-05
 - repo: BrewSparrow/ArmyOfTwoTDC-Recomp
   game: "Army of Two: The Devil's Cartel"
   platform: x360
@@ -6822,6 +6926,13 @@
   tool: ReXGlue
   wikidata: Q2299857
   added: 2026-10-28
+- repo: dfdx047/Bonfire
+  game: "Dark Souls & Dark Souls II: Scholar of the First Sin"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  note: "Both Xbox 360 games in one Android app: Dark Souls and Dark Souls II: Scholar of the First Sin, statically recompiled with ReXGlue."
+  added: 2026-12-05
 - repo: Lazaer-YZY/ds2-sotfs-recomp
   game: "Dark Souls II: Scholar of the First Sin"
   platform: x360
@@ -7134,6 +7245,12 @@
   tool: ReXGlue
   wikidata: Q843456
   added: 2026-11-11
+- repo: braaap-stututu/FM3-ReGPU
+  game: Forza Motorsport 3 Ultimate Collection
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  added: 2026-12-05
 - repo: 0herculabs/hl360-forza4
   game: Forza Motorsport 4
   platform: x360
@@ -7223,6 +7340,13 @@
   tool: ReXGlue
   wikidata: Q2313070
   added: 2026-11-20
+- repo: mrnecromancer247/ghostbusters-reconnected
+  game: "Ghostbusters: The Video Game"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1514853
+  added: 2026-12-05
 - repo: CaiusCodes/GoldenEye-007-XBLA-PC-Recomp
   game: GoldenEye 007
   platform: x360
@@ -8394,6 +8518,12 @@
   based_on: [yaz0r/FITD]
   wikidata: Q5075219
   added: 2026-11-03
+- repo: zwaetschge/assassins-creed-2-android
+  game: Assassin's Creed II
+  platform: pc
+  kind: recomp
+  wikidata: Q211735
+  added: 2026-12-05
 - repo: zwaetschge/assassins-creed-android
   game: "Assassin's Creed: Director's Cut"
   platform: pc
@@ -8658,6 +8788,12 @@
   kind: port
   wikidata: Q692360
   added: 2026-11-10
+- repo: zwaetschge/mewgenics-android
+  game: Mewgenics
+  platform: pc
+  kind: port
+  wikidata: Q116030507
+  added: 2026-12-05
 - repo: singlemate/RunnerRecompiled
   game: Mirror's Edge
   platform: pc
@@ -8792,6 +8928,13 @@
   kind: port
   wikidata: Q1248594
   added: 2026-11-04
+- repo: PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid
+  game: "Resident Evil 5: Gold Edition"
+  platform: pc
+  kind: recomp
+  tool: pcrecomp
+  wikidata: Q107424254
+  added: 2026-12-05
 - repo: NightSightProductions/RE1-Remake-Recomp
   game: Resident Evil HD Remaster
   platform: pc
@@ -9016,6 +9159,11 @@
   tool: armrecomp
   wikidata: Q339814
   added: 2026-12-02
+- repo: mrbaazzman/Asphalt6-Native
+  game: "Asphalt 6: Adrenaline HD"
+  platform: android
+  kind: recomp
+  added: 2026-12-05
 - repo: jessicanataliagta/BackStabRecomp
   game: BackStab HD
   platform: android
