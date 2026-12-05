@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:02:02.283Z",
+ "generatedAt": "2026-12-05T19:17:35.868Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -1712,8 +1712,9 @@
   },
   "HayatoG/iss_pc": {
    "id": "iss-pc",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-05"
   },
   "HayatoG/tlg_pc": {
    "id": "tlg-pc",
@@ -2221,7 +2222,7 @@
   "kerokline/BreathOfFire3PCPort": {
    "id": "breathoffire3pcport",
    "easy": false,
-   "own": false
+   "own": true
   },
   "KG2G/vcop3-recomp": {
    "id": "vcop3-recomp",
@@ -2431,7 +2432,7 @@
   "LuvAbyss/B3-Express": {
    "id": "b3-express",
    "easy": false,
-   "own": false
+   "own": true
   },
   "m1ndcrap/Sega-Superstars-Tennis-ReMatch": {
    "id": "sega-superstars-tennis-rematch",
@@ -4147,6 +4148,12 @@
    "easy": false,
    "own": false
   },
+  "sinedgiveaways/Orbitals-Together": {
+   "id": "orbitals-together",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-05"
+  },
   "SirBraga/silent-hill-origins-recomp": {
    "id": "silent-hill-origins-recomp",
    "easy": false,
@@ -4268,6 +4275,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-05"
+  },
+  "sp00nznet/burnout3": {
+   "id": "burnout3",
+   "easy": false,
+   "own": false
   },
   "sp00nznet/Rampage": {
    "id": "rampage",
@@ -4909,8 +4921,9 @@
   },
   "valentderah/totk-pc-recomp": {
    "id": "totk-pc-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-05"
   },
   "VantageEX/infamous-first-light-pc": {
    "id": "infamous-first-light-pc",
@@ -5227,6 +5240,11 @@
   },
   "yngvifreyr1810/PowerfulMoon": {
    "id": "powerfulmoon",
+   "easy": false,
+   "own": false
+  },
+  "YodaMMM/NightfirePort": {
+   "id": "nightfireport",
    "easy": false,
    "own": false
   },
