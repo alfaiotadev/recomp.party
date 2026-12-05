@@ -1131,3 +1131,30 @@
   reason: Builder/GUI wrapper that repackages BLSNCVS/GoSRecomp's existing
     recompilation for Android, not its own recompilation work.
   date: 2026-12-04
+- repo: kewalker/gba-core
+  reason: This is an openFPGA/FPGA hardware core for Analogue Pocket, not a static
+    recompilation or native source port that runs on PC/console OS.
+  date: 2026-12-05
+- repo: ProtectorProvide71/gta-6-pc-port
+  reason: README describes a fake 'GTA 6 PC port/cheat' with only 1 kB of C++ and
+    a suspicious release archive, not a real playable recompilation or source
+    port.
+  date: 2026-12-05
+- repo: aidencantcode/SwitchUNative
+  reason: It is a launcher and frontend built on top of another project (Peanuts
+    Native), and launchers are excluded.
+  date: 2026-12-05
+- repo: Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO
+  reason: It is a general PS3-to-PS5 game packaging tool built around RPCS3
+    emulation, not a game-specific port or static recompiler toolchain.
+  date: 2026-12-05
+- repo: teclilla18/sonic-heroes-recomp
+  reason: It is an early work-in-progress static recompilation without a playable
+    release.
+  date: 2026-12-05
+- repo: TheWishin/OpenRecomp-FGC
+  reason: Launcher for recomps, not a game-specific static recompilation or source port
+  date: 2026-12-05
+- repo: VR-WakerHD/VR-WakerHD
+  reason: It is a VR mod built on a recompilation, not a standalone native port.
+  date: 2026-12-05
