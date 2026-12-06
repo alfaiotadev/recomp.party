@@ -504,6 +504,14 @@
   tool: N64Recomp
   wikidata: Q64620866
   added: 2026-10-28
+- repo: n64hub/donald-duck-goin-quackers-recomp
+  game: "Donald Duck: Goin' Quackers"
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  based_on: [n64hub/rayman-2-recomp]
+  wikidata: Q645418
+  added: 2026-12-06
 - repo: Rainchus/Donkey-Kong-64-Recompiled
   game: Donkey Kong 64
   platform: n64
@@ -633,6 +641,14 @@
   based_on: [N64Recomp/N64Recomp]
   wikidata: Q13743368
   added: 2026-11-15
+- repo: n64hub/mario-golf-recomp
+  game: Mario Golf
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  based_on: [monde-lointain/mariogolf64]
+  wikidata: Q1758447
+  added: 2026-12-06
 - repo: HarbourMasters/SpaghettiKart
   game: Mario Kart 64
   platform: n64
@@ -1620,6 +1636,12 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q843131
   added: 2026-10-31
+- repo: kensaiken/TvC-Stars
+  game: "Tatsunoko vs. Capcom: Ultimate All-Stars"
+  platform: wii
+  kind: recomp
+  wikidata: Q2556692
+  added: 2026-12-06
 - repo: Apolinario-coder/SkyRecomp
   game: "The Legend of Zelda: Skyward Sword"
   platform: wii
@@ -2059,6 +2081,12 @@
   based_on: [peiikai/LASRecomp, Hexveil404/PokeZ-ARecomp]
   wikidata: Q105688771
   added: 2026-11-11
+- repo: fabioschmidt01/PokeL-ARecomp
+  game: "Pokémon Legends: Arceus"
+  platform: switch
+  kind: recomp
+  wikidata: Q105688771
+  added: 2026-12-06
 - repo: linuxopt/pla-recomp
   game: "Pokémon Legends: Arceus"
   platform: switch
@@ -2194,6 +2222,20 @@
   based_on: [Simon3Sarkis/super-odyssey-pc-recomp]
   wikidata: Q28234671
   added: 2026-11-18
+- repo: ZabianGaming/OpenJamboree
+  game: Super Mario Party Jamboree
+  platform: switch
+  kind: recomp
+  tool: SwitchRecomp
+  wikidata: Q126723011
+  added: 2026-12-06
+- repo: ElKiro1311/smrpg-recompiled-android
+  game: Super Mario RPG
+  platform: switch
+  kind: recomp
+  tool: LASRecomp
+  wikidata: Q119822934
+  added: 2026-12-06
 - repo: ElKiro1311/smrpg-recompiled
   game: Super Mario RPG (2023)
   platform: switch
@@ -2834,6 +2876,12 @@
   kind: recomp
   wikidata: Q2611741
   added: 2026-11-15
+- repo: peachpuppy/Project-Ivalice-Playtest
+  game: "Final Fantasy Tactics A2: Grimoire of the Rift"
+  platform: nds
+  kind: recomp
+  wikidata: Q2334671
+  added: 2026-12-06
 - repo: BoneyKK/Bright-Dawn
   game: "Golden Sun: Dark Dawn"
   platform: nds
@@ -4607,6 +4655,13 @@
   based_on: [HDErick/OpenBLOPS-NX]
   wikidata: Q207986
   added: 2026-11-29
+- repo: timboat/dark-souls-ps3-recomp
+  game: Dark Souls
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  wikidata: Q1166232
+  added: 2026-12-06
 - repo: JonathanDC64/DemonsSoulsRecomp
   game: Demon's Souls
   platform: ps3
@@ -4772,6 +4827,13 @@
   tool: ps3recomp
   wikidata: Q107424221
   added: 2026-11-09
+- repo: ps4star/WeissRecomp
+  game: "Lightning Returns: Final Fantasy XIII"
+  platform: ps3
+  kind: port
+  tool: XRC
+  wikidata: Q2155150
+  added: 2026-12-06
 - repo: nynjardin/motorstorm-apocalypse-recomp
   game: "MotorStorm: Apocalypse"
   platform: ps3
@@ -5242,6 +5304,14 @@
   kind: port
   wikidata: Q126199700
   added: 2026-11-14
+- repo: imnotsharingmyname/AstroPlayroom
+  game: Astro's Playroom
+  platform: ps5
+  kind: port
+  tool: AnyPS5
+  based_on: [imnotsharingmyname/pcportastrobot]
+  wikidata: Q126199700
+  added: 2026-12-06
 - repo: SulphurS16/Regaliant
   game: Demon's Souls (2020)
   platform: ps5
@@ -6298,6 +6368,12 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q943546
   added: 2026-11-17
+- repo: AmarilloNL/ssx3-recomp
+  game: SSX 3
+  platform: xbox
+  kind: recomp
+  wikidata: Q3460038
+  added: 2026-12-06
 - repo: koenhendriks/SSX3-recomp
   game: SSX 3
   platform: xbox
@@ -6338,6 +6414,13 @@
   platform: xbox
   kind: recomp
   added: 2026-11-04
+- repo: Kerubu/hotd3-recomp
+  game: The House of the Dead III
+  platform: xbox
+  kind: recomp
+  based_on: [KG2G/vcop3-recomp]
+  wikidata: Q2409688
+  added: 2026-12-06
 - repo: lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-
   game: "The Incredible Hulk: Ultimate Destruction"
   platform: xbox
@@ -6735,6 +6818,13 @@
   based_on: [ChanseyIsTheBest/renut_nx_ultimate_base]
   wikidata: Q886391
   added: 2026-11-24
+- repo: james2doyle/borderlands-2-android-recomp
+  game: Borderlands 2
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q893422
+  added: 2026-12-06
 - repo: secretpray/burnout-revenge
   game: Burnout Revenge
   platform: x360
@@ -7450,6 +7540,13 @@
   tool: ReXGlue
   wikidata: Q137802
   added: 2026-11-14
+- repo: madebyjordan/halo-3
+  game: Halo 3
+  platform: x360
+  kind: port
+  based_on: [summers-aaron/halo-3]
+  wikidata: Q137802
+  added: 2026-12-06
 - repo: summers-aaron/halo-3
   game: Halo 3
   platform: x360
@@ -7856,6 +7953,14 @@
   kind: recomp
   wikidata: Q917588
   added: 2026-11-30
+- repo: braaap-stututu/PGR3-ReGPU-recomp
+  game: Project Gotham Racing 3
+  platform: x360
+  kind: recomp
+  tool: ReXenon, ReGPU
+  based_on: [zer0ducksgiven/ReXenon, zer0ducksgiven/ReGPU, zer0ducksgiven/PGR4-ReGPU]
+  wikidata: Q782279
+  added: 2026-12-06
 - repo: beatrixzy/PGR4-Recomp
   game: Project Gotham Racing 4
   platform: x360
@@ -7937,6 +8042,13 @@
   tool: ReXGlue
   wikidata: Q2020055
   added: 2026-11-02
+- repo: TGP482/SaintsRow-XEXRecomp
+  game: Saints Row
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q2020055
+  added: 2026-12-06
 - repo: whompay/SaintsReborn
   game: Saints Row
   platform: x360
@@ -8262,6 +8374,13 @@
   tool: ReXGlue
   wikidata: Q1136162
   added: 2026-12-03
+- repo: yishirou-01/wasteland-recomp
+  game: Tony Hawk's American Wasteland
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q2005546
+  added: 2026-12-06
 - repo: theokyr/Project8Recomp
   game: Tony Hawk's Project 8
   platform: x360

@@ -1158,3 +1158,16 @@
 - repo: VR-WakerHD/VR-WakerHD
   reason: It is a VR mod built on a recompilation, not a standalone native port.
   date: 2026-12-05
+- repo: 0xNikilite/oboromi
+  reason: This is an experimental Nintendo Switch 2 emulator project, not a static
+    recompilation, source port, or recompiler toolchain.
+  date: 2026-12-06
+- repo: davidptrssvea/Time-Crisis-5-recomp
+  reason: This is a launcher/compatibility wrapper for the existing 64-bit Windows
+    PC version of Time Crisis 5, not a static recompilation or source port.
+  date: 2026-12-06
+- repo: InfinityMP/mkwmp
+  reason: This is an online multiplayer mod for an existing recompilation
+    (mkw-recomp), not a standalone game recompilation, source port, or
+    recompiler tool.
+  date: 2026-12-06
