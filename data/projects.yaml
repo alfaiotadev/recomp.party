@@ -2229,13 +2229,6 @@
   tool: SwitchRecomp
   wikidata: Q126723011
   added: 2026-12-06
-- repo: ElKiro1311/smrpg-recompiled-android
-  game: Super Mario RPG
-  platform: switch
-  kind: recomp
-  tool: LASRecomp
-  wikidata: Q119822934
-  added: 2026-12-06
 - repo: ElKiro1311/smrpg-recompiled
   game: Super Mario RPG (2023)
   platform: switch
@@ -2244,6 +2237,13 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q119822934
   added: 2026-11-25
+- repo: ElKiro1311/smrpg-recompiled-android
+  game: Super Mario RPG (2023)
+  platform: switch
+  kind: recomp
+  tool: LASRecomp
+  wikidata: Q119822934
+  added: 2026-12-06
 - repo: OpenSmash-Ultimate/OpenSmash-Ultimate
   game: Super Smash Bros. Ultimate
   platform: switch
@@ -2880,6 +2880,7 @@
   game: "Final Fantasy Tactics A2: Grimoire of the Rift"
   platform: nds
   kind: recomp
+  tool: ndsrecomp
   wikidata: Q2334671
   added: 2026-12-06
 - repo: BoneyKK/Bright-Dawn
@@ -4827,13 +4828,6 @@
   tool: ps3recomp
   wikidata: Q107424221
   added: 2026-11-09
-- repo: ps4star/WeissRecomp
-  game: "Lightning Returns: Final Fantasy XIII"
-  platform: ps3
-  kind: port
-  tool: XRC
-  wikidata: Q2155150
-  added: 2026-12-06
 - repo: nynjardin/motorstorm-apocalypse-recomp
   game: "MotorStorm: Apocalypse"
   platform: ps3
@@ -5310,7 +5304,7 @@
   kind: port
   tool: AnyPS5
   based_on: [imnotsharingmyname/pcportastrobot]
-  wikidata: Q126199700
+  wikidata: Q96240949
   added: 2026-12-06
 - repo: SulphurS16/Regaliant
   game: Demon's Souls (2020)
@@ -6414,13 +6408,6 @@
   platform: xbox
   kind: recomp
   added: 2026-11-04
-- repo: Kerubu/hotd3-recomp
-  game: The House of the Dead III
-  platform: xbox
-  kind: recomp
-  based_on: [KG2G/vcop3-recomp]
-  wikidata: Q2409688
-  added: 2026-12-06
 - repo: lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-
   game: "The Incredible Hulk: Ultimate Destruction"
   platform: xbox
@@ -7540,13 +7527,6 @@
   tool: ReXGlue
   wikidata: Q137802
   added: 2026-11-14
-- repo: madebyjordan/halo-3
-  game: Halo 3
-  platform: x360
-  kind: port
-  based_on: [summers-aaron/halo-3]
-  wikidata: Q137802
-  added: 2026-12-06
 - repo: summers-aaron/halo-3
   game: Halo 3
   platform: x360
@@ -8046,7 +8026,7 @@
   game: Saints Row
   platform: x360
   kind: recomp
-  tool: XenonRecomp
+  tool: Xbox360XEX-Recomp
   wikidata: Q2020055
   added: 2026-12-06
 - repo: whompay/SaintsReborn
@@ -8878,6 +8858,13 @@
   kind: recomp
   wikidata: Q1299587
   added: 2026-11-24
+- repo: ps4star/WeissRecomp
+  game: "Lightning Returns: Final Fantasy XIII"
+  platform: pc
+  kind: recomp
+  tool: XRC
+  wikidata: Q2155150
+  added: 2026-12-06
 - repo: Aleph-One-Marathon/alephone
   game: "Marathon 2: Durandal"
   platform: pc
@@ -9525,6 +9512,13 @@
   platform: arcade
   kind: recomp
   added: 2026-11-23
+- repo: Kerubu/hotd3-recomp
+  game: The House of the Dead III
+  platform: arcade
+  kind: recomp
+  based_on: [KG2G/vcop3-recomp]
+  wikidata: Q2409688
+  added: 2026-12-06
 - repo: davidptrssvea/HOTD-Scarlet-Dawn-recomp
   game: "The House of the Dead: Scarlet Dawn"
   platform: arcade

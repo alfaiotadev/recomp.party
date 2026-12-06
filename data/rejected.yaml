@@ -1171,3 +1171,12 @@
     (mkw-recomp), not a standalone game recompilation, source port, or
     recompiler tool.
   date: 2026-12-06
+- repo: madebyjordan/halo-3
+  reason: Renamed derivative re-release of the already-listed summers-aaron/halo-3
+    port (shares its Flatpak app id and release scheme, adds an online service),
+    not a distinct independent port.
+  date: 2026-12-06
+- repo: vornoff/neogeo-launcher
+  reason: Whole-system Neo Geo emulator/launcher that runs any AES/MVS/CD title the
+    user supplies, not a recompilation of one specific game.
+  date: 2026-12-06
