@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T20:45:16.152Z",
+ "generatedAt": "2026-12-07T08:25:09.061Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -243,9 +243,8 @@
   },
   "Angle-Brackets/UprisingRecompiled": {
    "id": "uprisingrecompiled",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-06"
+   "easy": false,
+   "own": false
   },
   "anishchandra24/Juiced2-Recompiled": {
    "id": "juiced2-recompiled",
@@ -402,7 +401,7 @@
   "batinium/gta-stories-recompiled": {
    "id": "gta-stories-recompiled",
    "easy": false,
-   "own": false
+   "own": true
   },
   "bbelgg/rs-rearmed": {
    "id": "rs-rearmed",
@@ -701,11 +700,6 @@
   },
   "christiansmmc/BatmanBeginsRecomp": {
    "id": "batmanbeginsrecomp",
-   "easy": false,
-   "own": false
-  },
-  "ChristopherVR/Drakan2PC": {
-   "id": "drakan2pc",
    "easy": false,
    "own": false
   },
@@ -2796,8 +2790,9 @@
   },
   "MnkyArts/ProjectAvalanche": {
    "id": "projectavalanche",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "moesuito/gt4-staticrecomp": {
    "id": "gt4-staticrecomp",
@@ -2823,7 +2818,7 @@
   "MormonFTP-hub/gt5-recomp": {
    "id": "gt5-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "Mortify7612/RallisportChallenge2-decomp": {
    "id": "rallisportchallenge2-decomp",
@@ -2863,6 +2858,11 @@
    "easy": true,
    "own": false,
    "since": "2026-10-30"
+  },
+  "mrbaazzman/Asphalt5-Native": {
+   "id": "asphalt5-native",
+   "easy": false,
+   "own": false
   },
   "mrOt4/babel-recomp": {
    "id": "babel-recomp",
@@ -4728,7 +4728,7 @@
   "TheBozos/SoulCaliburIII_Recomp": {
    "id": "soulcaliburiii-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "TheBozos/TMB_Recomp": {
    "id": "tmb-recomp",
@@ -5141,8 +5141,9 @@
   },
   "williamlavant7-dev/LM2-Recomp": {
    "id": "lm2-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "WistfulHopes/DBZ1": {
    "id": "dbz1",
