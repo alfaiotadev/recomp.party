@@ -1636,6 +1636,13 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q843131
   added: 2026-10-31
+- repo: RenaeTheRaven/BrawlRecompiled-Android
+  game: Super Smash Bros. Brawl
+  platform: wii
+  kind: port
+  based_on: [josiahg2502-glitch/BrawlRecompiled]
+  wikidata: Q843131
+  added: 2026-12-07
 - repo: kensaiken/TvC-Stars
   game: "Tatsunoko vs. Capcom: Ultimate All-Stars"
   platform: wii
@@ -2632,8 +2639,7 @@
   game: "The Legend of Zelda: Tears of the Kingdom"
   platform: switch2
   kind: recomp
-  tool: Longshot
-  based_on: [MagicBeanDev/Longshot]
+  based_on: [https://git.magicbean.dev/MagicBeanDev/Longshot]
   wikidata: Q64577191
   added: 2026-12-07
 
@@ -5353,7 +5359,7 @@
 - repo: LAB0ULANGE/BurnoutLegends-Vita
   game: Burnout Legends
   platform: psp
-  kind: port
+  kind: recomp
   wikidata: Q1872579
   added: 2026-12-07
 - repo: MikeTheSavage/chili-con-carnage-pc
@@ -8685,11 +8691,13 @@
   game: "Batman: Arkham Origins"
   platform: pc
   kind: recomp
+  wikidata: Q10826261
   added: 2026-12-07
 - repo: eendor/battle-realms-recomp
   game: "Battle Realms: Zen Edition"
   platform: pc
   kind: recomp
+  wikidata: Q140529560
   added: 2026-12-07
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
@@ -8979,6 +8987,7 @@
   game: "Need for Speed II: Special Edition / Need for Speed III: Hot Pursuit"
   platform: pc
   kind: recomp
+  note: "One recompilation covering both Need for Speed II: Special Edition and Need for Speed III: Hot Pursuit, from their original Win32 x86 executables."
   added: 2026-12-07
 - repo: Buyukcaglar/NFS3
   game: "Need for Speed III: Hot Pursuit"
@@ -9247,6 +9256,7 @@
   game: The Settlers II Gold Edition
   platform: pc
   kind: recomp
+  wikidata: Q121094015
   added: 2026-12-07
 - repo: marcocatena/TheSimsVita-release
   game: The Sims
@@ -9425,7 +9435,7 @@
 - repo: meathax/gauntletdarkleg
   game: "Gauntlet: Dark Legacy"
   platform: arcade
-  kind: port
+  kind: recomp
   wikidata: Q2084001
   added: 2026-12-07
 - repo: rsantos722/imsa-wcr-m2-recomp
@@ -9510,7 +9520,7 @@
 - repo: MDashK/SegaRallyChampionshipPC
   game: Sega Rally Championship
   platform: arcade
-  kind: port
+  kind: recomp
   wikidata: Q1754927
   added: 2026-12-07
 - repo: cheviman/segasonic-port
@@ -9828,13 +9838,6 @@
   kind: tool
   based_on: [n64decomp/sm64]
   added: 2026-11-10
-- repo: RenaeTheRaven/BrawlRecompiled-Android
-  game: Super Smash Bros. Brawl
-  platform: wii
-  kind: tool
-  tool: WiiCompiled
-  based_on: [josiahg2502-glitch/BrawlRecompiled]
-  added: 2026-12-07
 - repo: jeff-strutb/brally
   game: Top Gear Rally
   platform: n64
