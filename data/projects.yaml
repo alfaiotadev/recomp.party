@@ -1636,6 +1636,13 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q843131
   added: 2026-10-31
+- repo: RenaeTheRaven/BrawlRecompiled-Android
+  game: Super Smash Bros. Brawl
+  platform: wii
+  kind: port
+  based_on: [josiahg2502-glitch/BrawlRecompiled]
+  wikidata: Q843131
+  added: 2026-12-07
 - repo: kensaiken/TvC-Stars
   game: "Tatsunoko vs. Capcom: Ultimate All-Stars"
   platform: wii
@@ -2628,6 +2635,13 @@
   based_on: [https://git.magicbean.dev/MagicBeanDev/Longshot]
   wikidata: Q140140365
   added: 2026-11-24
+- repo: conongnang/totk-sw2-recomp
+  game: "The Legend of Zelda: Tears of the Kingdom"
+  platform: switch2
+  kind: recomp
+  based_on: [https://git.magicbean.dev/MagicBeanDev/Longshot]
+  wikidata: Q64577191
+  added: 2026-12-07
 
 # --- Game Boy --------------------------------------------------------------------
 - repo: bryanthaboi/gen1recomp
@@ -3662,6 +3676,12 @@
   based_on: [khasinski/parasite-eve-psyz]
   wikidata: Q2165750
   added: 2026-11-01
+- repo: khasinski/parasite-eve-ii-pc
+  game: Parasite Eve II
+  platform: ps1
+  kind: port
+  wikidata: Q2266405
+  added: 2026-12-07
 - repo: Snaity-CORE/pe2-pc-port
   game: Parasite Eve II
   platform: ps1
@@ -4835,6 +4855,13 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q765985
   added: 2026-12-05
+- repo: OddTrie/MotorstormPCificRift
+  game: "MotorStorm: Pacific Rift"
+  platform: ps3
+  kind: recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q766891
+  added: 2026-12-07
 - repo: papand7/Motorstorm-PacificRift-Recompilation
   game: "MotorStorm: Pacific Rift"
   platform: ps3
@@ -5329,6 +5356,12 @@
   tool: pspreco
   wikidata: Q339957
   added: 2026-11-11
+- repo: LAB0ULANGE/BurnoutLegends-Vita
+  game: Burnout Legends
+  platform: psp
+  kind: recomp
+  wikidata: Q1872579
+  added: 2026-12-07
 - repo: MikeTheSavage/chili-con-carnage-pc
   game: Chili Con Carnage
   platform: psp
@@ -5374,6 +5407,13 @@
   tool: PSPRecomp
   wikidata: Q94778
   added: 2026-10-28
+- repo: abdiCobos/DivaExtendRecomp
+  game: "Hatsune Miku: Project DIVA extend"
+  platform: psp
+  kind: recomp
+  based_on: [Rhalekey/psprecomp]
+  wikidata: Q5681883
+  added: 2026-12-07
 - repo: Khagatai/Lord-of-Apocalypse-Recompiled
   game: Lord of Apocalypse
   platform: psp
@@ -6075,6 +6115,13 @@
   kind: recomp
   wikidata: Q383700
   added: 2026-11-30
+- repo: CaiusCodes/MechAssault-Xbox-PC-Recomp
+  game: MechAssault
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  wikidata: Q3853476
+  added: 2026-12-07
 - repo: LegendaryXP/Mechassault2-recomp
   game: "MechAssault 2: Lone Wolf"
   platform: xbox
@@ -7445,6 +7492,12 @@
   tool: ReXGlue
   wikidata: Q3772920
   added: 2026-11-01
+- repo: azhvibes/reliberty
+  game: Grand Theft Auto IV
+  platform: x360
+  kind: recomp
+  wikidata: Q94797
+  added: 2026-12-07
 - repo: elripalda/gta4-ps5
   game: Grand Theft Auto IV
   platform: x360
@@ -8634,6 +8687,18 @@
   kind: recomp
   wikidata: Q288811
   added: 2026-12-03
+- repo: L0nkC/arkham-origins-mac
+  game: "Batman: Arkham Origins"
+  platform: pc
+  kind: recomp
+  wikidata: Q10826261
+  added: 2026-12-07
+- repo: eendor/battle-realms-recomp
+  game: "Battle Realms: Zen Edition"
+  platform: pc
+  kind: recomp
+  wikidata: Q140529560
+  added: 2026-12-07
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
   platform: pc
@@ -8918,6 +8983,12 @@
   kind: recomp
   wikidata: Q219795
   added: 2026-12-03
+- repo: motor-dev/nfs-recompiled
+  game: "Need for Speed II: Special Edition / Need for Speed III: Hot Pursuit"
+  platform: pc
+  kind: recomp
+  note: "One recompilation covering both Need for Speed II: Special Edition and Need for Speed III: Hot Pursuit, from their original Win32 x86 executables."
+  added: 2026-12-07
 - repo: Buyukcaglar/NFS3
   game: "Need for Speed III: Hot Pursuit"
   platform: pc
@@ -9181,6 +9252,12 @@
   kind: recomp
   wikidata: Q936968
   added: 2026-10-30
+- repo: fthomys/ReSettlered2
+  game: The Settlers II Gold Edition
+  platform: pc
+  kind: recomp
+  wikidata: Q121094015
+  added: 2026-12-07
 - repo: marcocatena/TheSimsVita-release
   game: The Sims
   platform: pc
@@ -9355,6 +9432,12 @@
   based_on: [cheviman/arcade-decomp]
   wikidata: Q2262840
   added: 2026-11-18
+- repo: meathax/gauntletdarkleg
+  game: "Gauntlet: Dark Legacy"
+  platform: arcade
+  kind: recomp
+  wikidata: Q2084001
+  added: 2026-12-07
 - repo: rsantos722/imsa-wcr-m2-recomp
   game: IMSA presents World Championship Racing
   platform: arcade
@@ -9434,6 +9517,12 @@
   kind: recomp
   wikidata: Q3371596
   added: 2026-11-18
+- repo: MDashK/SegaRallyChampionshipPC
+  game: Sega Rally Championship
+  platform: arcade
+  kind: recomp
+  wikidata: Q1754927
+  added: 2026-12-07
 - repo: cheviman/segasonic-port
   game: SegaSonic The Hedgehog
   platform: arcade
