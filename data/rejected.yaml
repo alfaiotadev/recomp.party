@@ -1177,6 +1177,15 @@
     not a distinct independent port.
   date: 2026-12-06
 - repo: vornoff/neogeo-launcher
-  reason: Whole-system Neo Geo emulator/launcher that runs any AES/MVS/CD title the
-    user supplies, not a recompilation of one specific game.
+  reason: Whole-system Neo Geo emulator/launcher that runs any AES/MVS/CD title
+    the user supplies, not a recompilation of one specific game.
   date: 2026-12-06
+- repo: STS78721/YATMB
+  reason: The repo appears to claim a native static recompilation of a very recent
+    Switch 2 game that does not exist as a publicly released title in that form,
+    so the README's claims are not credibly backed by the project context.
+  date: 2026-12-07
+- repo: Gui-Tora/dmc-recomp
+  reason: The project is an experimental static recompilation with no playable
+    build; README explicitly states it is not playable.
+  date: 2026-12-07
