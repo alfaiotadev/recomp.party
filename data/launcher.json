@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:25:09.061Z",
+ "generatedAt": "2026-12-07T18:56:33.416Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -243,8 +243,9 @@
   },
   "Angle-Brackets/UprisingRecompiled": {
    "id": "uprisingrecompiled",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "anishchandra24/Juiced2-Recompiled": {
    "id": "juiced2-recompiled",
@@ -545,7 +546,7 @@
   "bryanthaboi/gen1recomp": {
    "id": "gen1recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "bryantmh/rush2recompiled": {
    "id": "rush2recompiled",
@@ -605,6 +606,12 @@
   },
   "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp": {
    "id": "goldeneye-007-xbla-pc-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-05"
+  },
+  "CaiusCodes/MechAssault-Xbox-PC-Recomp": {
+   "id": "mechassault-xbox-pc-recomp",
    "easy": true,
    "own": true,
    "since": "2026-12-05"
@@ -1344,8 +1351,9 @@
   },
   "florinp93/hells-gate-recomp": {
    "id": "hells-gate-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "florinp93/xmd-recompiled": {
    "id": "xmd-recompiled",
@@ -1621,7 +1629,7 @@
   "guimaraf/3sxw": {
    "id": "3sxw",
    "easy": true,
-   "own": false,
+   "own": true,
    "since": "2026-10-31"
   },
   "guimaraf/plusalpha-recomp": {
@@ -2249,6 +2257,12 @@
    "own": true,
    "since": "2026-11-29"
   },
+  "khasinski/parasite-eve-ii-pc": {
+   "id": "parasite-eve-ii-pc",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-08"
+  },
   "khasinski/parasite-eve-pc": {
    "id": "parasite-eve-pc",
    "easy": true,
@@ -2668,6 +2682,12 @@
    "easy": false,
    "own": false
   },
+  "meathax/gauntletdarkleg": {
+   "id": "gauntletdarkleg",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
+  },
   "meathax/inthehunt": {
    "id": "inthehunt",
    "easy": true,
@@ -2741,8 +2761,9 @@
   },
   "MikeSemicolonD/RogueSquadron64Recomp": {
    "id": "roguesquadron64recomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "Mikompilation/MikuPan": {
    "id": "mikupan",
@@ -2818,7 +2839,7 @@
   "MormonFTP-hub/gt5-recomp": {
    "id": "gt5-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "Mortify7612/RallisportChallenge2-decomp": {
    "id": "rallisportchallenge2-decomp",
@@ -2830,6 +2851,11 @@
    "easy": true,
    "own": false,
    "since": "2026-11-09"
+  },
+  "motor-dev/nfs-recompiled": {
+   "id": "nfs-recompiled",
+   "easy": false,
+   "own": false
   },
   "mpolizel/SMW2Recomp": {
    "id": "smw2recomp",
@@ -3333,6 +3359,11 @@
   },
   "obaidr1/hercules-recompiled": {
    "id": "hercules-recompiled",
+   "easy": false,
+   "own": false
+  },
+  "OddTrie/MotorstormPCificRift": {
+   "id": "motorstormpcificrift",
    "easy": false,
    "own": false
   },
