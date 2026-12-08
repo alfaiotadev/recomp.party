@@ -128,7 +128,7 @@
 - repo: JackRushante/DBZ-Super-Saiya-Densetsu-Rust
   game: "Dragon Ball Z: Super Saiya Densetsu"
   platform: snes
-  kind: port
+  kind: recomp
   wikidata: Q11323037
   added: 2026-12-08
 - repo: Tenome/Excitebike--Bun-Bun-Mario-Battle
@@ -2069,7 +2069,6 @@
   game: "Paper Mario: The Origami King"
   platform: switch
   kind: recomp
-  tool: "null"
   based_on: [WenVil/13SentinelsRecomp, peiikai/LASRecomp]
   wikidata: Q94397518
   added: 2026-12-08
@@ -2569,7 +2568,7 @@
 - repo: STS78721/ORBIT
   game: Orbitals
   platform: switch2
-  kind: port
+  kind: recomp
   tool: st-recomp
   wikidata: Q137363789
   added: 2026-12-08
@@ -2682,6 +2681,7 @@
   platform: switch2
   kind: recomp
   tool: nxrecomp
+  wikidata: Q106974926
   added: 2026-12-08
 
 # --- Game Boy --------------------------------------------------------------------
@@ -6875,8 +6875,8 @@
 - repo: Innersargento/reNut-Android
   game: "Banjo-Kazooie: Nuts & Bolts"
   platform: x360
-  kind: port
-  tool: XenonRecomp
+  kind: recomp
+  tool: ReXGlue
   based_on: [masterspike52/reNut]
   wikidata: Q806592
   added: 2026-12-08
@@ -7274,7 +7274,7 @@
 - repo: dfdx047/DragonBlast
   game: "Dragon Ball: Raging Blast 2"
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   wikidata: Q735242
   added: 2026-12-08
