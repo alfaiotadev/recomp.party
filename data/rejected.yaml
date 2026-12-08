@@ -1189,3 +1189,12 @@
   reason: The project is an experimental static recompilation with no playable
     build; README explicitly states it is not playable.
   date: 2026-12-07
+- repo: PlaneShieldRivet/gta-6-pc-port
+  reason: This is not a real playable GTA VI recompilation or source port but a
+    fake download-style package with no substantive source code and suspicious
+    release/archive links.
+  date: 2026-12-08
+- repo: outcome/VI-Ultrawide
+  reason: This is a resolution/FOV mod for existing GTA VI PC ports, not a static
+    recompilation, source port, or recompiler toolchain.
+  date: 2026-12-08

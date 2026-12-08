@@ -125,6 +125,12 @@
   tool: SNESRecomp
   wikidata: Q189784
   added: 2026-11-16
+- repo: JackRushante/DBZ-Super-Saiya-Densetsu-Rust
+  game: "Dragon Ball Z: Super Saiya Densetsu"
+  platform: snes
+  kind: recomp
+  wikidata: Q11323037
+  added: 2026-12-08
 - repo: Tenome/Excitebike--Bun-Bun-Mario-Battle
   game: "Excitebike: Bun Bun Mario Battle Stadium"
   platform: snes
@@ -1824,6 +1830,14 @@
   based_on: [Denkishi/ssbu-recomp]
   wikidata: Q44997696
   added: 2026-10-30
+- repo: Zexyen/storybook
+  game: "Bayonetta Origins: Cereza and the Lost Demon"
+  platform: switch
+  kind: recomp
+  tool: Affogato
+  based_on: [Zexyen/Affogato, K0NL/B2recomp, Denkishi/ssbu-recomp]
+  wikidata: Q115641643
+  added: 2026-12-08
 - repo: Dewey-Wilkerson/Hylian-Melodies
   game: "Cadence of Hyrule: Crypt of the NecroDancer Featuring The Legend of Zelda"
   platform: switch
@@ -1949,6 +1963,12 @@
   based_on: [SMM2Recomp, LASRecomp]
   wikidata: Q28321447
   added: 2026-11-11
+- repo: Buguinha0202/SuperstarsRecomp
+  game: Mario Party Superstars
+  platform: switch
+  kind: recomp
+  wikidata: Q107250201
+  added: 2026-12-08
 - repo: sumeriangod/mpsrecomp
   game: Mario Party Superstars
   platform: switch
@@ -2045,6 +2065,13 @@
   kind: port
   wikidata: Q21078985
   added: 2026-11-09
+- repo: WenVil/OrigamiKingRecomp
+  game: "Paper Mario: The Origami King"
+  platform: switch
+  kind: recomp
+  based_on: [WenVil/13SentinelsRecomp, peiikai/LASRecomp]
+  wikidata: Q94397518
+  added: 2026-12-08
 - repo: Brandon04Gonzalez/p4au-android
   game: Persona 4 Arena Ultimax
   platform: switch
@@ -2538,6 +2565,13 @@
   based_on: [MZ-Labs/SwitchRecomp]
   wikidata: Q137363789
   added: 2026-11-26
+- repo: STS78721/ORBIT
+  game: Orbitals
+  platform: switch2
+  kind: recomp
+  tool: st-recomp
+  wikidata: Q137363789
+  added: 2026-12-08
 - repo: sinedgiveaways/Orbitals-Together
   game: Orbitals Deluxe Edition
   platform: switch2
@@ -2642,6 +2676,13 @@
   based_on: [https://git.magicbean.dev/MagicBeanDev/Longshot]
   wikidata: Q64577191
   added: 2026-12-07
+- repo: MorpheusCode117/xc1de-ns2-recomp
+  game: "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition"
+  platform: switch2
+  kind: recomp
+  tool: nxrecomp
+  wikidata: Q106974926
+  added: 2026-12-08
 
 # --- Game Boy --------------------------------------------------------------------
 - repo: bryanthaboi/gen1recomp
@@ -2686,6 +2727,13 @@
   added: 2026-11-11
 
 # --- Game Boy Advance ------------------------------------------------------------
+- repo: sergiomanzur/ariaOfSorrow-recomp
+  game: "Castlevania: Aria of Sorrow"
+  platform: gba
+  kind: recomp
+  based_on: [LoadsOfBytes/cvaos-decomp]
+  wikidata: Q2291309
+  added: 2026-12-08
 - repo: mstan/DragonBallZBuusFuryRecomp
   game: "Dragon Ball Z: Buu's Fury"
   platform: gba
@@ -3513,6 +3561,13 @@
   kind: recomp
   wikidata: Q2298157
   added: 2026-11-09
+- repo: goodshepherd23/Hellnight-Recompiled
+  game: Hellnight
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  wikidata: Q3112747
+  added: 2026-12-08
 - repo: SilverwireGames/ReChan
   game: Jackie Chan Stuntmaster
   platform: ps1
@@ -4178,6 +4233,12 @@
   kind: port
   wikidata: Q3280112
   added: 2026-10-31
+- repo: oric212/BT2-Recomp
+  game: "Dragon Ball Z: Budokai Tenkaichi 2"
+  platform: ps2
+  kind: recomp
+  wikidata: Q2712053
+  added: 2026-12-08
 - repo: z3xox/Tenkaichi3Decomp
   game: "Dragon Ball Z: Budokai Tenkaichi 3"
   platform: ps2
@@ -4237,6 +4298,14 @@
   kind: recomp
   tool: VitaRT
   added: 2026-11-09
+- repo: almost-drowned-rat/God-of-War-2-Recompiled
+  game: God of War II
+  platform: ps2
+  kind: recomp
+  tool: ps2recomp-option-p
+  based_on: [almost-drowned-rat/ps2recomp-option-p]
+  wikidata: Q2252689
+  added: 2026-12-08
 - repo: matt-pulsipher/GT3-revisited
   game: Gran Turismo 3 A-Spec
   platform: ps2
@@ -4486,6 +4555,13 @@
   tool: BozoEngine
   wikidata: Q5675917
   added: 2026-12-04
+- repo: AngeloGalav/sh3-vita
+  game: Silent Hill 3
+  platform: ps2
+  kind: port
+  based_on: [vallfrr/sh4vita, cutarev/sh3-nx]
+  wikidata: Q837338
+  added: 2026-12-08
 - repo: SirBraga/silent-hill-origins-recomp
   game: "Silent Hill: Origins"
   platform: ps2
@@ -6796,6 +6872,14 @@
   based_on: [masterspike52/reNut]
   wikidata: Q806592
   added: 2026-11-24
+- repo: Innersargento/reNut-Android
+  game: "Banjo-Kazooie: Nuts & Bolts"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  based_on: [masterspike52/reNut]
+  wikidata: Q806592
+  added: 2026-12-08
 - repo: papand7/Battlefield-Recompilation-Project
   game: Battlefield 1943
   platform: x360
@@ -7187,6 +7271,13 @@
   tool: ReXGlue
   wikidata: Q2447113
   added: 2026-10-31
+- repo: dfdx047/DragonBlast
+  game: "Dragon Ball: Raging Blast 2"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q735242
+  added: 2026-12-08
 - repo: Adeelshah001/DWG2Recomp
   game: "Dynasty Warriors: Gundam 2"
   platform: x360
