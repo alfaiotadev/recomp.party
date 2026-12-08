@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:11:58.116Z",
+ "generatedAt": "2026-12-08T18:40:14.411Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -115,6 +115,11 @@
    "own": true,
    "since": "2026-11-29"
   },
+  "aggc01/phantasy-star-nova-recomp": {
+   "id": "phantasy-star-nova-recomp",
+   "easy": false,
+   "own": false
+  },
   "aikatore/recvx-enhanced-port": {
    "id": "recvx-enhanced-port",
    "easy": true,
@@ -222,7 +227,7 @@
   "alondero/worlddriverchampionship-recomp": {
    "id": "worlddriverchampionship-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "AmarilloNL/ssx-recomp": {
    "id": "ssx-recomp",
@@ -232,9 +237,13 @@
   },
   "AmarilloNL/ssx3-recomp": {
    "id": "ssx3-recomp-3",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-30"
+   "easy": false,
+   "own": false
+  },
+  "andrebrumdev/gow2-recomp": {
+   "id": "gow2-recomp",
+   "easy": false,
+   "own": false
   },
   "andrewnakas/gtav-recomp": {
    "id": "gtav-recomp",
@@ -829,6 +838,11 @@
    "easy": false,
    "own": false
   },
+  "CyriacFR/Kalamar": {
+   "id": "kalamar",
+   "easy": false,
+   "own": false
+  },
   "d4rksp4rt4n/HMBTN-ReFarmed": {
    "id": "hmbtn-refarmed",
    "easy": true,
@@ -946,6 +960,11 @@
    "easy": true,
    "own": false,
    "since": "2026-11-06"
+  },
+  "dennisabalo18-bot/yugioh-tdod-pc": {
+   "id": "yugioh-tdod-pc",
+   "easy": false,
+   "own": false
   },
   "denzi-gh/crashwoc-nuworld": {
    "id": "crashwoc-nuworld",
@@ -1639,8 +1658,9 @@
   },
   "Gumpolas/TooTawersRecomp": {
    "id": "tootawersrecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-08"
   },
   "GurekamDhillon/gd-melee-workspace": {
    "id": "gd-melee-workspace",
@@ -1957,6 +1977,11 @@
    "easy": false,
    "own": false
   },
+  "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp": {
+   "id": "yakuza-dead-souls-recomp",
+   "easy": false,
+   "own": false
+  },
   "IvanBarbosaFilho/Yakuza-Kenzan-Recomp": {
    "id": "yakuza-kenzan-recomp",
    "easy": false,
@@ -2221,7 +2246,7 @@
   "kayliox/transformers-armada-recomp": {
    "id": "transformers-armada-recomp",
    "easy": true,
-   "own": true,
+   "own": false,
    "since": "2026-11-08"
   },
   "keepvaibin/nebula": {
@@ -2239,6 +2264,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-04"
+  },
+  "kensaiken/TvC-Stars": {
+   "id": "tvc-stars",
+   "easy": false,
+   "own": false
   },
   "kerokline/BreathOfFire3PCPort": {
    "id": "breathoffire3pcport",
@@ -3363,8 +3393,9 @@
   },
   "OddTrie/MotorstormPCificRift": {
    "id": "motorstormpcificrift",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-08"
   },
   "official-kryo-to/ctw-native": {
    "id": "ctw-native",
@@ -3713,6 +3744,11 @@
   },
   "qnfn/GRport": {
    "id": "grport",
+   "easy": false,
+   "own": false
+  },
+  "QuietClubGames/ReBusters2nd": {
+   "id": "rebusters2nd",
    "easy": false,
    "own": false
   },
@@ -4069,6 +4105,11 @@
   },
   "saulob/tmnt-turtles-in-time-reshelled-recompiled": {
    "id": "tmnt-turtles-in-time-reshelled-recompiled",
+   "easy": false,
+   "own": false
+  },
+  "Saumayd/Persona2-PSP-Recomp": {
+   "id": "persona2-psp-recomp",
    "easy": false,
    "own": false
   },
@@ -4474,6 +4515,11 @@
    "easy": false,
    "own": false
   },
+  "STS78721/MKW-THWOMP": {
+   "id": "mkw-thwomp",
+   "easy": false,
+   "own": false
+  },
   "SulphurS16/AC4-Port": {
    "id": "ac4-port",
    "easy": false,
@@ -4716,6 +4762,11 @@
    "easy": false,
    "own": false
   },
+  "TGP482/SaintsRow-XEXRecomp": {
+   "id": "saintsrow-xexrecomp",
+   "easy": false,
+   "own": false
+  },
   "TGP482/SCDA-XBERecomp": {
    "id": "scda-xberecomp",
    "easy": true,
@@ -4741,7 +4792,7 @@
   "TheBozos/DC_Recomp": {
    "id": "dc-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "TheBozos/Shinobido_WOTN_Recomp": {
    "id": "shinobido-wotn-recomp",
@@ -4752,7 +4803,7 @@
   "TheBozos/SoulCaliburIII_Recomp": {
    "id": "soulcaliburiii-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "TheBozos/TMB_Recomp": {
    "id": "tmb-recomp",
@@ -4767,6 +4818,11 @@
   },
   "theclub654/ProjectCane": {
    "id": "projectcane",
+   "easy": false,
+   "own": false
+  },
+  "TheDemandingNinja/Pluckomp": {
+   "id": "pluckomp",
    "easy": false,
    "own": false
   },
@@ -5020,8 +5076,9 @@
   },
   "vfjoo888/Super3D": {
    "id": "super3d",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-08"
   },
   "vfjoo888/SuperWonders": {
    "id": "superwonders",
@@ -5413,9 +5470,8 @@
   },
   "Zexyen/Witch-Time": {
    "id": "witch-time",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-28"
+   "easy": false,
+   "own": false
   },
   "ZloiKILLER/nfshp2-port-win": {
    "id": "nfshp2-port-win",
