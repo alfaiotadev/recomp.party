@@ -1198,3 +1198,39 @@
   reason: This is a resolution/FOV mod for existing GTA VI PC ports, not a static
     recompilation, source port, or recompiler toolchain.
   date: 2026-12-08
+- repo: Rakashazi/emu-ex-plus-alpha
+  reason: This is a multi-platform emulator suite, not a game-specific static
+    recompilation or source port.
+  date: 2026-12-09
+- repo: NotHGM/save-garage
+  reason: This is a GTA VI save editor, not a static recompilation, source port,
+    or recompiler toolchain for a playable classic/console game.
+  date: 2026-12-09
+- repo: phforner0/Xendroid-Plus
+  reason: This is an Xbox 360 emulator (fork of Xenia/XenDroid) for Android, not a
+    static recompilation or native source port.
+  date: 2026-12-09
+- repo: RyderAsKing/PiChamber
+  reason: This is a desktop/web workspace app for the Pi Coding Agent, not a game
+    recompilation, source port, or related toolchain.
+  date: 2026-12-09
+- repo: Uploadtreclip/gta6-gta-6-pc-updated
+  reason: Claims to be a GTA 6 PC port but provides only 1 kB of C++ source code,
+    indicating the README claims are not backed by the code.
+  date: 2026-12-09
+- repo: Akumi-xu/MHRS-Style-Long-Sword-for-MHGU-Recomp
+  reason: It is a mod adding a moveset to MHGU via the Recomp framework, not a
+    standalone playable native version.
+  date: 2026-12-09
+- repo: fxceless/bbc-mods
+  reason: Repository is a mod manager/loader for GTA 6/LARP, not a static
+    recompilation or source port of a classic console game.
+  date: 2026-12-09
+- repo: klark231/ge3-recomp
+  reason: Not playable yet — v0.1 first boot, the README says it has not run on a
+    device; also the Switch version, mislabelled as PS4.
+  date: 2026-12-09
+- repo: poping520/OGPlay
+  reason: General Wine-like compatibility layer for running old Android game APKs,
+    not a game-specific static recompilation or source port.
+  date: 2026-12-09

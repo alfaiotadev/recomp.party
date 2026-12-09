@@ -702,6 +702,14 @@
   based_on: [Zelda64Recomp/Zelda64Recomp]
   wikidata: Q732943
   added: 2026-11-13
+- repo: DevZer0D4Y/MegaMan64Recompiled-Mobile
+  game: Mega Man 64
+  platform: n64
+  kind: port
+  tool: N64ModernRuntime
+  based_on: [MegaMan64Recomp/MegaMan64Recompiled]
+  wikidata: Q3179262
+  added: 2026-12-09
 - repo: MegaMan64Recomp/MegaMan64Recompiled
   game: Mega Man 64
   platform: n64
@@ -1264,6 +1272,13 @@
   tool: WiiCompiled
   wikidata: Q647667
   added: 2026-11-16
+- repo: SashexSRB/SSNE-Native
+  game: "Serious Sam: Next Encounter"
+  platform: gc
+  kind: recomp
+  based_on: [takoshero96/Silly-ReEncounter]
+  wikidata: Q747370
+  added: 2026-12-09
 - repo: BigSnek9/ShadowRecomp
   game: Shadow the Hedgehog
   platform: gc
@@ -1276,6 +1291,12 @@
   kind: recomp
   wikidata: Q2292272
   added: 2026-10-28
+- repo: projectarchangelrecomped/RecompHeroes
+  game: Sonic Heroes
+  platform: gc
+  kind: recomp
+  wikidata: Q1068962
+  added: 2026-12-09
 - repo: teclilla18/sonic-riders-recomp
   game: Sonic Riders
   platform: gc
@@ -1661,6 +1682,13 @@
   kind: recomp
   wikidata: Q861205
   added: 2026-10-28
+- repo: RodoLy/TraumaCenterSORecomp
+  game: "Trauma Center: Second Opinion"
+  platform: wii
+  kind: recomp
+  tool: WiiCompiled
+  wikidata: Q14565599
+  added: 2026-12-09
 - repo: santiagovalencia109/Wario-Land-Shake-It-Native-PC
   game: "Wario Land: Shake It!"
   platform: wii
@@ -1844,6 +1872,13 @@
   kind: recomp
   wikidata: Q62128701
   added: 2026-11-21
+- repo: vfjoo888/SuperTreasure
+  game: "Captain Toad: Treasure Tracker"
+  platform: switch
+  kind: recomp
+  based_on: [vfjoo888/SuperWonders, vfjoo888/Super3D, valentderah/totk-pc-recomp]
+  wikidata: Q17157041
+  added: 2026-12-09
 - repo: darkuni/cruisn-blast-recomp
   game: Cruis'n Blast
   platform: switch
@@ -1949,6 +1984,12 @@
   kind: recomp
   wikidata: Q56641109
   added: 2026-11-25
+- repo: Coaltergeist/Brothership-Recomp
+  game: "Mario & Luigi: Brothership"
+  platform: switch
+  kind: recomp
+  wikidata: Q126722673
+  added: 2026-12-09
 - repo: galarianpikachu2021-hue/Racing-8-DX-Recomp
   game: Mario Kart 8 Deluxe
   platform: switch
@@ -2072,6 +2113,12 @@
   based_on: [WenVil/13SentinelsRecomp, peiikai/LASRecomp]
   wikidata: Q94397518
   added: 2026-12-08
+- repo: gminustwo/ttydrecomp
+  game: "Paper Mario: The Thousand-Year Door"
+  platform: switch
+  kind: recomp
+  wikidata: Q1075255
+  added: 2026-12-09
 - repo: Brandon04Gonzalez/p4au-android
   game: Persona 4 Arena Ultimax
   platform: switch
@@ -2175,6 +2222,12 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
+- repo: SFEZSergey/SXSG-Native
+  game: Sonic X Shadow Generations
+  platform: switch
+  kind: port
+  wikidata: Q124395880
+  added: 2026-12-09
 - repo: bangmcpe3321/sp2recomp
   game: Splatoon 2
   platform: switch
@@ -2676,6 +2729,13 @@
   based_on: [https://git.magicbean.dev/MagicBeanDev/Longshot]
   wikidata: Q64577191
   added: 2026-12-07
+- repo: MorpheusCode117/xc3-ns2-recomp
+  game: Xenoblade Chronicles 3 – Nintendo Switch 2 Edition
+  platform: switch2
+  kind: recomp
+  tool: nxrecomp
+  wikidata: Q141430226
+  added: 2026-12-09
 - repo: MorpheusCode117/xc1de-ns2-recomp
   game: "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition"
   platform: switch2
@@ -2982,6 +3042,12 @@
   kind: recomp
   wikidata: Q858564
   added: 2026-11-01
+- repo: CameronStorer/MKDSrust
+  game: Mario Kart DS
+  platform: nds
+  kind: recomp
+  wikidata: Q858564
+  added: 2026-12-09
 - repo: mstan/MetroidPrimeHuntersRecomp
   game: Metroid Prime Hunters
   platform: nds
@@ -3095,6 +3161,12 @@
   based_on: [fearkov/3dsrecomp, fearkov/zakuro]
   wikidata: Q3959542
   added: 2026-11-03
+- repo: gminustwo/3DNewLand
+  game: Super Mario 3D Land
+  platform: 3ds
+  kind: recomp
+  wikidata: Q1050298
+  added: 2026-12-09
 - repo: Okxmir/super-mario-3d-land-recompiled
   game: Super Mario 3D Land
   platform: 3ds
@@ -3346,6 +3418,12 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q960773
   added: 2026-10-31
+- repo: MustafaSamer93/Apocalypse-PC-Native-Port
+  game: Apocalypse
+  platform: ps1
+  kind: recomp
+  wikidata: Q3620667
+  added: 2026-12-09
 - repo: alexbeavs-ps1-ports/armored-core-recomp
   game: Armored Core
   platform: ps1
@@ -3397,6 +3475,13 @@
   tool: psxrecomp
   wikidata: Q2909732
   added: 2026-11-17
+- repo: tisquantum/dojo
+  game: Bushido Blade
+  platform: ps1
+  kind: port
+  based_on: [tisquantum/bushido]
+  wikidata: Q2595747
+  added: 2026-12-09
 - repo: Spicywonda/castlevania-chronicles-recomp
   game: Castlevania Chronicles
   platform: ps1
@@ -4803,6 +4888,13 @@
   kind: recomp
   wikidata: Q593572
   added: 2026-11-09
+- repo: Supermedo/gowc-pc
+  game: God of War
+  platform: ps3
+  kind: port
+  wikidata: Q817369
+  note: Also includes God of War II, both decompiled from the PS3 God of War Collection.
+  added: 2026-12-09
 - repo: andrebrumdev/gow2-recomp
   game: God of War II HD
   platform: ps3
@@ -4993,6 +5085,13 @@
   kind: recomp
   wikidata: Q370549
   added: 2026-11-13
+- repo: Qilin1066/RidgeRacer7--QilinRecomp
+  game: Ridge Racer 7
+  platform: ps3
+  kind: recomp
+  tool: QilinRecomp
+  wikidata: Q2708202
+  added: 2026-12-09
 - repo: IvanBarbosaFilho/Yakuza-Kenzan-Recomp
   game: Ryu ga Gotoku Kenzan!
   platform: ps3
@@ -5007,6 +5106,13 @@
   tool: ps3recomp
   wikidata: Q37123
   added: 2026-11-14
+- repo: GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled
+  game: "Sonic the Hedgehog 4: Episode I"
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  wikidata: Q1194033
+  added: 2026-12-09
 - repo: n0madic/Soulcalibur2HD-recomp
   game: Soulcalibur II HD Online
   platform: ps3
@@ -5076,6 +5182,13 @@
   based_on: [deadinside28/bloodborne_pc, shadps4-emu/shadPS4]
   wikidata: Q17154554
   added: 2026-12-02
+- repo: saulob/catherine-full-body-pc
+  game: "Catherine: Full Body"
+  platform: ps4
+  kind: port
+  based_on: [shadps4-emu/shadPS4]
+  wikidata: Q50875363
+  added: 2026-12-09
 - repo: FrankHUN88453/CTR-NitroFueled-PC
   game: Crash Team Racing Nitro-Fueled
   platform: ps4
@@ -5225,6 +5338,13 @@
   kind: port
   wikidata: Q6028768
   added: 2026-10-31
+- repo: Dopam3an/JStarsReborn
+  game: J-Stars Victory VS+
+  platform: ps4
+  kind: port
+  based_on: [shadps4-emu/shadPS4]
+  wikidata: Q15007953
+  added: 2026-12-09
 - repo: lesca-191204/killzone-shadowfall-pc
   game: Killzone Shadow Fall
   platform: ps4
@@ -5288,6 +5408,12 @@
   kind: port
   wikidata: Q18182633
   added: 2026-10-28
+- repo: makkary-rov/pes17-ps4-recomp
+  game: Pro Evolution Soccer 2017
+  platform: ps4
+  kind: port
+  wikidata: Q24326087
+  added: 2026-12-09
 - repo: petrishevgeorgii-debug/prototype-pc-slop
   game: PROTOTYPE
   platform: ps4
@@ -5569,6 +5695,12 @@
   platform: psp
   kind: port
   added: 2026-11-05
+- repo: highcmd/ssx-on-tour-psp-recomp
+  game: SSX On Tour
+  platform: psp
+  kind: recomp
+  wikidata: Q3142187
+  added: 2026-12-09
 - repo: GTTeancum/StarWars-RenegadeSquadron-PC
   game: "Star Wars Battlefront: Renegade Squadron"
   platform: psp
@@ -5718,6 +5850,13 @@
   kind: recomp
   wikidata: Q2713879
   added: 2026-12-02
+- repo: dalves408/automodellista-recomp
+  game: Auto Modellista
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  wikidata: Q2713879
+  added: 2026-12-09
 - repo: christiansmmc/BatmanBeginsRecomp
   game: Batman Begins
   platform: xbox
@@ -7677,6 +7816,12 @@
   kind: port
   wikidata: Q137802
   added: 2026-11-29
+- repo: summers-aaron/halo-3-odst
+  game: "Halo 3: ODST"
+  platform: x360
+  kind: port
+  wikidata: Q1628364
+  added: 2026-12-09
 - repo: saulob/hard-corps-uprising-recompiled
   game: "Hard Corps: Uprising"
   platform: x360
@@ -7980,6 +8125,12 @@
   kind: recomp
   tool: ReXGlue
   added: 2026-11-17
+- repo: LoLrD/nier-nx
+  game: NieR
+  platform: x360
+  kind: recomp
+  wikidata: Q1572908
+  added: 2026-12-09
 - repo: KijenP/nier-gestalt-port
   game: NieR Gestalt
   platform: x360
@@ -8476,6 +8627,13 @@
   tool: reXGlue
   wikidata: Q1779348
   added: 2026-11-09
+- repo: Starkka15/spyro-dotd-pc
+  game: "The Legend of Spyro: Dawn of the Dragon"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1779348
+  added: 2026-12-09
 - repo: YesterMester/TheSimpsonsGameRecomp
   game: The Simpsons Game
   platform: x360
@@ -8790,6 +8948,12 @@
   kind: recomp
   wikidata: Q140529560
   added: 2026-12-07
+- repo: Zexyen/scarborough
+  game: Bayonetta
+  platform: pc
+  kind: recomp
+  wikidata: Q791569
+  added: 2026-12-09
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
   platform: pc
@@ -8802,6 +8966,12 @@
   kind: recomp
   wikidata: Q2302461
   added: 2026-11-02
+- repo: zwaetschge/burnout-paradise-android
+  game: "Burnout Paradise: The Ultimate Box"
+  platform: pc
+  kind: recomp
+  wikidata: Q131906486
+  added: 2026-12-09
 - repo: adrbn/bo2-mac
   game: "Call of Duty: Black Ops II"
   platform: pc
@@ -8919,6 +9089,12 @@
   kind: port
   wikidata: Q474573
   added: 2026-11-18
+- repo: GeigeeTech/AtmaRecomp
+  game: FINAL FANTASY VI
+  platform: pc
+  kind: recomp
+  wikidata: Q535940
+  added: 2026-12-09
 - repo: bhuiyah/ff7-recomp-android
   game: FINAL FANTASY VII
   platform: pc
@@ -9156,6 +9332,13 @@
   kind: recomp
   wikidata: Q726190
   added: 2026-10-31
+- repo: nuvolacat/pcfsite-source
+  game: PC Fútbol
+  platform: pc
+  kind: recomp
+  wikidata: Q3887972
+  note: Dinamic Multimedia's PC Fútbol 4.0 (1995) through 2001, statically recompiled from x86 to C, with native and WebAssembly builds. Bring your own originals.
+  added: 2026-12-09
 - repo: wszqkzqk/PvZ-Portable
   game: "Plants vs. Zombies: Game of the Year Edition"
   platform: pc
@@ -9228,6 +9411,13 @@
   kind: recomp
   wikidata: Q391468
   added: 2026-11-15
+- repo: cosmo-jar/Singularity-recompiled
+  game: Singularity
+  platform: pc
+  kind: recomp
+  tool: pcrecomp
+  wikidata: Q1079645
+  added: 2026-12-09
 - repo: sidreshot/openMERC
   game: Soldier of Fortune
   platform: pc
@@ -9349,6 +9539,12 @@
   kind: recomp
   wikidata: Q121094015
   added: 2026-12-07
+- repo: fthomys/ReSettlered4
+  game: The Settlers IV Gold
+  platform: pc
+  kind: recomp
+  wikidata: Q2363298
+  added: 2026-12-09
 - repo: marcocatena/TheSimsVita-release
   game: The Sims
   platform: pc
@@ -9608,6 +9804,12 @@
   kind: recomp
   wikidata: Q3371596
   added: 2026-11-18
+- repo: asdfgasfhsn/reModel
+  game: Sega Model 2 arcade games
+  platform: arcade
+  kind: recomp
+  note: 34 Sega Model 2 arcade titles statically recompiled, with a native player and a WebAssembly build. Bring your own ROMs.
+  added: 2026-12-09
 - repo: MDashK/SegaRallyChampionshipPC
   game: Sega Rally Championship
   platform: arcade
