@@ -1875,7 +1875,7 @@
 - repo: vfjoo888/SuperTreasure
   game: "Captain Toad: Treasure Tracker"
   platform: switch
-  kind: port
+  kind: recomp
   based_on: [vfjoo888/SuperWonders, vfjoo888/Super3D, valentderah/totk-pc-recomp]
   wikidata: Q17157041
   added: 2026-12-09
@@ -4891,8 +4891,9 @@
 - repo: Supermedo/gowc-pc
   game: God of War
   platform: ps3
-  kind: recomp
+  kind: port
   wikidata: Q817369
+  note: Also includes God of War II, both decompiled from the PS3 God of War Collection.
   added: 2026-12-09
 - repo: andrebrumdev/gow2-recomp
   game: God of War II HD
@@ -5185,6 +5186,7 @@
   game: "Catherine: Full Body"
   platform: ps4
   kind: port
+  based_on: [shadps4-emu/shadPS4]
   wikidata: Q50875363
   added: 2026-12-09
 - repo: FrankHUN88453/CTR-NitroFueled-PC
@@ -5262,12 +5264,6 @@
   kind: port
   wikidata: Q47466183
   added: 2026-12-02
-- repo: klark231/ge3-recomp
-  game: God Eater 3
-  platform: ps4
-  kind: port
-  wikidata: Q60760657
-  added: 2026-12-09
 - repo: cuesta4/GOW3rehooked
   game: God of War III Remastered
   platform: ps4
@@ -5345,7 +5341,8 @@
 - repo: Dopam3an/JStarsReborn
   game: J-Stars Victory VS+
   platform: ps4
-  kind: recomp
+  kind: port
+  based_on: [shadps4-emu/shadPS4]
   wikidata: Q15007953
   added: 2026-12-09
 - repo: lesca-191204/killzone-shadowfall-pc
@@ -8131,7 +8128,7 @@
 - repo: LoLrD/nier-nx
   game: NieR
   platform: x360
-  kind: port
+  kind: recomp
   wikidata: Q1572908
   added: 2026-12-09
 - repo: KijenP/nier-gestalt-port
@@ -8972,7 +8969,7 @@
 - repo: zwaetschge/burnout-paradise-android
   game: "Burnout Paradise: The Ultimate Box"
   platform: pc
-  kind: port
+  kind: recomp
   wikidata: Q131906486
   added: 2026-12-09
 - repo: adrbn/bo2-mac
@@ -9096,6 +9093,7 @@
   game: FINAL FANTASY VI
   platform: pc
   kind: recomp
+  wikidata: Q535940
   added: 2026-12-09
 - repo: bhuiyah/ff7-recomp-android
   game: FINAL FANTASY VII
@@ -9334,6 +9332,13 @@
   kind: recomp
   wikidata: Q726190
   added: 2026-10-31
+- repo: nuvolacat/pcfsite-source
+  game: PC Fútbol
+  platform: pc
+  kind: recomp
+  wikidata: Q3887972
+  note: Dinamic Multimedia's PC Fútbol 4.0 (1995) through 2001, statically recompiled from x86 to C, with native and WebAssembly builds. Bring your own originals.
+  added: 2026-12-09
 - repo: wszqkzqk/PvZ-Portable
   game: "Plants vs. Zombies: Game of the Year Edition"
   platform: pc
@@ -9538,6 +9543,7 @@
   game: The Settlers IV Gold
   platform: pc
   kind: recomp
+  wikidata: Q2363298
   added: 2026-12-09
 - repo: marcocatena/TheSimsVita-release
   game: The Sims
@@ -9798,6 +9804,12 @@
   kind: recomp
   wikidata: Q3371596
   added: 2026-11-18
+- repo: asdfgasfhsn/reModel
+  game: Sega Model 2 arcade games
+  platform: arcade
+  kind: recomp
+  note: 34 Sega Model 2 arcade titles statically recompiled, with a native player and a WebAssembly build. Bring your own ROMs.
+  added: 2026-12-09
 - repo: MDashK/SegaRallyChampionshipPC
   game: Sega Rally Championship
   platform: arcade

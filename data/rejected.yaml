@@ -1226,3 +1226,11 @@
   reason: Repository is a mod manager/loader for GTA 6/LARP, not a static
     recompilation or source port of a classic console game.
   date: 2026-12-09
+- repo: klark231/ge3-recomp
+  reason: Not playable yet — v0.1 first boot, the README says it has not run on a
+    device; also the Switch version, mislabelled as PS4.
+  date: 2026-12-09
+- repo: poping520/OGPlay
+  reason: General Wine-like compatibility layer for running old Android game APKs,
+    not a game-specific static recompilation or source port.
+  date: 2026-12-09
