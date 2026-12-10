@@ -1254,3 +1254,11 @@
   reason: The repository provides a shader‑cache seeder utility, not a playable
     port or a recompilation toolchain.
   date: 2026-12-10
+- repo: Patt92/recvx-native
+  reason: From-scratch native re-implementation (the original engine is not
+    compiled or linked), and by its own README not yet a fully playable release.
+  date: 2026-12-10
+- repo: davydovdaniil4406-prog/fm4-static-recomp-android
+  reason: Android launcher/wrapper repackaging the already-listed
+    i2kiselev/fm4-static-recomp, not its own recompilation work.
+  date: 2026-12-10

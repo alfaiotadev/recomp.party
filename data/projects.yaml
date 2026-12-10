@@ -3299,6 +3299,7 @@
   game: Golden Axe
   platform: genesis
   kind: recomp
+  wikidata: Q1046574
   added: 2026-12-10
 - repo: YuutaTsubasa/ChaotixRecompiled
   game: Knuckles' Chaotix
@@ -4412,6 +4413,7 @@
   game: Formula One 06
   platform: ps2
   kind: recomp
+  tool: PS2Recomp
   based_on: [ran-j/PS2Recomp]
   wikidata: Q2605819
   added: 2026-12-10
@@ -4611,12 +4613,6 @@
   based_on: [AshfordFamily/recvx-decomp]
   wikidata: Q1050284
   added: 2026-10-28
-- repo: Patt92/recvx-native
-  game: "Resident Evil CODE: Veronica X"
-  platform: ps2
-  kind: port
-  wikidata: Q1050284
-  added: 2026-12-10
 - repo: danisandoval/fukami
   game: Ridge Racer V
   platform: ps2
@@ -6180,12 +6176,6 @@
   kind: port
   wikidata: Q2332733
   added: 2026-10-28
-- repo: NoRain211/Shizzo2U
-  game: Dead or Alive 2 Ultimate
-  platform: xbox
-  kind: recomp
-  wikidata: Q2332733
-  added: 2026-12-10
 - repo: parkerallan/doa2u-recomp
   game: Dead or Alive 2 Ultimate
   platform: xbox
@@ -6199,12 +6189,6 @@
   kind: port
   wikidata: Q2333813
   added: 2026-11-02
-- repo: NoRain211/Shizzo3
-  game: Dead or Alive 3
-  platform: xbox
-  kind: recomp
-  wikidata: Q2333813
-  added: 2026-12-10
 - repo: parkerallan/doa3-recomp
   game: Dead or Alive 3
   platform: xbox
@@ -6218,12 +6202,6 @@
   kind: recomp
   wikidata: Q1776302
   added: 2026-10-28
-- repo: NoRain211/ShizzoX
-  game: Dead or Alive Xtreme Beach Volleyball
-  platform: xbox
-  kind: recomp
-  wikidata: Q1776302
-  added: 2026-12-10
 - repo: comoria08/defjam_recomp
   game: "Def Jam: Fight for NY"
   platform: xbox
@@ -7760,14 +7738,6 @@
   tool: ReXGlue
   wikidata: Q31560
   added: 2026-10-31
-- repo: davydovdaniil4406-prog/fm4-static-recomp-android
-  game: Forza Motorsport 4
-  platform: x360
-  kind: port
-  tool: ReXGlue
-  based_on: [i2kiselev/fm4-static-recomp]
-  wikidata: Q31560
-  added: 2026-12-10
 - repo: ExxistanceDC/FM4ever
   game: Forza Motorsport 4
   platform: x360
@@ -8733,7 +8703,7 @@
   game: Tekken 6
   platform: x360
   kind: recomp
-  tool: Xbox 360 XEX Recomp
+  tool: Xbox360XEX-Recomp
   wikidata: Q869960
   added: 2026-12-10
 - repo: shihabal3amri/tekken-tag-tournament-2-pc
