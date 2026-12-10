@@ -906,6 +906,14 @@
   based_on: [sonicdcer/sf64]
   wikidata: Q1141963
   added: 2026-10-28
+- repo: Imadynamo/RogueSquadronRecomp
+  game: "Star Wars: Rogue Squadron"
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  based_on: [Zelda64Recomp/Zelda64Recomp]
+  wikidata: Q54297
+  added: 2026-12-10
 - repo: MikeSemicolonD/RogueSquadron64Recomp
   game: "Star Wars: Rogue Squadron"
   platform: n64
@@ -1231,6 +1239,12 @@
   wikidata: Q16201062
   note: Also builds the other GameCube Clash of Ninja / Gekitou Ninja Taisen titles.
   added: 2026-12-03
+- repo: wwesun2000/PN03-WinPort
+  game: P.N.03
+  platform: gc
+  kind: recomp
+  wikidata: Q1129937
+  added: 2026-12-10
 - repo: LLCOOLT/paper-cut
   game: "Paper Mario: The Thousand-Year Door"
   platform: gc
@@ -1258,6 +1272,12 @@
   kind: port
   wikidata: Q275950
   added: 2026-11-30
+- repo: FrightWorks/FrightWorks-no100f
+  game: Scooby-Doo! Night of 100 Frights
+  platform: gc
+  kind: port
+  wikidata: Q2186477
+  added: 2026-12-10
 - repo: josiahg2502-glitch/Scooby-Doo-Refrightened
   game: Scooby-Doo! Night of 100 Frights
   platform: gc
@@ -3017,6 +3037,12 @@
   kind: port
   wikidata: Q94871
   added: 2026-12-02
+- repo: YayaDaxter/CTW-n3ds
+  game: "Grand Theft Auto: Chinatown Wars"
+  platform: nds
+  kind: port
+  wikidata: Q94871
+  added: 2026-12-10
 - repo: matheus2x/ie3ogre-nds-recomp
   game: "Inazuma Eleven 3: Sekai heno Chousen!! The Ogre"
   platform: nds
@@ -3062,6 +3088,13 @@
   based_on: [Project-Holon/aletheia]
   wikidata: Q816034
   added: 2026-11-01
+- repo: Arfatnaik0/CLN-Pokemon-HGSS-PSvita
+  game: Pokémon HeartGold and SoulSilver
+  platform: nds
+  kind: recomp
+  based_on: [ClickingMaster/ssrecomp, pret/pokeheartgold]
+  wikidata: Q611189
+  added: 2026-12-10
 - repo: DarthMDev/pmd-sky-recomp
   game: "Pokémon Mystery Dungeon: Explorers of Sky"
   platform: nds
@@ -3262,6 +3295,11 @@
   kind: recomp
   wikidata: Q1275724
   added: 2026-12-02
+- repo: TheOmega-hash/Golden-Axe_Recomp_HD
+  game: Golden Axe
+  platform: genesis
+  kind: recomp
+  added: 2026-12-10
 - repo: YuutaTsubasa/ChaotixRecompiled
   game: Knuckles' Chaotix
   platform: genesis
@@ -3357,6 +3395,12 @@
   kind: recomp
   wikidata: Q2742904
   added: 2026-11-18
+- repo: DCRecomp/HeadHunterRecomp
+  game: Headhunter
+  platform: dc
+  kind: recomp
+  wikidata: Q3128995
+  added: 2026-12-10
 - repo: sonicfreak1337/SARecomp
   game: Sonic Adventure
   platform: dc
@@ -4330,6 +4374,12 @@
   kind: port
   wikidata: Q2520122
   added: 2026-10-28
+- repo: arielxflores/DBZ-Infinite-World-Vita
+  game: "Dragon Ball Z: Infinite World"
+  platform: ps2
+  kind: recomp
+  wikidata: Q1837400
+  added: 2026-12-10
 - repo: Sinan-Karakaya/DQ8-Recompiled
   game: "Dragon Quest VIII: Journey of the Cursed King"
   platform: ps2
@@ -4358,6 +4408,13 @@
   kind: port
   wikidata: Q2323933
   added: 2026-10-31
+- repo: KevinL50-sysadmin/F1-06-PC
+  game: Formula One 06
+  platform: ps2
+  kind: recomp
+  based_on: [ran-j/PS2Recomp]
+  wikidata: Q2605819
+  added: 2026-12-10
 - repo: owaissseeee/GodHandAndroidPort
   game: God Hand
   platform: ps2
@@ -4410,6 +4467,13 @@
   kind: recomp
   wikidata: Q845695
   added: 2026-10-28
+- repo: zer0ducksgiven/Gran-Turismo-4-ReGPU
+  game: Gran Turismo 4
+  platform: ps2
+  kind: port
+  based_on: [gustavocanepa/gt4-decomp]
+  wikidata: Q845695
+  added: 2026-12-10
 - repo: emptystill/gta-lcs-recomp
   game: "Grand Theft Auto: Liberty City Stories"
   platform: ps2
@@ -4547,6 +4611,12 @@
   based_on: [AshfordFamily/recvx-decomp]
   wikidata: Q1050284
   added: 2026-10-28
+- repo: Patt92/recvx-native
+  game: "Resident Evil CODE: Veronica X"
+  platform: ps2
+  kind: port
+  wikidata: Q1050284
+  added: 2026-12-10
 - repo: danisandoval/fukami
   game: Ridge Racer V
   platform: ps2
@@ -4706,6 +4776,13 @@
   kind: recomp
   wikidata: Q1984059
   added: 2026-11-21
+- repo: TheBozos/TLOTR_TTA_Recomp
+  game: "The Lord of the Rings: The Third Age"
+  platform: ps2
+  kind: recomp
+  tool: BozoEngine
+  wikidata: Q372385
+  added: 2026-12-10
 - repo: projectedan/CrisisLauncher
   game: Time Crisis II, Time Crisis 3 and Crisis Zone
   platform: ps2
@@ -5073,6 +5150,12 @@
   tool: ps3recomp
   wikidata: Q1050284
   added: 2026-10-29
+- repo: miroslavdanutalexandru-alt/Resistance2Port
+  game: Resistance 2
+  platform: ps3
+  kind: recomp
+  wikidata: Q2080720
+  added: 2026-12-10
 - repo: miroslavdanutalexandru-alt/Resistance3Port
   game: Resistance 3
   platform: ps3
@@ -5701,6 +5784,13 @@
   kind: recomp
   wikidata: Q3142187
   added: 2026-12-09
+- repo: Revgith/swbes-recomp
+  game: "Star Wars Battlefront: Elite Squadron"
+  platform: psp
+  kind: recomp
+  tool: psprecomp
+  wikidata: Q54870
+  added: 2026-12-10
 - repo: GTTeancum/StarWars-RenegadeSquadron-PC
   game: "Star Wars Battlefront: Renegade Squadron"
   platform: psp
@@ -5891,6 +5981,12 @@
   tool: xboxrecomp
   wikidata: Q2403747
   added: 2026-11-02
+- repo: apexJCL/blinx1-recomp
+  game: "BLiNX: The Time Sweeper"
+  platform: xbox
+  kind: recomp
+  wikidata: Q2734734
+  added: 2026-12-10
 - repo: mstan/BlinxRecomp
   game: "Blinx: The Time Sweeper"
   platform: xbox
@@ -6084,6 +6180,12 @@
   kind: port
   wikidata: Q2332733
   added: 2026-10-28
+- repo: NoRain211/Shizzo2U
+  game: Dead or Alive 2 Ultimate
+  platform: xbox
+  kind: recomp
+  wikidata: Q2332733
+  added: 2026-12-10
 - repo: parkerallan/doa2u-recomp
   game: Dead or Alive 2 Ultimate
   platform: xbox
@@ -6097,6 +6199,12 @@
   kind: port
   wikidata: Q2333813
   added: 2026-11-02
+- repo: NoRain211/Shizzo3
+  game: Dead or Alive 3
+  platform: xbox
+  kind: recomp
+  wikidata: Q2333813
+  added: 2026-12-10
 - repo: parkerallan/doa3-recomp
   game: Dead or Alive 3
   platform: xbox
@@ -6110,6 +6218,12 @@
   kind: recomp
   wikidata: Q1776302
   added: 2026-10-28
+- repo: NoRain211/ShizzoX
+  game: Dead or Alive Xtreme Beach Volleyball
+  platform: xbox
+  kind: recomp
+  wikidata: Q1776302
+  added: 2026-12-10
 - repo: comoria08/defjam_recomp
   game: "Def Jam: Fight for NY"
   platform: xbox
@@ -6447,6 +6561,13 @@
   tool: XboxXBE-Recomp
   wikidata: Q726190
   added: 2026-11-27
+- repo: dalves408/nhlhitzpro-recomp
+  game: NHL Hitz Pro
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  wikidata: Q3334433
+  added: 2026-12-10
 - repo: gamboozino/ngbrecomp
   game: Ninja Gaiden Black
   platform: xbox
@@ -6997,6 +7118,12 @@
   tool: ReXGlue
   wikidata: Q2532697
   added: 2026-11-09
+- repo: RealAmethyst/BakuganBB-recomp
+  game: Bakugan Battle Brawlers
+  platform: x360
+  kind: recomp
+  wikidata: Q5716978
+  added: 2026-12-10
 - repo: ElGuslml/BandHRecomp
   game: Band Hero
   platform: x360
@@ -7131,6 +7258,13 @@
   tool: XenonRecomp
   wikidata: Q16743064
   added: 2026-11-26
+- repo: yassinsolim/bo1-recomp
+  game: "Call of Duty: Black Ops"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q207986
+  added: 2026-12-10
 - repo: AlvaroEPena/bo2-360-nx
   game: "Call of Duty: Black Ops II"
   platform: x360
@@ -7537,6 +7671,13 @@
   tool: ReXGlue
   wikidata: Q2982191
   added: 2026-11-11
+- repo: zonehammer/fightnight-recomp
+  game: Fight Night Champion
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q2982191
+  added: 2026-12-10
 - repo: djultra64/Fight-Night-Round-3-Recomp
   game: Fight Night Round 3
   platform: x360
@@ -7619,6 +7760,20 @@
   tool: ReXGlue
   wikidata: Q31560
   added: 2026-10-31
+- repo: davydovdaniil4406-prog/fm4-static-recomp-android
+  game: Forza Motorsport 4
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  based_on: [i2kiselev/fm4-static-recomp]
+  wikidata: Q31560
+  added: 2026-12-10
+- repo: ExxistanceDC/FM4ever
+  game: Forza Motorsport 4
+  platform: x360
+  kind: recomp
+  wikidata: Q31560
+  added: 2026-12-10
 - repo: i2kiselev/fm4-static-recomp
   game: Forza Motorsport 4
   platform: x360
@@ -7896,6 +8051,13 @@
   tool: ReXGlue
   wikidata: Q2155150
   added: 2026-11-17
+- repo: kxrxh/lollipop-chainsaw-recomp
+  game: Lollipop Chainsaw
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1868703
+  added: 2026-12-10
 - repo: MaxDeadBear/Re-Cherry
   game: Lollipop Chainsaw
   platform: x360
@@ -8567,6 +8729,13 @@
   tool: ReXGlue
   wikidata: Q4189928
   added: 2026-11-07
+- repo: PotatoRecomp/Tekken6-XEXRecomp
+  game: Tekken 6
+  platform: x360
+  kind: recomp
+  tool: Xbox 360 XEX Recomp
+  wikidata: Q869960
+  added: 2026-12-10
 - repo: shihabal3amri/tekken-tag-tournament-2-pc
   game: Tekken Tag Tournament 2
   platform: x360

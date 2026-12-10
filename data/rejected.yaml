@@ -1234,3 +1234,23 @@
   reason: General Wine-like compatibility layer for running old Android game APKs,
     not a game-specific static recompilation or source port.
   date: 2026-12-09
+- repo: raddad772/emusyne
+  reason: This is a multi-system emulator (Dreamcast, Xbox, PlayStation, etc.),
+    not a game-specific static recompilation or source port.
+  date: 2026-12-10
+- repo: Spaced1127/SpongeBobRecomp
+  reason: Repository contains only Python scripts with no actual recompilation or
+    port C/C++ code to support its claims.
+  date: 2026-12-10
+- repo: neutronattorneygraph/gta6-pc-gta-6-updated
+  reason: Fake project and malware lure claiming to be a GTA 6 PC port with
+    practically no source code.
+  date: 2026-12-10
+- repo: AntiDajjal/m0-mod-menu
+  reason: It is a mod menu/trainer targeting non-existent or fake GTA 6 PC ports
+    with fake tech claims.
+  date: 2026-12-10
+- repo: miroslavdanutalexandru-alt/shaderscan
+  reason: The repository provides a shader‑cache seeder utility, not a playable
+    port or a recompilation toolchain.
+  date: 2026-12-10
