@@ -39,6 +39,13 @@
   based_on: [mstan/nesrecomp]
   wikidata: Q1398972
   added: 2026-11-17
+- repo: mstan/MegaMan2NESRecomp
+  game: Mega Man 2
+  platform: nes
+  kind: recomp
+  tool: NESRecomp
+  wikidata: Q2014882
+  added: 2026-12-11
 - repo: mstan/Megaman3NESRecomp
   game: Mega Man 3
   platform: nes
@@ -739,6 +746,13 @@
   tool: N64Recomp
   wikidata: Q2562893
   added: 2026-10-28
+- repo: 8bitninja64/HangtimeRecomp
+  game: NBA Hangtime
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  wikidata: Q3334241
+  added: 2026-12-11
 - repo: evaa-01/adam
   game: Neon Genesis Evangelion
   platform: n64
@@ -1332,6 +1346,14 @@
   based_on: [zcanann/SFA-Decomp, Cassieandstuff/SFA-Decomp]
   wikidata: Q2578717
   added: 2026-11-05
+- repo: bossman-CT/sfassault-recomp
+  game: Star Fox Assault
+  platform: gc
+  kind: recomp
+  tool: gcn-recomp
+  based_on: [ethannicholas/gcn-recomp]
+  wikidata: Q2666042
+  added: 2026-12-11
 - repo: Elroy1995/starfox-assault-recomp
   game: "Star Fox: Assault"
   platform: gc
@@ -1932,6 +1954,14 @@
   tool: LAS Recomp
   wikidata: Q123335605
   added: 2026-11-18
+- repo: williamlavant7-dev/Unbarreled
+  game: Donkey Kong Country Returns HD
+  platform: switch
+  kind: recomp
+  tool: LAS Recomp
+  based_on: [peiikai/LASRecomp]
+  wikidata: Q61745904
+  added: 2026-12-11
 - repo: veneito/engage-pc-recomp
   game: Fire Emblem Engage
   platform: switch
@@ -2107,6 +2137,13 @@
   kind: port
   wikidata: Q99441852
   added: 2026-11-18
+- repo: andrlshk/nfshpr_nx2android
+  game: "Need for Speed: Hot Pursuit Remastered"
+  platform: switch
+  kind: port
+  based_on: [shirai91/nx2android]
+  wikidata: Q99976214
+  added: 2026-12-11
 - repo: finalpantasy/new-pokemon-snap-recomp
   game: New Pokémon Snap
   platform: switch
@@ -3421,6 +3458,12 @@
   kind: recomp
   wikidata: Q290136
   added: 2026-12-02
+- repo: irnutsmurt/Street-Alpha-3-Dreamcast-Recomp
+  game: Street Fighter Alpha 3
+  platform: dc
+  kind: recomp
+  wikidata: Q2633628
+  added: 2026-12-11
 
 # --- PlayStation -----------------------------------------------------------------
 - repo: CipherNovaa/twine-pc
@@ -3685,6 +3728,12 @@
   tool: PSXRecomp
   wikidata: Q2055124
   added: 2026-11-25
+- repo: Stormy1701/GT-Enhanced
+  game: Gran Turismo
+  platform: ps1
+  kind: recomp
+  wikidata: Q944320
+  added: 2026-12-11
 - repo: d4rksp4rt4n/HMBTN-ReFarmed
   game: "Harvest Moon: Back to Nature"
   platform: ps1
@@ -4403,6 +4452,12 @@
   based_on: [ran-j/PS2Recomp]
   wikidata: Q1255566
   added: 2026-11-30
+- repo: marlonmikami/eppc
+  game: Eternal Poison
+  platform: ps2
+  kind: recomp
+  wikidata: Q5402686
+  added: 2026-12-11
 - repo: Mikompilation/MikuPan
   game: Fatal Frame
   platform: ps2
@@ -4490,6 +4545,12 @@
   based_on: [gothamor/gta-vcs-recomp, ran-j/PS2Recomp]
   wikidata: Q94778
   added: 2026-11-20
+- repo: batinium/gta-sa-ps2-recompiled
+  game: "Grand Theft Auto: San Andreas"
+  platform: ps2
+  kind: recomp
+  wikidata: Q83265
+  added: 2026-12-11
 - repo: gothamor/gta-vcs-recomp
   game: "Grand Theft Auto: Vice City Stories"
   platform: ps2
@@ -4822,6 +4883,13 @@
   tool: PS2Recomp
   wikidata: Q964925
   added: 2026-10-31
+- repo: TheBozos/VP2S_Recomp
+  game: "Valkyrie Profile 2: Silmeria"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q2661308
+  added: 2026-12-11
 - repo: HammMannCH/HyperToken
   game: "Wacky Races Starring: Dastardly & Muttley"
   platform: ps2
@@ -4903,6 +4971,12 @@
   tool: ps3recomp
   wikidata: Q1050960
   added: 2026-11-09
+- repo: mario910/buzz-quizworld-recomp
+  game: Buzz! Quiz World
+  platform: ps3
+  kind: recomp
+  tool: ReXGlue
+  added: 2026-12-11
 - repo: Joolace/T5-Jool---Black-Ops-Recomp
   game: "Call of Duty: Black Ops"
   platform: ps3
@@ -5089,6 +5163,13 @@
   tool: ps3recomp
   wikidata: Q107424221
   added: 2026-11-09
+- repo: tekulvw/mag-recomp
+  game: MAG
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  wikidata: Q784714
+  added: 2026-12-11
 - repo: nynjardin/motorstorm-apocalypse-recomp
   game: "MotorStorm: Apocalypse"
   platform: ps3
@@ -5280,6 +5361,13 @@
   kind: port
   wikidata: Q59594323
   added: 2026-11-10
+- repo: Lazaer-YZY/ds3-recomp
+  game: Dark Souls III
+  platform: ps4
+  kind: port
+  based_on: [ducvd89/Bloodborne-Android, ducvd89/Bloodborne-android-rebuild-tool, shadps4-emu/shadPS4]
+  wikidata: Q20112508
+  added: 2026-12-11
 - repo: rcostanza/dead-nation-ps4-recomp
   game: Dead Nation
   platform: ps4
@@ -5695,6 +5783,13 @@
   based_on: [Rhalekey/psprecomp]
   wikidata: Q5681883
   added: 2026-12-07
+- repo: DoubleARepos/PettonRecomp
+  game: LocoRoco
+  platform: psp
+  kind: recomp
+  tool: PortableKit
+  wikidata: Q1165849
+  added: 2026-12-11
 - repo: Khagatai/Lord-of-Apocalypse-Recompiled
   game: Lord of Apocalypse
   platform: psp
@@ -6299,6 +6394,13 @@
   tool: xboxrecomp
   wikidata: Q1998860
   added: 2026-11-09
+- repo: wootbeer/gvrecomp
+  game: Gunvalkyrie
+  platform: xbox
+  kind: port
+  tool: xboxrecomp
+  wikidata: Q23992
+  added: 2026-12-11
 - repo: dalves408/halo2-recomp
   game: Halo 2
   platform: xbox
@@ -7900,6 +8002,13 @@
   kind: recomp
   wikidata: Q1799178
   added: 2026-11-07
+- repo: ElGuslml/GHSmashHRecomp
+  game: "Guitar Hero: Smash Hits"
+  platform: x360
+  kind: port
+  tool: XenonRecomp
+  wikidata: Q2449832
+  added: 2026-12-11
 - repo: ElGuslml/GHVanHRecomp
   game: "Guitar Hero: Van Halen"
   platform: x360
@@ -9714,6 +9823,12 @@
   kind: port
   wikidata: Q951384
   added: 2026-11-19
+- repo: twitchplayskh/Tropico1Recomp
+  game: Tropico
+  platform: pc
+  kind: recomp
+  wikidata: Q1050924
+  added: 2026-12-11
 - repo: opentyrian/opentyrian
   game: Tyrian
   platform: pc
@@ -9999,6 +10114,13 @@
   based_on: [gibletto/sfIII3-cps3-decomp]
   wikidata: Q5230754
   added: 2026-11-04
+- repo: cheviman/sunset-port
+  game: Sunset Riders
+  platform: arcade
+  kind: port
+  based_on: [cheviman/sunset-decomp]
+  wikidata: Q941354
+  added: 2026-12-11
 - repo: chaotix359/Super-Hang-On-Ultimate
   game: Super Hang-On
   platform: arcade
