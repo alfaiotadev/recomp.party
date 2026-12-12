@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:22:52.978Z",
+ "generatedAt": "2026-12-12T09:45:45.091Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -227,13 +227,15 @@
   },
   "AmarilloNL/ssx-recomp": {
    "id": "ssx-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "AmarilloNL/ssx3-recomp": {
    "id": "ssx3-recomp-3",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "andrebrumdev/gow2-recomp": {
    "id": "gow2-recomp",
@@ -1441,6 +1443,11 @@
    "easy": false,
    "own": false
   },
+  "fthomys/ReSettlered2": {
+   "id": "resettlered2",
+   "easy": false,
+   "own": false
+  },
   "fthomys/ReSettlered4": {
    "id": "resettlered4",
    "easy": true,
@@ -1629,7 +1636,7 @@
   "Grunttanamo/KarPur": {
    "id": "karpur",
    "easy": false,
-   "own": true
+   "own": false
   },
   "GTTeancum/OpenH3M": {
    "id": "openh3m",
@@ -2063,6 +2070,12 @@
    "id": "stuntracefx",
    "easy": false,
    "own": false
+  },
+  "jeremybris/JadeEmpire-Recompiled": {
+   "id": "jadeempire-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "JEschete/VS-NativePort": {
    "id": "vs-nativeport",
@@ -2886,8 +2899,9 @@
   },
   "monscriser/UFC3MONS": {
    "id": "ufc3mons",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "morerokk/MHGURecomp": {
    "id": "mhgurecomp",
@@ -3461,7 +3475,7 @@
   "OpenSmash-Ultimate/OpenSmash-Ultimate": {
    "id": "opensmash-ultimate",
    "easy": false,
-   "own": false
+   "own": true
   },
   "opentyrian/opentyrian": {
    "id": "opentyrian",
@@ -3575,6 +3589,11 @@
    "easy": true,
    "own": true,
    "since": "2026-11-25"
+  },
+  "PepperBelly01/AARoaS-XBERecomp": {
+   "id": "aaroas-xberecomp-2",
+   "easy": false,
+   "own": false
   },
   "perfect-dark-pc-port/perfect_dark": {
    "id": "perfect-dark",
