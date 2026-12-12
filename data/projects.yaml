@@ -1270,6 +1270,7 @@
   game: NFL Blitz 2003
   platform: gc
   kind: recomp
+  wikidata: Q56688283
   added: 2026-12-12
 - repo: wwesun2000/PN03-WinPort
   game: P.N.03
@@ -3915,7 +3916,7 @@
 - repo: Drakfix/MML_Modernization-Project
   game: Mega Man Legends
   platform: ps1
-  kind: port
+  kind: recomp
   wikidata: Q3179262
   added: 2026-12-12
 - repo: mstan/MegaManX4Recomp
@@ -4769,14 +4770,6 @@
   based_on: [ran-j/PS2Recomp]
   wikidata: Q135017610
   added: 2026-11-16
-- repo: DahSidiAbdallah/dorgenark
-  game: Rogue Galaxy
-  platform: ps2
-  kind: recomp
-  tool: PS2Recomp
-  based_on: [victor-takai/rogue-galaxy-recomp]
-  wikidata: Q2441816
-  added: 2026-12-12
 - repo: victor-takai/rogue-galaxy-recomp
   game: Rogue Galaxy
   platform: ps2
@@ -5004,9 +4997,11 @@
   wikidata: Q2024612
   added: 2026-11-05
 - repo: OpokXeno/project-zohar
-  game: "Xenosaga Episode I: Der Wille zur Macht"
+  game: Xenosaga trilogy
   platform: ps2
   kind: port
+  wikidata: Q2714858
+  note: "Ports all three Xenosaga games: Episodes I, II and III."
   added: 2026-12-12
 - repo: IvanBarbosaFilho/Yakuza-Pc-Port
   game: Yakuza
@@ -5604,13 +5599,6 @@
   based_on: [shadps4-emu/shadPS4]
   wikidata: Q15007953
   added: 2026-12-09
-- repo: buser2/killzone-shadowfall-owl
-  game: Killzone Shadow Fall
-  platform: ps4
-  kind: port
-  based_on: [lesca-191204/killzone-shadowfall-pc]
-  wikidata: Q5087859
-  added: 2026-12-12
 - repo: lesca-191204/killzone-shadowfall-pc
   game: Killzone Shadow Fall
   platform: ps4
@@ -10554,12 +10542,6 @@
   kind: tool
   tool: vbrecomp
   added: 2026-11-13
-- repo: fabegalo/x360-native
-  game: x360-native
-  platform: x360
-  kind: tool
-  tool: ReXGlue
-  added: 2026-12-12
 - repo: hedge-dev/XenonRecomp
   game: XenonRecomp
   platform: x360

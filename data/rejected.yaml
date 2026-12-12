@@ -1297,3 +1297,18 @@
   reason: This is a game-specific interpreter/runtime that executes original
     Xenogears disc scripts, not a static recompilation or source port.
   date: 2026-12-12
+- repo: DahSidiAbdallah/dorgenark
+  reason: Gameplay-mod fork of the already-listed victor-takai/rogue-galaxy-recomp
+    (its own README says it is based on it), adding new combat moves, redesigned
+    maps and other changes rather than being a distinct recompilation.
+  date: 2026-12-12
+- repo: buser2/killzone-shadowfall-owl
+  reason: Enhancement fork of the already-listed lesca-191204/killzone-shadowfall-pc
+    (4K, AI texture packs, HDR, DLSS/FSR); the port underneath is Lesca's, so it is
+    a mod/fork of a listed port, not a separate port.
+  date: 2026-12-12
+- repo: fabegalo/x360-native
+  reason: General Xbox 360 static-recompilation platform and dashboard runtime
+    tested across unrelated titles (Minecraft, Forza, Castle Crashers) with no game
+    certified playable; a general compatibility layer, not a game-specific recomp.
+  date: 2026-12-12
