@@ -1289,3 +1289,11 @@
     playable, key blockers open) and latest release contains no OS binaries, so
     it does not qualify as a downloadable playable recomp/port yet.
   date: 2026-12-11
+- repo: deanthecoder/GoldenAxe
+  reason: This is a fan reimplementation/recreation in C#, not a static
+    recompilation or source port of the original game code.
+  date: 2026-12-12
+- repo: project-geas/zenogias
+  reason: This is a game-specific interpreter/runtime that executes original
+    Xenogears disc scripts, not a static recompilation or source port.
+  date: 2026-12-12

@@ -156,6 +156,13 @@
   kind: recomp
   wikidata: Q1198491
   added: 2026-11-11
+- repo: rages4calm/FinalFantasyMysticQuestSNESRecomp
+  game: Final Fantasy Mystic Quest
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  wikidata: Q1249187
+  added: 2026-12-12
 - repo: TechnicallyComputers/GundamWingEndlessDuelSNESRecomp
   game: "Gundam Wing: Endless Duel"
   platform: snes
@@ -193,6 +200,12 @@
   based_on: [RetroPortingToolKit/snesrecomp]
   wikidata: Q1871848
   added: 2026-11-16
+- repo: rages4calm/LagoonSNESRecomp
+  game: Lagoon
+  platform: snes
+  kind: recomp
+  wikidata: Q6472552
+  added: 2026-12-12
 - repo: mstan/MegaManXSNESRecomp
   game: Mega Man X
   platform: snes
@@ -1253,6 +1266,11 @@
   wikidata: Q16201062
   note: Also builds the other GameCube Clash of Ninja / Gekitou Ninja Taisen titles.
   added: 2026-12-03
+- repo: 8bitninja64/NFLBlitz2003-PC
+  game: NFL Blitz 2003
+  platform: gc
+  kind: recomp
+  added: 2026-12-12
 - repo: wwesun2000/PN03-WinPort
   game: P.N.03
   platform: gc
@@ -1460,6 +1478,13 @@
   based_on: [zeldaret/tp]
   wikidata: Q735613
   added: 2026-10-28
+- repo: IlluminaeX/Recompful-Joe
+  game: Viewtiful Joe
+  platform: gc
+  kind: recomp
+  tool: wiikit
+  wikidata: Q1886410
+  added: 2026-12-12
 - repo: BigSnek9/wario-world-recomp
   game: Wario World
   platform: gc
@@ -2959,6 +2984,13 @@
   based_on: [pret/pmd-red]
   wikidata: Q50277087
   added: 2026-11-16
+- repo: josiahg2502-glitch/PokemonMysteryDungeonRedRescueTeamRecomp
+  game: "Pokémon Mystery Dungeon: Red Rescue Team"
+  platform: gba
+  kind: recomp
+  tool: gbarecomp
+  wikidata: Q50277087
+  added: 2026-12-12
 - repo: mstan/RubySapphireRecomp
   game: Pokémon Ruby and Sapphire
   platform: gba
@@ -3250,6 +3282,12 @@
   tool: 3dsrecomp
   wikidata: Q67980165
   added: 2026-11-29
+- repo: gminustwo/albs
+  game: "The Legend of Zelda: A Link Between Worlds"
+  platform: 3ds
+  kind: port
+  wikidata: Q11300470
+  added: 2026-12-12
 - repo: spacestate1/albw-native
   game: "The Legend of Zelda: A Link Between Worlds"
   platform: 3ds
@@ -3411,6 +3449,12 @@
   tool: satrecomp
   wikidata: Q5447855
   added: 2026-11-16
+- repo: danisandoval/Stratos
+  game: Sega Rally Championship
+  platform: saturn
+  kind: port
+  wikidata: Q1754927
+  added: 2026-12-12
 - repo: mattkuhnQAAI/sfiii-native
   game: Shining Force III
   platform: saturn
@@ -3439,6 +3483,13 @@
   kind: recomp
   wikidata: Q3128995
   added: 2026-12-10
+- repo: Qilin1066/MetropolisStreetRacer--QilinRecomp
+  game: Metropolis Street Racer
+  platform: dc
+  kind: recomp
+  tool: QilinRecomp
+  wikidata: Q1431340
+  added: 2026-12-12
 - repo: sonicfreak1337/SARecomp
   game: Sonic Adventure
   platform: dc
@@ -3563,6 +3614,14 @@
   tool: psxrecomp
   wikidata: Q2909732
   added: 2026-11-17
+- repo: PeriBluGaming/BugsBunnyLostinTimeRecomp
+  game: "Bugs Bunny: Lost in Time"
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q2603276
+  added: 2026-12-12
 - repo: tisquantum/dojo
   game: Bushido Blade
   platform: ps1
@@ -3753,6 +3812,13 @@
   kind: port
   wikidata: Q3110001
   added: 2026-11-12
+- repo: mstan/JerseyDevilRecomp
+  game: Jersey Devil
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q3281601
+  added: 2026-12-12
 - repo: goodshepherd23/JetMoto2-Recomp
   game: "Jet Moto 2: Championship Edition"
   platform: ps1
@@ -3846,6 +3912,12 @@
   tool: RecompOne
   wikidata: Q942390
   added: 2026-10-28
+- repo: Drakfix/MML_Modernization-Project
+  game: Mega Man Legends
+  platform: ps1
+  kind: port
+  wikidata: Q3179262
+  added: 2026-12-12
 - repo: mstan/MegaManX4Recomp
   game: Mega Man X4
   platform: ps1
@@ -4019,6 +4091,13 @@
   kind: recomp
   wikidata: Q7378615
   added: 2026-11-23
+- repo: omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp
+  game: "Samurai Shodown: Warriors Rage"
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  wikidata: Q3284742
+  added: 2026-12-12
 - repo: Y0oshi/lain-psx-decompiled
   game: Serial Experiments Lain
   platform: ps1
@@ -4690,6 +4769,14 @@
   based_on: [ran-j/PS2Recomp]
   wikidata: Q135017610
   added: 2026-11-16
+- repo: DahSidiAbdallah/dorgenark
+  game: Rogue Galaxy
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  based_on: [victor-takai/rogue-galaxy-recomp]
+  wikidata: Q2441816
+  added: 2026-12-12
 - repo: victor-takai/rogue-galaxy-recomp
   game: Rogue Galaxy
   platform: ps2
@@ -4916,6 +5003,11 @@
   tool: PS2Recomp
   wikidata: Q2024612
   added: 2026-11-05
+- repo: OpokXeno/project-zohar
+  game: "Xenosaga Episode I: Der Wille zur Macht"
+  platform: ps2
+  kind: port
+  added: 2026-12-12
 - repo: IvanBarbosaFilho/Yakuza-Pc-Port
   game: Yakuza
   platform: ps2
@@ -5512,6 +5604,13 @@
   based_on: [shadps4-emu/shadPS4]
   wikidata: Q15007953
   added: 2026-12-09
+- repo: buser2/killzone-shadowfall-owl
+  game: Killzone Shadow Fall
+  platform: ps4
+  kind: port
+  based_on: [lesca-191204/killzone-shadowfall-pc]
+  wikidata: Q5087859
+  added: 2026-12-12
 - repo: lesca-191204/killzone-shadowfall-pc
   game: Killzone Shadow Fall
   platform: ps4
@@ -6099,6 +6198,12 @@
   tool: XboxXBE-Recomp
   wikidata: Q2907018
   added: 2026-11-01
+- repo: CaiusCodes/Breakdown-Xbox-PC-Recomp
+  game: Breakdown
+  platform: xbox
+  kind: recomp
+  wikidata: Q903728
+  added: 2026-12-12
 - repo: Heromachine/Breakdown-Recompilation
   game: Breakdown
   platform: xbox
@@ -6107,6 +6212,14 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q903728
   added: 2026-11-16
+- repo: vini1264/Breakdown-XBERecomp
+  game: Breakdown
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  based_on: [TGP482/XboxXBE-Recomp]
+  wikidata: Q903728
+  added: 2026-12-12
 - repo: Tzeentchnet/BruteForce
   game: Brute Force
   platform: xbox
@@ -6871,6 +6984,14 @@
   platform: xbox
   kind: recomp
   added: 2026-11-04
+- repo: jeremybris/Riddick-Recompiled
+  game: "The Chronicles of Riddick: Escape from Butcher Bay"
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  based_on: [TGP482/XboxXBE-Recomp]
+  wikidata: Q1071800
+  added: 2026-12-12
 - repo: lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-
   game: "The Incredible Hulk: Ultimate Destruction"
   platform: xbox
@@ -8056,6 +8177,13 @@
   kind: port
   wikidata: Q1628364
   added: 2026-12-09
+- repo: Jauidev/halo4recomp
+  game: Halo 4
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q45028
+  added: 2026-12-12
 - repo: saulob/hard-corps-uprising-recompiled
   game: "Hard Corps: Uprising"
   platform: x360
@@ -10210,6 +10338,12 @@
   kind: recomp
   wikidata: Q770585
   added: 2026-11-01
+- repo: mr-finster/vf4-recomp
+  game: Virtua Fighter 4
+  platform: arcade
+  kind: recomp
+  wikidata: Q2258213
+  added: 2026-12-12
 - repo: djanice1980/VF4-Final-Tuned-Rev-B-Recomp
   game: Virtua Fighter 4 Final Tuned
   platform: arcade
@@ -10420,6 +10554,12 @@
   kind: tool
   tool: vbrecomp
   added: 2026-11-13
+- repo: fabegalo/x360-native
+  game: x360-native
+  platform: x360
+  kind: tool
+  tool: ReXGlue
+  added: 2026-12-12
 - repo: hedge-dev/XenonRecomp
   game: XenonRecomp
   platform: x360
