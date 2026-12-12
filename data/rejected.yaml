@@ -1262,3 +1262,30 @@
   reason: Android launcher/wrapper repackaging the already-listed
     i2kiselev/fm4-static-recomp, not its own recompilation work.
   date: 2026-12-10
+- repo: brunodev85/winlator
+  reason: Winlator is a general-purpose Windows app compatibility layer/emulation
+    environment for Android, not a game-specific static recompilation or source
+    port.
+  date: 2026-12-11
+- repo: tiann/iDroid
+  reason: iDroid is an iOS compatibility layer/runtime for Android, not a
+    game-specific static recompilation or source port and not a recompiler
+    toolchain for such projects.
+  date: 2026-12-11
+- repo: Cybermoon14/xc3-ns2-recomp
+  reason: It claims a native static recompilation of a Switch 2 game, but the
+    source is mostly Python/C# with no recomp toolchain evidence and the claims
+    are not credibly backed by the code, so it is not a verifiable playable
+    recomp/port project.
+  date: 2026-12-11
+- repo: spaceylemur/SilentHillOrphan-PSP-recomp
+  reason: This is a fan reimplementation/VM-host project with no evidence of a
+    static recompilation or source port of an original console/classic game
+    binary, and it mixes unrelated mobile titles into a launcher rather than a
+    qualifying playable recomp/port release.
+  date: 2026-12-11
+- repo: GrayRats/ArmoredcoreV-Port
+  reason: WIP research repo with no released playable build (stated not fully
+    playable, key blockers open) and latest release contains no OS binaries, so
+    it does not qualify as a downloadable playable recomp/port yet.
+  date: 2026-12-11
