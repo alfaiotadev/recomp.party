@@ -1625,6 +1625,13 @@
   tool: WiiCompiled
   wikidata: Q170410
   added: 2026-11-06
+- repo: ToShredsYouSay/RumbleRecomp
+  game: Poke Rumble
+  platform: wii
+  kind: recomp
+  tool: DolRecomp
+  based_on: [KooShnoo/pokemon-rumble]
+  added: 2026-12-13
 - repo: eliasm4r/WondersBeyondRecomp
   game: "PokéPark 2: Wonders Beyond"
   platform: wii
@@ -2305,6 +2312,12 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
+- repo: Narcisx/pokemonletsgo
+  game: "Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!"
+  platform: switch
+  kind: recomp
+  tool: LASRecomp
+  added: 2026-12-13
 - repo: SFEZSergey/SXSG-Native
   game: Sonic X Shadow Generations
   platform: switch
@@ -2611,6 +2624,14 @@
   based_on: [Lucas-blip-png/dkb-pc-recomp]
   wikidata: Q133804475
   added: 2026-11-14
+- repo: hcc35980-ai/FASTFusion-Recomp
+  game: FAST Fusion
+  platform: switch2
+  kind: recomp
+  tool: LAS Recomp
+  based_on: [peiikai/LASRecomp]
+  wikidata: Q133807542
+  added: 2026-12-13
 - repo: Goldoire/fefw-recomp
   game: "Fire Emblem: Fortune's Weave"
   platform: switch2
@@ -3450,6 +3471,13 @@
   tool: satrecomp
   wikidata: Q5447855
   added: 2026-11-16
+- repo: tmcleroy/fighting-vipers-recomp
+  game: Fighting Vipers
+  platform: saturn
+  kind: recomp
+  tool: satrecomp
+  wikidata: Q4038731
+  added: 2026-12-13
 - repo: danisandoval/Stratos
   game: Sega Rally Championship
   platform: saturn
@@ -4544,6 +4572,12 @@
   kind: port
   wikidata: Q2323933
   added: 2026-10-31
+- repo: Mikompilation/MioPan
+  game: "Fatal Frame II: Crimson Butterfly"
+  platform: ps2
+  kind: port
+  wikidata: Q2289776
+  added: 2026-12-13
 - repo: KevinL50-sysadmin/F1-06-PC
   game: Formula One 06
   platform: ps2
@@ -4637,6 +4671,13 @@
   kind: recomp
   wikidata: Q94640
   added: 2026-10-31
+- repo: theurbanninja1993-sketch/vcs-recomp
+  game: "Grand Theft Auto: Vice City Stories"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q94640
+  added: 2026-12-13
 - repo: GranasSabre/Grandia3-OpenSkies
   game: Grandia III
   platform: ps2
@@ -4820,6 +4861,12 @@
   tool: PS2Recomp
   wikidata: Q7460610
   added: 2026-12-02
+- repo: Raikaru/Orpheus
+  game: "Shin Megami Tensei: Persona 3 FES"
+  platform: ps2
+  kind: port
+  based_on: [Megami-Decomps/p3fes-decomp]
+  added: 2026-12-13
 - repo: Raikaru/Izanagi
   game: "Shin Megami Tensei: Persona 4"
   platform: ps2
@@ -7015,6 +7062,12 @@
   kind: recomp
   wikidata: Q2353071
   added: 2026-10-31
+- repo: jeremybris/PathOfNeo-Recomp
+  game: "The Matrix: Path of Neo"
+  platform: xbox
+  kind: recomp
+  wikidata: Q1203242
+  added: 2026-12-13
 - repo: josiahg2502-glitch/OogiesRevengeRecompiled
   game: "The Nightmare Before Christmas: Oogie's Revenge"
   platform: xbox
@@ -7090,6 +7143,14 @@
   based_on: [TGP482/XboxXBE-Recomp]
   wikidata: Q7801510
   added: 2026-12-03
+- repo: koolandfresh/TimeSplitters-2-VR
+  game: TimeSplitters 2
+  platform: xbox
+  kind: port
+  tool: split2-recomp
+  based_on: [phobos665/split2-recomp]
+  wikidata: Q282008
+  added: 2026-12-13
 - repo: phobos665/split2-recomp
   game: Timesplitters 2
   platform: xbox
@@ -7514,6 +7575,13 @@
   tool: XenonRecomp
   wikidata: Q207797
   added: 2026-12-02
+- repo: m1ndcrap/Cars-Race-O-Rama-Recompiled
+  game: "Cars: Race-O-Rama"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q2940420
+  added: 2026-12-13
 - repo: Wrexxial/HarmonyRecomp
   game: "Castlevania: Harmony of Despair"
   platform: x360
@@ -7853,6 +7921,12 @@
   based_on: [Simon3Sarkis/fifa-street-3-rexglue-sdk]
   wikidata: Q779227
   added: 2026-11-27
+- repo: berio23/FightingNX
+  game: Fight Night Champion
+  platform: x360
+  kind: recomp
+  wikidata: Q2982191
+  added: 2026-12-13
 - repo: whompay/FNCReborn
   game: Fight Night Champion
   platform: x360
@@ -8214,6 +8288,13 @@
   tool: XenonRecomp
   wikidata: Q2564619
   added: 2026-11-12
+- repo: saulob/iron-man-2-recompiled
+  game: Iron Man 2
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1138903
+  added: 2026-12-13
 - repo: anishchandra24/Juiced2-Recompiled
   game: "Juiced 2: Hot Import Nights"
   platform: x360
@@ -8450,6 +8531,12 @@
   tool: ReXGlue
   wikidata: Q220365
   added: 2026-11-01
+- repo: keikaruu/mw12-nx
+  game: "Need for Speed: Most Wanted"
+  platform: x360
+  kind: port
+  wikidata: Q220365
+  added: 2026-12-13
 - repo: SpeedBreakerProject/speedbreaker
   game: "Need for Speed: Most Wanted"
   platform: x360
@@ -9330,6 +9417,13 @@
   kind: recomp
   wikidata: Q2302461
   added: 2026-11-02
+- repo: KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64
+  game: "Bully: Scholarship Edition"
+  platform: pc
+  kind: recomp
+  tool: x86rc
+  wikidata: Q123039489
+  added: 2026-12-13
 - repo: zwaetschge/burnout-paradise-android
   game: "Burnout Paradise: The Ultimate Box"
   platform: pc
@@ -9737,12 +9831,31 @@
   kind: port
   wikidata: Q473852
   added: 2026-11-02
+- repo: BelmanteGu/RaymanOriginsPCRecomp
+  game: Rayman Origins
+  platform: pc
+  kind: recomp
+  wikidata: Q606894
+  added: 2026-12-13
 - repo: ecruells/resident-evil-pc-decomp
   game: Resident Evil
   platform: pc
   kind: port
   wikidata: Q1248594
   added: 2026-11-04
+- repo: RetroWave64/re2-recomp
+  game: Resident Evil 2
+  platform: pc
+  kind: recomp
+  tool: pcrecomp
+  added: 2026-12-13
+- repo: RetroWave64/re3-recomp
+  game: Resident Evil 3
+  platform: pc
+  kind: recomp
+  based_on: [sp00nznet/pcrecomp]
+  wikidata: Q78059950
+  added: 2026-12-13
 - repo: PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid
   game: "Resident Evil 5: Gold Edition"
   platform: pc
@@ -10017,6 +10130,12 @@
   based_on: [UndeadObvlivion/dead-space-mobile-pc]
   wikidata: Q4037091
   added: 2026-11-24
+- repo: ogdanimal/FFDimensions-Recomp
+  game: Final Fantasy Dimensions
+  platform: android
+  kind: recomp
+  wikidata: Q2080522
+  added: 2026-12-13
 - repo: AllenWalkerED/nier-reincarnation-pc
   game: NieR Re[in]carnation
   platform: android
