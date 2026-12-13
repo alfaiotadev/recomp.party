@@ -1626,11 +1626,12 @@
   wikidata: Q170410
   added: 2026-11-06
 - repo: ToShredsYouSay/RumbleRecomp
-  game: Poke Rumble
+  game: Pokémon Rumble
   platform: wii
   kind: recomp
   tool: DolRecomp
   based_on: [KooShnoo/pokemon-rumble]
+  wikidata: Q2601242
   added: 2026-12-13
 - repo: eliasm4r/WondersBeyondRecomp
   game: "PokéPark 2: Wonders Beyond"
@@ -2312,12 +2313,6 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
-- repo: Narcisx/pokemonletsgo
-  game: "Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!"
-  platform: switch
-  kind: recomp
-  tool: LASRecomp
-  added: 2026-12-13
 - repo: SFEZSergey/SXSG-Native
   game: Sonic X Shadow Generations
   platform: switch
@@ -4866,6 +4861,7 @@
   platform: ps2
   kind: port
   based_on: [Megami-Decomps/p3fes-decomp]
+  wikidata: Q121368251
   added: 2026-12-13
 - repo: Raikaru/Izanagi
   game: "Shin Megami Tensei: Persona 4"
@@ -8534,8 +8530,9 @@
 - repo: keikaruu/mw12-nx
   game: "Need for Speed: Most Wanted"
   platform: x360
-  kind: port
-  wikidata: Q220365
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1880781
   added: 2026-12-13
 - repo: SpeedBreakerProject/speedbreaker
   game: "Need for Speed: Most Wanted"
@@ -9848,13 +9845,14 @@
   platform: pc
   kind: recomp
   tool: pcrecomp
+  wikidata: Q733992
   added: 2026-12-13
 - repo: RetroWave64/re3-recomp
-  game: Resident Evil 3
+  game: "Resident Evil 3: Nemesis"
   platform: pc
   kind: recomp
   based_on: [sp00nznet/pcrecomp]
-  wikidata: Q78059950
+  wikidata: Q739784
   added: 2026-12-13
 - repo: PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid
   game: "Resident Evil 5: Gold Edition"
