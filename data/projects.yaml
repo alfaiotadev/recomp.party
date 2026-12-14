@@ -403,6 +403,13 @@
   based_on: [N64Recomp/N64Recomp]
   wikidata: Q806598
   added: 2026-11-03
+- repo: oneup03/Tooie3D
+  game: Banjo-Tooie
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  wikidata: Q806598
+  added: 2026-12-14
 - repo: some-scurvy-dog/banjo-tooie-scurvy-dog-port
   game: Banjo-Tooie
   platform: n64
@@ -1731,6 +1738,12 @@
   based_on: [patchzyy/Wiicompiled]
   wikidata: Q522508
   added: 2026-10-31
+- repo: 760hdz-creator/Project-Nexus
+  game: Super Smash Bros. Brawl
+  platform: wii
+  kind: recomp
+  wikidata: Q843131
+  added: 2026-12-14
 - repo: josiahg2502-glitch/BrawlRecompiled
   game: Super Smash Bros. Brawl
   platform: wii
@@ -2627,6 +2640,12 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q133807542
   added: 2026-12-13
+- repo: Mcm190/FZFr
+  game: FAST Fusion
+  platform: switch2
+  kind: recomp
+  wikidata: Q133807542
+  added: 2026-12-14
 - repo: Goldoire/fefw-recomp
   game: "Fire Emblem: Fortune's Weave"
   platform: switch2
@@ -3280,6 +3299,12 @@
   based_on: [fearkov/3dsrecomp, fearkov/zakuro]
   wikidata: Q3959542
   added: 2026-11-03
+- repo: K1ngst0m/Dagda
+  game: "Shin Megami Tensei IV: Apocalypse"
+  platform: 3ds
+  kind: port
+  wikidata: Q21076316
+  added: 2026-12-14
 - repo: gminustwo/3DNewLand
   game: Super Mario 3D Land
   platform: 3ds
@@ -7598,6 +7623,13 @@
   tool: ReXGlue
   wikidata: Q1200940
   added: 2026-11-02
+- repo: zonehammer/conan-recomp
+  game: Conan
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q2615859
+  added: 2026-12-14
 - repo: crazyriddler/Conan2007Recomp
   game: Conan 2007
   platform: x360
@@ -8601,6 +8633,13 @@
   based_on: [FermataRest/Ninja-s-Dawn-A-Ninja-Gaiden-2-Recompilation-Project]
   wikidata: Q2557356
   added: 2026-11-03
+- repo: CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp
+  game: OutRun Online Arcade
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q2408233
+  added: 2026-12-14
 - repo: jedeyesniv-art/Pacman-CE-PC-Recomp
   game: Pac-Man Championship Edition
   platform: x360
@@ -10412,6 +10451,12 @@
   platform: arcade
   kind: recomp
   added: 2026-11-03
+- repo: davidptrssvea/Time-Crisis-4-Recomp
+  game: Time Crisis 4
+  platform: arcade
+  kind: recomp
+  wikidata: Q2741554
+  added: 2026-12-14
 - repo: KG2G/vcop3-recomp
   game: Virtua Cop 3
   platform: arcade

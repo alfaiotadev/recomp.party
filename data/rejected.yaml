@@ -1350,6 +1350,18 @@
   date: 2026-12-13
 - repo: Narcisx/pokemonletsgo
   reason: Feature-expanded WIP fork of the already-listed raulzrrs/letsgo-recomp
-    (co-op, National Dex, randomizer); a gameplay mod/fork of a listed port, not a
-    separate recompilation.
+    (co-op, National Dex, randomizer); a gameplay mod/fork of a listed port, not
+    a separate recompilation.
   date: 2026-12-13
+- repo: MrJackSpade/SuperMetroidDecomp
+  reason: It is a ground-up Godot engine rewrite using extracted ROM assets rather
+    than a source port or static recompilation.
+  date: 2026-12-14
+- repo: therealshulgin/mango
+  reason: It is a library frontend/launcher for recompilations and emulators, not
+    a game recompilation or recompiler toolchain.
+  date: 2026-12-14
+- repo: Yeetbot159/Yeetshot
+  reason: The port is experimental and explicitly states that gameplay is
+    unverified with no confirmed rendered frames on hardware.
+  date: 2026-12-14
