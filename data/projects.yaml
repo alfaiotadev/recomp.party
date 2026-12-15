@@ -7623,21 +7623,21 @@
   tool: ReXGlue
   wikidata: Q1200940
   added: 2026-11-02
-- repo: zonehammer/conan-recomp
-  game: Conan
-  platform: x360
-  kind: recomp
-  tool: XenonRecomp
-  wikidata: Q2615859
-  added: 2026-12-14
 - repo: crazyriddler/Conan2007Recomp
   game: Conan 2007
   platform: x360
   kind: recomp
   tool: Rexglue
   based_on: [rexglue/rexglue-sdk, hedge-dev/UnleashedRecomp]
-  wikidata: Q1150928
+  wikidata: Q2615859
   added: 2026-11-16
+- repo: zonehammer/conan-recomp
+  game: Conan 2007
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q2615859
+  added: 2026-12-14
 - repo: psxrestore/Condemned2Recomp
   game: "Condemned 2: Bloodshot"
   platform: x360
