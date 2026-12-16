@@ -2766,7 +2766,7 @@
 - repo: CallMeBrado/Pokopia-PS5-Recomp
   game: Pokémon Pokopia
   platform: switch2
-  kind: port
+  kind: recomp
   based_on: [drakolordx7/pokopia-recomp]
   wikidata: Q136231470
   added: 2026-12-16
@@ -3660,7 +3660,7 @@
 - repo: goodshepherd23/Baroque-PS1-Recompiled
   game: Baroque
   platform: ps1
-  kind: port
+  kind: recomp
   tool: PSXRecomp
   wikidata: Q2749298
   added: 2026-12-16
@@ -4460,7 +4460,8 @@
 - repo: PresidentRaptor/Ace-Combat-04-PC-Port
   game: "Ace Combat 04: Shattered Skies"
   platform: ps2
-  kind: port
+  kind: recomp
+  tool: ps2recomp
   based_on: [sal063/Ace-Combat-5-Static-recompilation]
   wikidata: Q2558736
   added: 2026-12-16
@@ -4863,7 +4864,8 @@
 - repo: rams95blue/rawdanger-recomp
   game: Raw Danger!
   platform: ps2
-  kind: port
+  kind: recomp
+  tool: ps2-native-recomp
   wikidata: Q765954
   added: 2026-12-16
 - repo: aikatore/recvx-enhanced-port
@@ -6831,7 +6833,7 @@
 - repo: mininxd/MC3D-Remix-Android
   game: "Midnight Club 3: DUB Edition Remix"
   platform: xbox
-  kind: port
+  kind: recomp
   tool: XboxXBERecomp
   wikidata: Q3312701
   added: 2026-12-16
@@ -9658,9 +9660,10 @@
   wikidata: Q728061
   added: 2026-11-21
 - repo: ttom795/Fallout_Android
-  game: "Fallout: New Vegas / Fallout 3"
+  game: "Fallout 3 / Fallout: New Vegas"
   platform: pc
-  kind: port
+  kind: recomp
+  note: "Both PC games in one Android app: Fallout 3 and Fallout: New Vegas, statically recompiled from scratch. Bring your own game files."
   added: 2026-12-16
 - repo: FatalDecomp/ROLLER
   game: Fatal Racing
