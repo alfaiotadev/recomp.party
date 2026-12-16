@@ -1365,3 +1365,26 @@
   reason: The port is experimental and explicitly states that gameplay is
     unverified with no confirmed rendered frames on hardware.
   date: 2026-12-14
+- repo: mpnvdlee/next-hmi
+  reason: This is a browser-based HMI/SCADA control-panel application, not a game
+    static recompilation, source port, or related recompiler tool.
+  date: 2026-12-16
+- repo: kirklandsig/halo2-decompiled
+  reason: This is a matching decompilation project still in progress, not a
+    playable build or release that runs the game.
+  date: 2026-12-16
+- repo: Zertrox123/x64-mac-recomp
+  reason: This is a general-purpose x86/x64-to-ARM64 static recompilation
+    toolchain for apps/games, not a game-specific recompilation, source port, or
+    a recompiler used by console/classic game recomp projects in the
+    recomp.party scope.
+  date: 2026-12-16
+- repo: InfinityMP/MKWRecompMP
+  reason: This is an online multiplayer mod for the mkw-recomp project, not a
+    standalone static recompilation or source port of a game.
+  date: 2026-12-16
+- repo: caos-obliquo/tboi-recomp
+  reason: This is an in-progress clean-room reimplementation (README states
+    nothing plays the game and only partial API stubs exist), not a playable
+    static recompilation or source port with a working release.
+  date: 2026-12-16

@@ -299,6 +299,13 @@
   based_on: [mstan/snesrecomp]
   wikidata: Q1194825
   added: 2026-10-31
+- repo: emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp
+  game: "Teenage Mutant Ninja Turtles IV: Turtles in Time"
+  platform: snes
+  kind: recomp
+  tool: SNESRecomp
+  wikidata: Q108219422
+  added: 2026-12-16
 - repo: drizztdourden08/relic-of-the-past
   game: "The Legend of Zelda: A Link to the Past"
   platform: snes
@@ -2646,6 +2653,14 @@
   kind: recomp
   wikidata: Q133807542
   added: 2026-12-14
+- repo: Cloudiny/fefw-ps5-recomp
+  game: "Fire Emblem: Fortune's Weave"
+  platform: switch2
+  kind: recomp
+  tool: nxrecomp
+  based_on: [metrist38/fefw-recomp, xinthefreefallxai/ObeliskChamber]
+  wikidata: Q136231263
+  added: 2026-12-16
 - repo: Goldoire/fefw-recomp
   game: "Fire Emblem: Fortune's Weave"
   platform: switch2
@@ -2748,6 +2763,13 @@
   platform: switch2
   kind: recomp
   added: 2026-12-05
+- repo: CallMeBrado/Pokopia-PS5-Recomp
+  game: Pokémon Pokopia
+  platform: switch2
+  kind: port
+  based_on: [drakolordx7/pokopia-recomp]
+  wikidata: Q136231470
+  added: 2026-12-16
 - repo: Dittobyte/Recompia
   game: Pokémon Pokopia
   platform: switch2
@@ -2854,6 +2876,14 @@
   tool: nxrecomp
   wikidata: Q141430226
   added: 2026-12-09
+- repo: oakosb/xc3-ns2-recomp
+  game: Xenoblade Chronicles 3 – Nintendo Switch 2 Edition
+  platform: switch2
+  kind: recomp
+  tool: nxrecomp
+  based_on: [weile10000/xc2-ns2-recomp]
+  wikidata: Q141430226
+  added: 2026-12-16
 - repo: MorpheusCode117/xc1de-ns2-recomp
   game: "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition"
   platform: switch2
@@ -3627,6 +3657,13 @@
   tool: PSXRecomp
   wikidata: Q2450661
   added: 2026-11-17
+- repo: goodshepherd23/Baroque-PS1-Recompiled
+  game: Baroque
+  platform: ps1
+  kind: port
+  tool: PSXRecomp
+  wikidata: Q2749298
+  added: 2026-12-16
 - repo: mstan/BattleArenaToshindenRecomp
   game: Battle Arena Toshinden
   platform: ps1
@@ -4420,6 +4457,13 @@
   kind: port
   wikidata: Q2558736
   added: 2026-11-03
+- repo: PresidentRaptor/Ace-Combat-04-PC-Port
+  game: "Ace Combat 04: Shattered Skies"
+  platform: ps2
+  kind: port
+  based_on: [sal063/Ace-Combat-5-Static-recompilation]
+  wikidata: Q2558736
+  added: 2026-12-16
 - repo: sal063/Ace-Combat-5-Static-recompilation
   game: "Ace Combat 5: The Unsung War"
   platform: ps2
@@ -4739,6 +4783,14 @@
   based_on: [Voicedrew11/kfiv-decomp]
   wikidata: Q6410942
   added: 2026-12-02
+- repo: WeAreTommyBruh/Mystics
+  game: "Legaia 2: Duel Saga"
+  platform: ps2
+  kind: recomp
+  tool: ps2-native-recomp
+  based_on: [exoteric33/ps2-native-recomp]
+  wikidata: Q2221106
+  added: 2026-12-16
 - repo: BioRhythmicStudios/Maximo-GTG
   game: "Maximo: Ghosts to Glory"
   platform: ps2
@@ -4808,6 +4860,12 @@
   kind: recomp
   wikidata: Q2292483
   added: 2026-11-26
+- repo: rams95blue/rawdanger-recomp
+  game: Raw Danger!
+  platform: ps2
+  kind: port
+  wikidata: Q765954
+  added: 2026-12-16
 - repo: aikatore/recvx-enhanced-port
   game: "Resident Evil Code: Veronica X"
   platform: ps2
@@ -4954,6 +5012,13 @@
   tool: PS2Recomp
   wikidata: Q1909600
   added: 2026-11-25
+- repo: TheBozos/Steambot_Chronicles_Recomp
+  game: Steambot Chronicles
+  platform: ps2
+  kind: recomp
+  tool: BozoEngine
+  wikidata: Q3497762
+  added: 2026-12-16
 - repo: crowded-street/3sx
   game: "Street Fighter III: 3rd Strike"
   platform: ps2
@@ -4975,6 +5040,13 @@
   based_on: [danielgomesvieira2000/ps2-port-engine]
   wikidata: Q2736071
   added: 2026-10-30
+- repo: Isaaki87/Tekken4NativeRecomp
+  game: Tekken 4
+  platform: ps2
+  kind: recomp
+  tool: IronGS
+  wikidata: Q1073511
+  added: 2026-12-16
 - repo: catsandsoup/eod-recomp
   game: "Test Drive: Eve of Destruction"
   platform: ps2
@@ -5012,6 +5084,13 @@
   based_on: [ran-j/PS2Recomp]
   wikidata: Q282008
   added: 2026-11-12
+- repo: PipeKnight/toca-race-driver-3
+  game: TOCA Race Driver 3
+  platform: ps2
+  kind: recomp
+  tool: ps2-native-recomp
+  wikidata: Q250989
+  added: 2026-12-16
 - repo: kayliox/transformers-armada-recomp
   game: "Transformers Armada: Prelude to Energon"
   platform: ps2
@@ -6749,6 +6828,13 @@
   based_on: [laureladastra/mcdub3-nx, sp00nznet/xboxrecomp]
   wikidata: Q3312701
   added: 2026-11-25
+- repo: mininxd/MC3D-Remix-Android
+  game: "Midnight Club 3: DUB Edition Remix"
+  platform: xbox
+  kind: port
+  tool: XboxXBERecomp
+  wikidata: Q3312701
+  added: 2026-12-16
 - repo: SickSartori/mc3port
   game: "Midnight Club 3: DUB Edition Remix"
   platform: xbox
@@ -9571,6 +9657,11 @@
   kind: port
   wikidata: Q728061
   added: 2026-11-21
+- repo: ttom795/Fallout_Android
+  game: "Fallout: New Vegas / Fallout 3"
+  platform: pc
+  kind: port
+  added: 2026-12-16
 - repo: FatalDecomp/ROLLER
   game: Fatal Racing
   platform: pc
