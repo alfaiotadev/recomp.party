@@ -3072,6 +3072,13 @@
   based_on: [MatyMeatBoy/SS2Decomp]
   wikidata: Q3482233
   added: 2026-11-26
+- repo: KillerBunny12/Sonic-Advance-2-Redux
+  game: Sonic Advance 2
+  platform: gba
+  kind: port
+  based_on: [SAT-R/sa2]
+  wikidata: Q2748684
+  added: 2026-12-16
 - repo: mstan/SuperMarioAdvance2Recomp
   game: "Super Mario Advance 2: Super Mario World"
   platform: gba
@@ -3178,6 +3185,12 @@
   kind: port
   wikidata: Q94871
   added: 2026-12-10
+- repo: NassCT/ie-recomp
+  game: "Inazuma Eleven (and Inazuma Eleven 2: Firestorm and Blizzard)"
+  platform: nds
+  kind: recomp
+  wikidata: Q714145
+  added: 2026-12-16
 - repo: matheus2x/ie3ogre-nds-recomp
   game: "Inazuma Eleven 3: Sekai heno Chousen!! The Ogre"
   platform: nds
@@ -3303,6 +3316,12 @@
   kind: recomp
   wikidata: Q30897883
   added: 2026-11-12
+- repo: cerroverb/MHGURecomp-iOS
+  game: Monster Hunter Generations Ultimate
+  platform: 3ds
+  kind: port
+  wikidata: Q30302563
+  added: 2026-12-16
 - repo: Okxmir/new-super-mario-bros-2-recompiled
   game: New Super Mario Bros. 2
   platform: 3ds
@@ -3514,6 +3533,13 @@
   added: 2026-11-15
 
 # --- Saturn ----------------------------------------------------------------------
+- repo: danisandoval/Hornet
+  game: Daytona USA
+  platform: saturn
+  kind: port
+  based_on: [danisandoval/Stratos]
+  wikidata: Q1326048
+  added: 2026-12-16
 - repo: tmcleroy/fighters-megamix-recomp
   game: Fighters Megamix
   platform: saturn
@@ -3576,6 +3602,12 @@
   tool: KatanaRecomp
   wikidata: Q1069059
   added: 2026-11-11
+- repo: ch1ppyone/shuffle-recomp
+  game: Sonic Shuffle
+  platform: dc
+  kind: recomp
+  wikidata: Q2345230
+  added: 2026-12-16
 - repo: enrique363/voldorium
   game: SoulCalibur
   platform: dc
@@ -5481,6 +5513,14 @@
   kind: recomp
   wikidata: Q370549
   added: 2026-11-13
+- repo: Psyykosis/Resistance-Fall-of-Man-Recomp
+  game: "Resistance: Fall of Man"
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q370549
+  added: 2026-12-16
 - repo: Qilin1066/RidgeRacer7--QilinRecomp
   game: Ridge Racer 7
   platform: ps3
@@ -5811,6 +5851,12 @@
   kind: port
   wikidata: Q18182633
   added: 2026-10-28
+- repo: MADPRM/PRO17PORT
+  game: Pro Evolution Soccer 2017
+  platform: ps4
+  kind: port
+  wikidata: Q24326087
+  added: 2026-12-16
 - repo: makkary-rov/pes17-ps4-recomp
   game: Pro Evolution Soccer 2017
   platform: ps4
@@ -6012,6 +6058,12 @@
   tool: PSPRecomp
   wikidata: Q94778
   added: 2026-10-28
+- repo: illustricious/gta-lcs-pc
+  game: "Grand Theft Auto: Liberty City Stories"
+  platform: psp
+  kind: recomp
+  wikidata: Q94778
+  added: 2026-12-16
 - repo: abdiCobos/DivaExtendRecomp
   game: "Hatsune Miku: Project DIVA extend"
   platform: psp
@@ -7279,6 +7331,12 @@
   kind: port
   wikidata: Q2528180
   added: 2026-10-30
+- repo: orkosoftware/tje3-recomp
+  game: "ToeJam & Earl III: Mission to Earth"
+  platform: xbox
+  kind: recomp
+  wikidata: Q7812895
+  added: 2026-12-16
 - repo: shihabal3amri/tom-jerry-war-of-the-whiskers-pc
   game: "Tom & Jerry: War of the Whiskers"
   platform: xbox
@@ -8418,6 +8476,13 @@
   tool: ReXGlue
   wikidata: Q2620589
   added: 2026-11-03
+- repo: PopSmokeThe2nd/jurassic-the-hunted-recompiled
+  game: "Jurassic: The Hunted"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q6314891
+  added: 2026-12-16
 - repo: ElGuslml/KameoRecomp
   game: "Kameo: Elements of Power"
   platform: x360
@@ -8721,6 +8786,13 @@
   based_on: [FermataRest/Ninja-s-Dawn-A-Ninja-Gaiden-2-Recompilation-Project]
   wikidata: Q2557356
   added: 2026-11-03
+- repo: TekRantGaming/outpost-kaloki-x-recompiled
+  game: Outpost Kaloki X
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q7112849
+  added: 2026-12-16
 - repo: CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp
   game: OutRun Online Arcade
   platform: x360
@@ -9615,6 +9687,19 @@
   kind: port
   wikidata: Q1973179
   added: 2026-11-19
+- repo: sebsebseb1982/crusader-no-regret-decomp
+  game: "Crusader: No Regret"
+  platform: pc
+  kind: port
+  based_on: [sebsebseb1982/crusader-no-remorse-decomp]
+  wikidata: Q5190147
+  added: 2026-12-16
+- repo: sebsebseb1982/crusader-no-remorse-decomp
+  game: "Crusader: No Remorse"
+  platform: pc
+  kind: port
+  wikidata: Q950846
+  added: 2026-12-16
 - repo: aplaino/darksouls-mac
   game: "Dark Souls: Prepare to Die Edition"
   platform: pc
@@ -9896,6 +9981,12 @@
   kind: recomp
   wikidata: Q220365
   added: 2026-10-31
+- repo: RazoBoyOne/nfs-pu-port
+  game: "Need for Speed: Porsche Unleashed"
+  platform: pc
+  kind: recomp
+  wikidata: Q1341049
+  added: 2026-12-16
 - repo: codepdbh/nfsu2-recompiled
   game: "Need for Speed: Underground 2"
   platform: pc
@@ -10068,6 +10159,12 @@
   kind: port
   wikidata: Q361644
   added: 2026-11-21
+- repo: saulob/stonekeep-recomp
+  game: Stonekeep
+  platform: pc
+  kind: recomp
+  wikidata: Q827160
+  added: 2026-12-16
 - repo: mr-finster/stunts-hd
   game: Stunts
   platform: pc
@@ -10798,6 +10895,12 @@
   kind: tool
   tool: vbrecomp
   added: 2026-11-13
+- repo: ValerioMassimoDeCecco/wiirecomp
+  game: WiiRecomp
+  platform: wii
+  kind: tool
+  tool: WiiRecomp
+  added: 2026-12-16
 - repo: hedge-dev/XenonRecomp
   game: XenonRecomp
   platform: x360
