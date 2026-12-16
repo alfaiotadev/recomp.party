@@ -2173,6 +2173,13 @@
   kind: recomp
   wikidata: Q136735050
   added: 2026-11-17
+- repo: cerroverb/MHGURecomp-iOS
+  game: Monster Hunter Generations Ultimate
+  platform: switch
+  kind: port
+  based_on: [morerokk/MHGURecomp]
+  wikidata: Q30302563
+  added: 2026-12-16
 - repo: morerokk/MHGURecomp
   game: Monster Hunter Generations Ultimate
   platform: switch
@@ -3316,12 +3323,6 @@
   kind: recomp
   wikidata: Q30897883
   added: 2026-11-12
-- repo: cerroverb/MHGURecomp-iOS
-  game: Monster Hunter Generations Ultimate
-  platform: 3ds
-  kind: port
-  wikidata: Q30302563
-  added: 2026-12-16
 - repo: Okxmir/new-super-mario-bros-2-recompiled
   game: New Super Mario Bros. 2
   platform: 3ds
@@ -6058,12 +6059,6 @@
   tool: PSPRecomp
   wikidata: Q94778
   added: 2026-10-28
-- repo: illustricious/gta-lcs-pc
-  game: "Grand Theft Auto: Liberty City Stories"
-  platform: psp
-  kind: recomp
-  wikidata: Q94778
-  added: 2026-12-16
 - repo: abdiCobos/DivaExtendRecomp
   game: "Hatsune Miku: Project DIVA extend"
   platform: psp
@@ -10364,6 +10359,12 @@
   kind: recomp
   wikidata: Q2080522
   added: 2026-12-13
+- repo: illustricious/gta-lcs-pc
+  game: "Grand Theft Auto: Liberty City Stories"
+  platform: android
+  kind: recomp
+  wikidata: Q94778
+  added: 2026-12-16
 - repo: AllenWalkerED/nier-reincarnation-pc
   game: NieR Re[in]carnation
   platform: android
