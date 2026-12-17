@@ -1392,3 +1392,11 @@
   reason: This is a general-purpose programming language/compiler project, not a
     game recompilation, source port, or related recompiler toolchain.
   date: 2026-12-16
+- repo: nx-redux/nx-mobile
+  reason: This is a multi-system emulator frontend app for Android, not a
+    game-specific static recompilation or source port.
+  date: 2026-12-17
+- repo: Mudb0y/clarus
+  reason: It is a text-to-speech engine, not a game port or static recompiler
+    toolchain.
+  date: 2026-12-17
