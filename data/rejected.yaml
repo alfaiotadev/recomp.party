@@ -1400,3 +1400,12 @@
   reason: It is a text-to-speech engine, not a game port or static recompiler
     toolchain.
   date: 2026-12-17
+- repo: NaGaa95/jetpackjoyride_nx
+  reason: Switch homebrew compatibility shim that loads and runs the original
+    Android game binary (libmortargame.so); a wrapper/compat layer around the
+    stock binary, not a recompilation or source port.
+  date: 2026-12-17
+- repo: ibuhs/Xenith
+  reason: iOS launcher/library app that bundles third-party emulators and starts
+    other people's ports; not a game-specific port of its own.
+  date: 2026-12-17

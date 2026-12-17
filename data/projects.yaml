@@ -1103,6 +1103,7 @@
   platform: n64
   kind: recomp
   tool: N64Recomp
+  wikidata: Q3560851
   added: 2026-12-17
 - repo: jessetbh/VPW64Recomp
   game: Virtual Pro Wrestling 64
@@ -3719,6 +3720,7 @@
   platform: ps1
   kind: recomp
   wikidata: Q2450661
+  note: Recompiles the PS1 Armored Core trilogy (Armored Core, Project Phantasma, Master of Arena).
   added: 2026-12-17
 - repo: omegakatana92/Armored-Core-Recomp
   game: Armored Core
@@ -4433,6 +4435,7 @@
   platform: ps1
   kind: recomp
   tool: psxrecomp
+  note: Single launcher recompiling Twisted Metal, Twisted Metal 2, Twisted Metal III and Twisted Metal 4.
   added: 2026-12-17
 - repo: Tokatta007/OpenTM2
   game: Twisted Metal 2
@@ -7704,10 +7707,11 @@
   wikidata: Q806592
   added: 2026-12-08
 - repo: masterspike52/reNut
-  game: "Banjo-Kazooie: Nuts and Bolts"
+  game: "Banjo-Kazooie: Nuts & Bolts"
   platform: x360
   kind: recomp
-  tool: Rexglue
+  tool: ReXGlue
+  wikidata: Q806592
   added: 2026-12-17
 - repo: papand7/Battlefield-Recompilation-Project
   game: Battlefield 1943
@@ -9915,6 +9919,7 @@
   game: Dungeon Keeper
   platform: pc
   kind: port
+  wikidata: Q1265742
   added: 2026-12-17
 - repo: ttom795/Fallout_Android
   game: "Fallout 3 / Fallout: New Vegas"
@@ -10558,12 +10563,6 @@
   kind: recomp
   wikidata: Q94778
   added: 2026-12-16
-- repo: NaGaa95/jetpackjoyride_nx
-  game: Jetpack Joyride
-  platform: android
-  kind: port
-  wikidata: Q2648481
-  added: 2026-12-17
 - repo: AllenWalkerED/nier-reincarnation-pc
   game: NieR Re[in]carnation
   platform: android
