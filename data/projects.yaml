@@ -3415,7 +3415,7 @@
 - repo: starboard-nx/sm3dl-switch
   game: Super Mario 3D Land
   platform: 3ds
-  kind: port
+  kind: recomp
   tool: starboard-recomp
   based_on: [starboard-nx/starboard-recomp]
   wikidata: Q1050298
@@ -4783,12 +4783,6 @@
   kind: port
   wikidata: Q2289776
   added: 2026-12-13
-- repo: finalpantasy/ffx-rust
-  game: Final Fantasy X
-  platform: ps2
-  kind: recomp
-  wikidata: Q223381
-  added: 2026-12-18
 - repo: KevinL50-sysadmin/F1-06-PC
   game: Formula One 06
   platform: ps2
@@ -10022,6 +10016,12 @@
   based_on: [bhuiyah/ff7-recomp-android]
   wikidata: Q245006
   added: 2026-11-24
+- repo: finalpantasy/ffx-rust
+  game: FINAL FANTASY X
+  platform: pc
+  kind: recomp
+  wikidata: Q223381
+  added: 2026-12-18
 - repo: rubymatrix/xi-on-anything
   game: FINAL FANTASY XI
   platform: pc
