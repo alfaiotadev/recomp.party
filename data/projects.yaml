@@ -1993,6 +1993,12 @@
   kind: recomp
   wikidata: Q62128701
   added: 2026-11-21
+- repo: CitrineEchoes/CaptainRecomp
+  game: "Captain Toad: Treasure Tracker"
+  platform: switch
+  kind: recomp
+  wikidata: Q17157041
+  added: 2026-12-18
 - repo: vfjoo888/SuperTreasure
   game: "Captain Toad: Treasure Tracker"
   platform: switch
@@ -3261,6 +3267,13 @@
   kind: recomp
   wikidata: Q858564
   added: 2026-12-09
+- repo: lvmaozilinke/MetalMax3-Recompiled
+  game: Metal Max 3
+  platform: nds
+  kind: recomp
+  tool: NDSRecomp
+  wikidata: Q2333589
+  added: 2026-12-18
 - repo: mstan/MetroidPrimeHuntersRecomp
   game: Metroid Prime Hunters
   platform: nds
@@ -3399,6 +3412,14 @@
   kind: recomp
   wikidata: Q1050298
   added: 2026-11-18
+- repo: starboard-nx/sm3dl-switch
+  game: Super Mario 3D Land
+  platform: 3ds
+  kind: port
+  tool: starboard-recomp
+  based_on: [starboard-nx/starboard-recomp]
+  wikidata: Q1050298
+  added: 2026-12-18
 - repo: nvd123-YT/SuperSmashBros3DSRECOMP
   game: Super Smash Bros. for Nintendo 3DS
   platform: 3ds
@@ -4299,6 +4320,12 @@
   based_on: [psxrecomp/psxrecomp]
   wikidata: Q6150799
   added: 2026-11-01
+- repo: platonovns/sh-3ds
+  game: Silent Hill
+  platform: ps1
+  kind: port
+  wikidata: Q753164
+  added: 2026-12-18
 - repo: SlickAmogus/sh1pc
   game: Silent Hill
   platform: ps1
@@ -4756,6 +4783,12 @@
   kind: port
   wikidata: Q2289776
   added: 2026-12-13
+- repo: finalpantasy/ffx-rust
+  game: Final Fantasy X
+  platform: ps2
+  kind: recomp
+  wikidata: Q223381
+  added: 2026-12-18
 - repo: KevinL50-sysadmin/F1-06-PC
   game: Formula One 06
   platform: ps2
@@ -7071,6 +7104,12 @@
   based_on: [OAleex/OpenShao]
   wikidata: Q1313975
   added: 2026-11-23
+- repo: boomhower34/NascarThunder2004Recomp
+  game: NASCAR Thunder 2004
+  platform: xbox
+  kind: recomp
+  wikidata: Q2182267
+  added: 2026-12-18
 - repo: antoxa2584x/nfsc-sw
   game: "Need for Speed: Carbon"
   platform: xbox
@@ -7093,6 +7132,14 @@
   tool: XboxXBE-Recomp
   wikidata: Q726190
   added: 2026-11-27
+- repo: dalves408/nhlhitz2003recomp
+  game: NHL Hitz 2003
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  based_on: [sp00nznet/xboxrecomp]
+  wikidata: Q3334435
+  added: 2026-12-18
 - repo: dalves408/nhlhitzpro-recomp
   game: NHL Hitz Pro
   platform: xbox
@@ -7509,6 +7556,12 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q1402539
   added: 2026-11-16
+- repo: PepperBelly01/RS3-XBERecomp
+  game: Tom Clancy's Rainbow Six 3
+  platform: xbox
+  kind: recomp
+  based_on: [TGP482/XboxXBE-Recomp]
+  added: 2026-12-18
 - repo: phobos665/Rainbow-six-three-recomp
   game: Tom Clancy's Rainbow Six 3
   platform: xbox
@@ -9754,6 +9807,12 @@
   kind: recomp
   wikidata: Q10826261
   added: 2026-12-07
+- repo: Plastiquewind/BatmanArkhamOriginsRecomp
+  game: "Batman: Arkham Origins"
+  platform: pc
+  kind: recomp
+  wikidata: Q10826261
+  added: 2026-12-18
 - repo: eendor/battle-realms-recomp
   game: "Battle Realms: Zen Edition"
   platform: pc
@@ -9884,6 +9943,12 @@
   kind: port
   wikidata: Q835084
   added: 2026-11-26
+- repo: sindufha/DMC-Android
+  game: "DmC: Devil May Cry"
+  platform: pc
+  kind: recomp
+  wikidata: Q1826997
+  added: 2026-12-18
 - repo: wojciech-graj/doom-ascii
   game: Doom
   platform: pc
@@ -10847,6 +10912,12 @@
   kind: recomp
   wikidata: Q2741554
   added: 2026-12-14
+- repo: davidptrssvea/Vampire-Night-Recomp
+  game: Vampire Night
+  platform: arcade
+  kind: recomp
+  wikidata: Q850587
+  added: 2026-12-18
 - repo: KG2G/vcop3-recomp
   game: Virtua Cop 3
   platform: arcade
@@ -10897,6 +10968,11 @@
   kind: tool
   tool: 3dsrecomp
   added: 2026-11-15
+- repo: Olmectron/3ds-nx
+  game: 3ds-nx
+  platform: 3ds
+  kind: tool
+  added: 2026-12-18
 - repo: boykopovar/AnyPS5
   game: AnyPS5
   platform: ps5
@@ -11000,6 +11076,12 @@
   tool: LASRecomp
   based_on: [peiikai/LASRecomp]
   added: 2026-10-30
+- repo: NightSightProductions/Recomp-Framework
+  game: Recomp-Framework
+  platform: multi
+  kind: tool
+  tool: Recomp-Framework
+  added: 2026-12-18
 - repo: BlackLabelHQ/RecompOne
   game: RecompOne
   platform: ps1

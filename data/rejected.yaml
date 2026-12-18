@@ -1409,3 +1409,16 @@
   reason: iOS launcher/library app that bundles third-party emulators and starts
     other people's ports; not a game-specific port of its own.
   date: 2026-12-17
+- repo: SapphireRhodonite/SeedlessDS
+  reason: This is a Nintendo DS emulator for Android, not a game-specific static
+    recompilation, source port, or recompilation tool.
+  date: 2026-12-18
+- repo: pixl27/ProjectReCity
+  reason: This is a fake/malware-lure style repo claiming a GTA VI Xbox Series
+    static recompilation with fabricated progress and download bait, not a real
+    playable recomp or source port backed by code.
+  date: 2026-12-18
+- repo: Cloudiny/ps5-recomp-windows
+  reason: The repository is a launcher/manager for PS5 recompilations, not a
+    game-specific port or a recompilation toolchain.
+  date: 2026-12-18
