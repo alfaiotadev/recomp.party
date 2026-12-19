@@ -1414,11 +1414,15 @@
     recompilation, source port, or recompilation tool.
   date: 2026-12-18
 - repo: pixl27/ProjectReCity
-  reason: GTA VI (Xbox Series) static recompilation that does not boot yet
-    (status pre-boot); the "play today" download is a fork of LarpCity, not its
-    own playable recomp.
+  reason: GTA VI (Xbox Series) static recompilation that does not boot yet (status
+    pre-boot); the "play today" download is a fork of LarpCity, not its own
+    playable recomp.
   date: 2026-12-18
 - repo: Cloudiny/ps5-recomp-windows
   reason: The repository is a launcher/manager for PS5 recompilations, not a
     game-specific port or a recompilation toolchain.
   date: 2026-12-18
+- repo: Alexispher/pocketport-anything
+  reason: It is a general research/porting framework rather than a game-specific
+    static recompilation, source port, or recompiler toolchain.
+  date: 2026-12-19
