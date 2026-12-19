@@ -8093,7 +8093,7 @@
   game: "Condemned 2: Bloodshot"
   platform: x360
   kind: recomp
-  tool: Xbox360XEXRecomp
+  tool: Xbox360XEX-Recomp
   wikidata: Q925979
   added: 2026-12-19
 - repo: psxrestore/Condemned2Recomp
@@ -9603,7 +9603,7 @@
   game: The Darkness
   platform: x360
   kind: recomp
-  tool: Xbox 360 XEX Recomp
+  tool: Xbox360XEX-Recomp
   wikidata: Q2712152
   added: 2026-12-19
 - repo: nxoblivion/NXOblivion
@@ -10893,6 +10893,12 @@
   based_on: [historicalsource/nba-jam-tournament-edition, Asure/nba-jam-tournament-edition-SE, historicalsource/nba-hangtime]
   wikidata: Q1959943
   added: 2026-11-26
+- repo: tmcleroy/neogecomp
+  game: Neo Geo arcade games
+  platform: arcade
+  kind: recomp
+  note: "The King of Fighters, Garou: Mark of the Wolves, Metal Slug and more than 40 other Neo Geo MVS titles statically recompiled into one native player, with rollback netcode, training mode and replays. Bring your own ROMs."
+  added: 2026-12-19
 - repo: djyt/cannonball
   game: OutRun
   platform: arcade
