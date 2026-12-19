@@ -112,6 +112,12 @@
   kind: recomp
   wikidata: Q343033
   added: 2026-11-07
+- repo: jeff-strutb/aladdinsvhc
+  game: Disney's Aladdin
+  platform: snes
+  kind: port
+  wikidata: Q2829467
+  added: 2026-12-19
 - repo: elliotttate/DKC1Recomp
   game: Donkey Kong Country
   platform: snes
@@ -574,6 +580,12 @@
   based_on: [chasmlol/excitebike64]
   wikidata: Q3046150
   added: 2026-11-26
+- repo: jrnelluc/xg2-decomp
+  game: Extreme-G 2
+  platform: n64
+  kind: port
+  wikidata: Q3062635
+  added: 2026-12-19
 - repo: cruxxxxxx/gdx-3ds
   game: F-Zero X
   platform: n64
@@ -1520,6 +1532,12 @@
   tool: wiikit
   wikidata: Q1886410
   added: 2026-12-12
+- repo: LetsPlaymaker/vs4-2006-enhanced
+  game: Virtua Striker 4
+  platform: gc
+  kind: recomp
+  wikidata: Q112044666
+  added: 2026-12-19
 - repo: BigSnek9/wario-world-recomp
   game: Wario World
   platform: gc
@@ -1931,6 +1949,13 @@
   kind: recomp
   wikidata: Q64566657
   added: 2026-12-02
+- repo: ProjectHorizons/Horizons
+  game: "Animal Crossing: New Horizons"
+  platform: switch
+  kind: recomp
+  based_on: [BelmanteGu/SuperMarioWonderRecomp]
+  wikidata: Q64566657
+  added: 2026-12-19
 - repo: VirtuaQuest/Arms-Rearmed
   game: ARMS
   platform: switch
@@ -2255,6 +2280,12 @@
   kind: port
   wikidata: Q21078985
   added: 2026-11-09
+- repo: gminustwo/origamirecomp
+  game: "Paper Mario: The Origami King"
+  platform: switch
+  kind: recomp
+  wikidata: Q94397518
+  added: 2026-12-19
 - repo: WenVil/OrigamiKingRecomp
   game: "Paper Mario: The Origami King"
   platform: switch
@@ -3348,6 +3379,22 @@
   platform: 3ds
   kind: recomp
   added: 2026-11-18
+- repo: meandmydawgcoco-collab/dream-team-pc
+  game: "Mario & Luigi: Dream Team"
+  platform: 3ds
+  kind: recomp
+  tool: 3dsrecomp
+  based_on: [fearkov/3dsrecomp]
+  wikidata: Q4779680
+  added: 2026-12-19
+- repo: meandmydawgcoco-collab/superstar-saga-pc
+  game: "Mario & Luigi: Superstar Saga"
+  platform: 3ds
+  kind: recomp
+  tool: 3dsrecomp
+  based_on: [fearkov/3dsrecomp]
+  wikidata: Q1797550
+  added: 2026-12-19
 - repo: nvd123-YT/MK7Recomp
   game: Mario Kart 7
   platform: 3ds
@@ -3356,6 +3403,12 @@
   based_on: [fearkov/3dsrecomp]
   wikidata: Q1117024
   added: 2026-11-18
+- repo: gminustwo/recomp-force
+  game: "Metroid Prime: Federation Force"
+  platform: 3ds
+  kind: recomp
+  wikidata: Q20141401
+  added: 2026-12-19
 - repo: CompaLarios18/MH4UltimateDC
   game: Monster Hunter 4 Ultimate
   platform: 3ds
@@ -3374,6 +3427,13 @@
   kind: recomp
   wikidata: Q558621
   added: 2026-11-20
+- repo: Kaito-Shirakumo/Project-Glitterstar-Recompiled
+  game: "Paper Mario: Sticker Star"
+  platform: 3ds
+  kind: recomp
+  tool: XY-Project
+  wikidata: Q764736
+  added: 2026-12-19
 - repo: thefixinhixon/woohoo-flight-school
   game: Pilotwings Resort
   platform: 3ds
@@ -3636,6 +3696,14 @@
   kind: recomp
   wikidata: Q2742904
   added: 2026-11-18
+- repo: goodshepherd23/deSPIRIA-DreamRecomp
+  game: deSPIRIA
+  platform: dc
+  kind: recomp
+  tool: dream-recomp
+  based_on: [phobos665/dream-recomp]
+  wikidata: Q16321556
+  added: 2026-12-19
 - repo: DCRecomp/HeadHunterRecomp
   game: Headhunter
   platform: dc
@@ -3938,6 +4006,12 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q1307981
   added: 2026-11-11
+- repo: iva1nn/project-helix
+  game: Fear Effect
+  platform: ps1
+  kind: recomp
+  wikidata: Q937383
+  added: 2026-12-19
 - repo: alexbeavs-ps1-ports/final-fantasy-ix-recomp
   game: Final Fantasy IX
   platform: ps1
@@ -4435,6 +4509,13 @@
   tool: psxrecomp
   wikidata: Q1987129
   added: 2026-11-01
+- repo: Santolege/ThousandArmsPC
+  game: Thousand Arms
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q5955888
+  added: 2026-12-19
 - repo: mstan/TombaRecomp
   game: Tomba!
   platform: ps1
@@ -4971,6 +5052,13 @@
   kind: port
   wikidata: Q866397
   added: 2026-11-29
+- repo: gabegm/nfshp2-recomp
+  game: "Need for Speed: Hot Pursuit 2"
+  platform: ps2
+  kind: recomp
+  tool: ps2-native-recomp
+  wikidata: Q866397
+  added: 2026-12-19
 - repo: Romalu86/NFSHP2_NativePS2Port
   game: "Need for Speed: Hot Pursuit 2"
   platform: ps2
@@ -6372,6 +6460,13 @@
   based_on: [luisxl15/vitaRT, luisxl15/GOD-OF-WAR-HD-COLLECTION]
   wikidata: Q5576061
   added: 2026-11-30
+- repo: rogerzinho9/gow-collection-x360
+  game: God of War Collection
+  platform: vita
+  kind: recomp
+  tool: VitaRecompiler
+  wikidata: Q5576061
+  added: 2026-12-19
 - repo: notquite28/gravity-rush-recomp
   game: Gravity Rush
   platform: vita
@@ -6695,6 +6790,13 @@
   kind: recomp
   wikidata: Q2630705
   added: 2026-11-03
+- repo: Atecep/Crimson-Sea-PC-Port
+  game: Crimson Sea
+  platform: xbox
+  kind: recomp
+  tool: XBER-Cross
+  wikidata: Q5185708
+  added: 2026-12-19
 - repo: nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo
   game: "Crimson Skies: High Road to Revenge"
   platform: xbox
@@ -6784,6 +6886,12 @@
   based_on: [xboxrecomp/xboxrecomp]
   wikidata: Q2101882
   added: 2026-10-30
+- repo: TheRealAfsan/Enter-the-Matrix-Remastered
+  game: Enter the Matrix
+  platform: xbox
+  kind: port
+  wikidata: Q736528
+  added: 2026-12-19
 - repo: BeyondTomrrow/2K5Remade
   game: ESPN NFL 2K5
   platform: xbox
@@ -7981,6 +8089,13 @@
   tool: XenonRecomp
   wikidata: Q2615859
   added: 2026-12-14
+- repo: linkssy2/Condemned-2-Bloodshot-Bloodier-Edition
+  game: "Condemned 2: Bloodshot"
+  platform: x360
+  kind: recomp
+  tool: Xbox360XEX-Recomp
+  wikidata: Q925979
+  added: 2026-12-19
 - repo: psxrestore/Condemned2Recomp
   game: "Condemned 2: Bloodshot"
   platform: x360
@@ -8674,6 +8789,13 @@
   tool: ReXGlue
   wikidata: Q1138903
   added: 2026-12-13
+- repo: 2Jet2Set/Jet2
+  game: Jet Set Radio Future
+  platform: x360
+  kind: port
+  based_on: [2Jet2Set/Jet2Decomp]
+  wikidata: Q1063810
+  added: 2026-12-19
 - repo: anishchandra24/Juiced2-Recompiled
   game: "Juiced 2: Hot Import Nights"
   platform: x360
@@ -9258,6 +9380,11 @@
   based_on: [Ethanw05/DumbadsSkate3ModdingTools]
   wikidata: Q1653694
   added: 2026-11-12
+- repo: mflr0/Arkeyan-Launcher
+  game: Skylanders
+  platform: x360
+  kind: recomp
+  added: 2026-12-19
 - repo: tsapZ/SSARecomp
   game: "Skylanders: Spyro's Adventure"
   platform: x360
@@ -9472,6 +9599,13 @@
   kind: recomp
   wikidata: Q2712152
   added: 2026-10-28
+- repo: vini1264/TheDarkness-XEXRecomp
+  game: The Darkness
+  platform: x360
+  kind: recomp
+  tool: Xbox360XEX-Recomp
+  wikidata: Q2712152
+  added: 2026-12-19
 - repo: nxoblivion/NXOblivion
   game: "The Elder Scrolls IV: Oblivion"
   platform: x360
@@ -10759,6 +10893,12 @@
   based_on: [historicalsource/nba-jam-tournament-edition, Asure/nba-jam-tournament-edition-SE, historicalsource/nba-hangtime]
   wikidata: Q1959943
   added: 2026-11-26
+- repo: tmcleroy/neogecomp
+  game: Neo Geo arcade games
+  platform: arcade
+  kind: recomp
+  note: "The King of Fighters, Garou: Mark of the Wolves, Metal Slug and more than 40 other Neo Geo MVS titles statically recompiled into one native player, with rollback netcode, training mode and replays. Bring your own ROMs."
+  added: 2026-12-19
 - repo: djyt/cannonball
   game: OutRun
   platform: arcade
