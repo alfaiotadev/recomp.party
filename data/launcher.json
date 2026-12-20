@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T15:44:14.929Z",
+ "generatedAt": "2026-12-20T21:53:30.497Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -2758,6 +2758,11 @@
    "easy": false,
    "own": false
   },
+  "lapothecary/bloodborne-pc-vulkan": {
+   "id": "bloodborne-pc-vulkan",
+   "easy": false,
+   "own": false
+  },
   "LegendarySavageGamer/ClockTower3Recompiled": {
    "id": "clocktower3recompiled",
    "easy": false,
@@ -3158,8 +3163,9 @@
   },
   "Mcm190/FZFr": {
    "id": "fzfr",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-20"
   },
   "mdomangue26/The-Bigs-2-Recompiled": {
    "id": "the-bigs-2-recompiled",
@@ -3740,9 +3746,8 @@
   },
   "NassCT/ie-recomp": {
    "id": "ie-recomp",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-11"
+   "easy": false,
+   "own": false
   },
   "nathanialf/ico-pc": {
    "id": "ico-pc",
@@ -4907,7 +4912,7 @@
   "SickSartori/mc3port": {
    "id": "mc3port",
    "easy": false,
-   "own": false
+   "own": true
   },
   "SideKickSpam/devils-third-recomp": {
    "id": "devils-third-recomp",
@@ -5849,9 +5854,8 @@
   },
   "veritr1x/reincomp": {
    "id": "reincomp",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-30"
+   "easy": false,
+   "own": false
   },
   "vfjoo888/Super3D": {
    "id": "super3d",
