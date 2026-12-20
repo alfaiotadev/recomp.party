@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:39:04.123Z",
+ "generatedAt": "2026-12-20T15:44:13.723Z",
  "since": "2025-02-24",
  "repos": {
   "0c0de/splatterhouse-decomp": {
@@ -214,6 +214,59 @@
     "CLAUDE.md"
    ]
   },
+  "760hdz-creator/TTT2-Recomp": {
+   "head": "a72c6b562244298956bb3c316b998db5945c3003",
+   "scannedAt": "2026-12-20T15:44:02.882Z",
+   "commits": 155,
+   "credits": {
+    "Claude Fable 5.1": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-10-29": 2
+     }
+    },
+    "Claude Fable 5.2": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-20": 3,
+      "2026-12-19": 20,
+      "2026-12-18": 3,
+      "2026-12-17": 6,
+      "2026-12-16": 5,
+      "2026-12-15": 2
+     }
+    },
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-07": 3,
+      "2026-12-06": 1,
+      "2026-12-05": 7,
+      "2026-12-04": 1,
+      "2026-11-26": 8,
+      "2026-11-18": 4,
+      "2026-11-14": 1,
+      "2026-11-13": 8,
+      "2026-11-12": 4,
+      "2026-11-08": 2,
+      "2026-11-07": 8,
+      "2026-11-03": 3,
+      "2026-10-25": 6,
+      "2026-10-24": 18,
+      "2026-10-23": 9,
+      "2026-10-22": 14,
+      "2026-10-21": 6
+     }
+    }
+   },
+   "files": []
+  },
   "8bitninja64/HangtimeRecomp": {
    "head": "d6cb50787718c5dd954985c3cf4bcd486ee9a1b2",
    "scannedAt": "2026-12-12T10:12:30.022Z",
@@ -305,16 +358,16 @@
    ]
   },
   "96dot/Dragon-Age-Origins-Recomp": {
-   "head": "5a2dab76f36170d7135386f766f720eaac53ba68",
-   "scannedAt": "2026-12-20T12:38:49.231Z",
-   "commits": 205,
+   "head": "6a181ae57ba577e72c4f90e34b0c0847eec52aeb",
+   "scannedAt": "2026-12-20T15:44:00.630Z",
+   "commits": 212,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
      "tool": "Claude Code",
      "versioned": true,
      "days": {
-      "2026-12-20": 9,
+      "2026-12-20": 15,
       "2026-11-17": 5,
       "2026-11-06": 1,
       "2026-11-04": 2,
@@ -3012,9 +3065,9 @@
    "files": []
   },
   "azmasm/hermit": {
-   "head": "73a12fd14e9b48205ce2a23bfe864be716aadf35",
-   "scannedAt": "2026-12-20T12:39:02.385Z",
-   "commits": 7610,
+   "head": "38015786e1d33942af5a617297bc5eeb5d1162f2",
+   "scannedAt": "2026-12-20T15:44:11.281Z",
+   "commits": 7637,
    "credits": {
     "Claude Fable 5.2": {
      "vendor": "anthropic",
@@ -3735,9 +3788,9 @@
    "files": []
   },
   "bhuiyah/ff7-recomp-android": {
-   "head": "0bc58ae2fc635af3595bfee175e50e9f3328c6a4",
-   "scannedAt": "2026-12-20T12:38:54.252Z",
-   "commits": 346,
+   "head": "4c0557c44167a1085739499ba39db773fe382953",
+   "scannedAt": "2026-12-20T15:44:03.576Z",
+   "commits": 348,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -3781,16 +3834,16 @@
       "2026-12-16": 8,
       "2026-12-17": 3,
       "2026-12-18": 1,
-      "2026-12-20": 8
+      "2026-12-20": 10
      }
     }
    },
    "files": []
   },
   "bhuiyah/ff8-recomp-android": {
-   "head": "2d2f54098ff88672c74709786724f1871e6e5cb4",
-   "scannedAt": "2026-12-20T05:14:56.534Z",
-   "commits": 123,
+   "head": "2ce463a9c4b9e268e37295ba8ad1120504a79344",
+   "scannedAt": "2026-12-20T15:44:04.061Z",
+   "commits": 126,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -3814,16 +3867,16 @@
       "2026-12-14": 3,
       "2026-12-16": 2,
       "2026-12-17": 3,
-      "2026-12-20": 1
+      "2026-12-20": 4
      }
     }
    },
    "files": []
   },
   "bhuiyah/ff9-recomp-android": {
-   "head": "f20aa5fdcbe9d39f965a99ae3b01301415514dfa",
-   "scannedAt": "2026-12-20T05:14:55.447Z",
-   "commits": 223,
+   "head": "158df790c189c66b0fa01a8046c682ae7afd43e7",
+   "scannedAt": "2026-12-20T15:44:03.232Z",
+   "commits": 229,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -3860,7 +3913,7 @@
       "2026-12-15": 4,
       "2026-12-16": 4,
       "2026-12-17": 4,
-      "2026-12-20": 2
+      "2026-12-20": 8
      }
     }
    },
@@ -4016,9 +4069,9 @@
    "files": []
   },
   "birabittoh/DQ9Recompiled": {
-   "head": "d8ee27ad74ab280872aa0ff63e91db792a6981ca",
-   "scannedAt": "2026-12-18T05:38:23.505Z",
-   "commits": 537,
+   "head": "87292363350b84482d8f852336f9daa893b876c1",
+   "scannedAt": "2026-12-20T15:43:49.928Z",
+   "commits": 539,
    "credits": {},
    "files": []
   },
@@ -4374,9 +4427,9 @@
    "files": []
   },
   "boykopovar/AnyPS5": {
-   "head": "901f186348462ab8484acc9e21032e5c4157001e",
-   "scannedAt": "2026-12-20T12:39:01.445Z",
-   "commits": 62735,
+   "head": "2ccd11f773dabba4571f49717f6905af5f46af30",
+   "scannedAt": "2026-12-20T15:44:10.857Z",
+   "commits": 62753,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -5515,16 +5568,17 @@
    "files": []
   },
   "CaiusCodes/Breakdown-Xbox-PC-Recomp": {
-   "head": "027f38c784423757b97ec6d025a953f5c30ce54a",
-   "scannedAt": "2026-12-12T21:51:00.475Z",
-   "commits": 371,
+   "head": "4f934912b319ce136d09cf473c88bbe906a823df",
+   "scannedAt": "2026-12-20T15:43:58.827Z",
+   "commits": 392,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
      "tool": "Claude Code",
      "versioned": false,
      "days": {
-      "2026-11-29": 1
+      "2026-11-29": 1,
+      "2026-12-19": 1
      }
     },
     "Claude Opus 5.5": {
@@ -5564,16 +5618,20 @@
       "2026-11-04": 17,
       "2026-11-03": 38,
       "2026-11-02": 26,
-      "2026-11-01": 38
+      "2026-11-01": 38,
+      "2026-12-20": 5,
+      "2026-12-19": 2,
+      "2026-12-18": 8,
+      "2026-12-17": 5
      }
     }
    },
    "files": []
   },
   "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp": {
-   "head": "628522322a1aa240efcdd06215dcb75af2a547c7",
-   "scannedAt": "2026-12-12T21:51:11.195Z",
-   "commits": 193,
+   "head": "ace79aa20837e8568001408d5b0dba9599ad49ee",
+   "scannedAt": "2026-12-20T15:44:01.738Z",
+   "commits": 202,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -5607,7 +5665,10 @@
       "2026-12-07": 17,
       "2026-12-08": 3,
       "2026-12-09": 1,
-      "2026-12-12": 16
+      "2026-12-12": 16,
+      "2026-12-20": 4,
+      "2026-12-19": 4,
+      "2026-12-17": 1
      }
     },
     "Claude Sonnet 5.5": {
@@ -5622,16 +5683,17 @@
    "files": []
   },
   "CaiusCodes/MechAssault-Xbox-PC-Recomp": {
-   "head": "3bab7520d2fd44a71aff5cad0197b2f1eb6ffa9e",
-   "scannedAt": "2026-12-13T04:41:19.401Z",
-   "commits": 241,
+   "head": "fdd762dc06b08afbc16e23a7453be2fddee218b0",
+   "scannedAt": "2026-12-20T15:43:59.219Z",
+   "commits": 293,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
      "tool": "Claude Code",
      "versioned": false,
      "days": {
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-20": 6
      }
     },
     "Claude Opus 5.5": {
@@ -5661,7 +5723,13 @@
       "2026-12-10": 15,
       "2026-12-09": 20,
       "2026-12-08": 10,
-      "2026-12-13": 2
+      "2026-12-13": 2,
+      "2026-12-20": 14,
+      "2026-12-19": 4,
+      "2026-12-18": 15,
+      "2026-12-17": 4,
+      "2026-12-16": 8,
+      "2026-12-15": 1
      }
     }
    },
@@ -5868,9 +5936,9 @@
    "files": []
   },
   "catsandsoup/eod-recomp": {
-   "head": "283f04a81a1e5746a27c41c4b7aec6b031bdc937",
-   "scannedAt": "2026-12-20T12:38:39.301Z",
-   "commits": 547,
+   "head": "e46841d8688f4d7024432f54617373b8b2be66dc",
+   "scannedAt": "2026-12-20T15:43:55.071Z",
+   "commits": 548,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -6310,9 +6378,9 @@
    "files": []
   },
   "cheviman/outrunners-port": {
-   "head": "5ab36c4f3ff4b582beede11eaf8e5ca03679ad3f",
-   "scannedAt": "2026-12-20T12:38:58.081Z",
-   "commits": 387,
+   "head": "96f2d7d58028bb58990f4f2e0046100e3627d335",
+   "scannedAt": "2026-12-20T15:44:09.862Z",
+   "commits": 393,
    "credits": {},
    "files": []
   },
@@ -7379,9 +7447,9 @@
    ]
   },
   "d4rksp4rt4n/HMBTN-ReFarmed": {
-   "head": "fa539822cec4af9e4638fe0f7ec09324abcf51d4",
-   "scannedAt": "2026-12-13T04:41:05.732Z",
-   "commits": 501,
+   "head": "0d1b4b29c8035ef6462226758b7a0ee06203f4a4",
+   "scannedAt": "2026-12-20T15:43:51.831Z",
+   "commits": 508,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -8282,9 +8350,9 @@
    "files": []
   },
   "denzi-gh/crashwoc-nuworld": {
-   "head": "e967646d9bd520f3911fcaa027c6d75e4dfb6211",
-   "scannedAt": "2026-12-16T08:49:41.293Z",
-   "commits": 725,
+   "head": "e6bbe61cace07a5a8fc07d891a915e2ef8f92ec0",
+   "scannedAt": "2026-12-20T15:43:54.539Z",
+   "commits": 727,
    "credits": {},
    "files": []
   },
@@ -8368,10 +8436,38 @@
    },
    "files": []
   },
+  "desmou/MM8Recomp": {
+   "head": "40dacff74eec0ae284bffedb41377b513097e4de",
+   "scannedAt": "2026-12-20T15:43:50.634Z",
+   "commits": 43,
+   "credits": {
+    "Claude Fable 5.2": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-11": 13
+     }
+    },
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-19": 2,
+      "2026-12-15": 4,
+      "2026-12-13": 2,
+      "2026-12-12": 3,
+      "2026-12-11": 19
+     }
+    }
+   },
+   "files": []
+  },
   "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
-   "head": "a2fbac6fb6cef3485768561c2088e7e469ae450f",
-   "scannedAt": "2026-12-17T22:16:54.238Z",
-   "commits": 110,
+   "head": "0946ace5f82921dc3947ec3f7b9d6d63420b88bd",
+   "scannedAt": "2026-12-20T15:43:55.457Z",
+   "commits": 127,
    "credits": {
     "Claude Fable 5.2": {
      "vendor": "anthropic",
@@ -10703,9 +10799,9 @@
    "files": []
   },
   "endercodezz/P3P3DS": {
-   "head": "fcb31536430caa73a0737e5893b898d560550e13",
-   "scannedAt": "2026-12-19T21:33:13.101Z",
-   "commits": 421,
+   "head": "1ac4feb9118cf1c530fcdda36183e3d1c3fb34f7",
+   "scannedAt": "2026-12-20T15:43:58.276Z",
+   "commits": 429,
    "credits": {},
    "files": [
     ".claude",
@@ -10864,9 +10960,9 @@
    "files": []
   },
   "EtherAura/xenogears-pc": {
-   "head": "f01ea06fb4784ee97f4dc9fcac0798024e45e858",
-   "scannedAt": "2026-12-20T05:14:35.735Z",
-   "commits": 494,
+   "head": "0f69f97189a71a253a1342554d16afed6cb20ebe",
+   "scannedAt": "2026-12-20T15:43:53.768Z",
+   "commits": 496,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -10910,7 +11006,7 @@
       "2026-12-16": 6,
       "2026-12-17": 2,
       "2026-12-18": 2,
-      "2026-12-20": 4
+      "2026-12-20": 6
      }
     }
    },
@@ -10957,9 +11053,9 @@
    "files": []
   },
   "exoteric33/ps2-native-recomp": {
-   "head": "dd6883f35ed5550ad76e97e0e106ca93aa9e546e",
-   "scannedAt": "2026-12-20T12:39:03.205Z",
-   "commits": 664,
+   "head": "265be956a342a7da756eff627d2e4d972e4cf1ad",
+   "scannedAt": "2026-12-20T15:44:12.024Z",
+   "commits": 680,
    "credits": {
     "GitHub Copilot": {
      "vendor": "github",
@@ -11736,9 +11832,9 @@
    ]
   },
   "fthomys/ReSettlered2": {
-   "head": "0fb8fc26dd8b0cf966c47c9f199ffd47931787a8",
-   "scannedAt": "2026-12-16T21:15:28.883Z",
-   "commits": 185,
+   "head": "edd63524cf7a18ede0bfcdb3a3c5d0e4c5f78ee5",
+   "scannedAt": "2026-12-20T15:44:07.480Z",
+   "commits": 188,
    "credits": {},
    "files": [
     ".claude",
@@ -11746,9 +11842,9 @@
    ]
   },
   "fthomys/ReSettlered4": {
-   "head": "fa398d61ae4b760baae8151f48edcc21f9436aa2",
-   "scannedAt": "2026-12-17T06:08:42.756Z",
-   "commits": 174,
+   "head": "e32c027821c616884827c4dd5c74d90f4ae1ba1d",
+   "scannedAt": "2026-12-20T15:44:07.917Z",
+   "commits": 177,
    "credits": {},
    "files": [
     ".claude",
@@ -13033,6 +13129,13 @@
      }
     }
    },
+   "files": []
+  },
+  "GreenStrangerJr/AljibaXC-Recomp": {
+   "head": "35226b5046feca3d07204e98ead17b005d848c5e",
+   "scannedAt": "2026-12-20T15:43:57.554Z",
+   "commits": 3,
+   "credits": {},
    "files": []
   },
   "griches/EternalDarknessRecomp": {
@@ -15658,9 +15761,9 @@
    "files": []
   },
   "i2kiselev/fm4-static-recomp": {
-   "head": "160ef51f716ebc6f90692d368d68f3a820fcecfe",
-   "scannedAt": "2026-11-15T17:42:44.441Z",
-   "commits": 282,
+   "head": "f4cf2fd1e1002da28d8c780b6bb06adc3a429fce",
+   "scannedAt": "2026-12-20T15:44:01.314Z",
+   "commits": 463,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -15668,7 +15771,11 @@
      "versioned": true,
      "days": {
       "2026-11-05": 1,
-      "2026-11-13": 2
+      "2026-11-13": 2,
+      "2026-12-05": 1,
+      "2026-11-19": 1,
+      "2026-11-18": 7,
+      "2026-11-16": 11
      }
     }
    },
@@ -16662,9 +16769,9 @@
    "files": []
   },
   "J-Glitch2502/3dii-u": {
-   "head": "8774e7717c31a18d7b893c448477585dbe0dbd1a",
-   "scannedAt": "2026-12-20T05:15:00.223Z",
-   "commits": 566,
+   "head": "616de3eedeafb23185a83498c07c9118628ce5ae",
+   "scannedAt": "2026-12-20T15:44:10.263Z",
+   "commits": 577,
    "credits": {
     "Claude Fable 5.2": {
      "vendor": "anthropic",
@@ -16697,7 +16804,8 @@
       "2026-12-06": 1,
       "2026-12-12": 5,
       "2026-12-16": 1,
-      "2026-12-19": 15
+      "2026-12-19": 15,
+      "2026-12-20": 8
      }
     },
     "Codex": {
@@ -17280,9 +17388,9 @@
    "files": []
   },
   "JEschete/VS-NativePort": {
-   "head": "012cacd15903afe24a157c36b3e1577f1e26f6cd",
-   "scannedAt": "2026-12-20T05:14:35.312Z",
-   "commits": 4783,
+   "head": "4bd242418ac3fb075cf0850c9bdb36da8a441470",
+   "scannedAt": "2026-12-20T15:43:53.362Z",
+   "commits": 4792,
    "credits": {},
    "files": []
   },
@@ -17451,9 +17559,9 @@
    "files": []
   },
   "jhaizhou-ops/S2Arm": {
-   "head": "7e00e341a678f2edb5fa030a64076427109dbc3f",
-   "scannedAt": "2026-12-20T12:39:03.638Z",
-   "commits": 15389,
+   "head": "babd48a140bcadb3784d1a6de71c31dd31c3c929",
+   "scannedAt": "2026-12-20T15:44:13.723Z",
+   "commits": 15405,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -17545,7 +17653,7 @@
       "2026-12-17": 70,
       "2026-12-18": 87,
       "2026-12-19": 71,
-      "2026-12-20": 29
+      "2026-12-20": 33
      }
     },
     "Claude Sonnet 5.5": {
@@ -18306,9 +18414,9 @@
    "files": []
   },
   "JRickey/BattleShip": {
-   "head": "1cd4359a68ac879e988bb7b1479d1e8e629e325e",
-   "scannedAt": "2026-12-19T17:15:19.208Z",
-   "commits": 1131,
+   "head": "b297298056f5f69c4ccae8eb066e4344d4a60bb8",
+   "scannedAt": "2026-12-20T15:43:45.048Z",
+   "commits": 1132,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -18544,9 +18652,9 @@
    "files": []
   },
   "Jstar269/Nakagawa-Recomp": {
-   "head": "948799eeab2e8ccfec03a8cc529bbc3f7e5cecd4",
-   "scannedAt": "2026-12-20T12:39:02.742Z",
-   "commits": 2735,
+   "head": "f5bf260f0f2c392c30182c1cf034145f6bd7badb",
+   "scannedAt": "2026-12-20T15:44:11.582Z",
+   "commits": 2736,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -18572,7 +18680,7 @@
       "2026-12-11": 5,
       "2026-12-13": 1,
       "2026-12-19": 1,
-      "2026-12-20": 26
+      "2026-12-20": 27
      }
     },
     "Claude Opus 5": {
@@ -18731,6 +18839,13 @@
     "CLAUDE.md"
    ]
   },
+  "JulioCacko/RE15pc": {
+   "head": "0f372f8deb490b755aa4806bf3fa27d3d436fc0f",
+   "scannedAt": "2026-12-20T15:43:52.750Z",
+   "commits": 153,
+   "credits": {},
+   "files": []
+  },
   "JuMatt/JetSetRadioFuture-Unleashed": {
    "head": "efde9b44d2f94d4fc75246bbbd9cd6909b842ab9",
    "scannedAt": "2026-12-15T10:20:19.342Z",
@@ -18819,9 +18934,9 @@
    "files": []
   },
   "junminlee2004/GR2port": {
-   "head": "b0aead8c162cfb8f4cbfce4d16fb10a34b6da888",
-   "scannedAt": "2026-12-20T12:38:42.313Z",
-   "commits": 3641,
+   "head": "6f3de89e2cd929e2c80e5335d4bc8369f3b62c29",
+   "scannedAt": "2026-12-20T15:43:57.364Z",
+   "commits": 3642,
    "credits": {
     "Claude Opus 5": {
      "vendor": "anthropic",
@@ -19289,9 +19404,9 @@
    ]
   },
   "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC": {
-   "head": "e6ecc62cffe7fc4872894d22a24fea4943ffc84f",
-   "scannedAt": "2026-12-20T12:38:41.580Z",
-   "commits": 1933,
+   "head": "7ace326ab5d2b3b69f036dcde55fd84e8ac72ffd",
+   "scannedAt": "2026-12-20T15:43:56.301Z",
+   "commits": 1934,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -19494,9 +19609,9 @@
    "files": []
   },
   "Katon17/nfsmw-linux": {
-   "head": "7aec219f1af73d3116282d27669b53a9edfda5ef",
-   "scannedAt": "2026-12-18T05:38:41.552Z",
-   "commits": 71,
+   "head": "ca719235af4a4ee11aac1a37deb696f47e5dfb93",
+   "scannedAt": "2026-12-20T15:43:59.944Z",
+   "commits": 76,
    "credits": {},
    "files": []
   },
@@ -19853,6 +19968,25 @@
    "scannedAt": "2026-12-13T22:07:06.072Z",
    "commits": 18,
    "credits": {},
+   "files": []
+  },
+  "KG2G/ghostsquad-recomp": {
+   "head": "5f7cf9ae7d460eaad0cccd6c1cc28e648dcd5514",
+   "scannedAt": "2026-12-20T15:44:09.500Z",
+   "commits": 120,
+   "credits": {
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-20": 20,
+      "2026-12-19": 10,
+      "2026-12-18": 67,
+      "2026-12-17": 23
+     }
+    }
+   },
    "files": []
   },
   "KG2G/vcop3-recomp": {
@@ -20540,9 +20674,9 @@
    ]
   },
   "lapothecary/bloodborne-pc-vulkan": {
-   "head": "33eeff0b11797b67c8b17d6e279ff6ff1ec13ae7",
-   "scannedAt": "2026-12-20T12:38:41.951Z",
-   "commits": 447,
+   "head": "c297f85cd6f366c531ca7daf9577738a736e5152",
+   "scannedAt": "2026-12-20T15:43:57.031Z",
+   "commits": 448,
    "credits": {},
    "files": []
   },
@@ -21676,9 +21810,9 @@
    "files": []
   },
   "lvmaozilinke/MetalMax3-Recompiled": {
-   "head": "915a3fc0dc91697fd9828bdf8c12a7b677e7c277",
-   "scannedAt": "2026-12-20T12:38:34.109Z",
-   "commits": 99,
+   "head": "12dfd18e1e6573b49ae44cae139a63e4fbb6294a",
+   "scannedAt": "2026-12-20T15:43:50.310Z",
+   "commits": 100,
    "credits": {},
    "files": [
     "AGENTS.md"
@@ -22358,9 +22492,9 @@
    ]
   },
   "Mango77x/MHForever": {
-   "head": "52a9e2624c275f609034529af8490d144a4babb4",
-   "scannedAt": "2026-12-20T12:38:43.031Z",
-   "commits": 944,
+   "head": "0fffafc339e6b6e2d28c347d99014d15ca23b14e",
+   "scannedAt": "2026-12-20T15:43:57.914Z",
+   "commits": 947,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -22396,6 +22530,13 @@
      }
     }
    },
+   "files": []
+  },
+  "MapleRecompile/ReMaple": {
+   "head": "3d8b17ba497817ea7339b37d7b65ad97734ec12b",
+   "scannedAt": "2026-12-20T15:44:06.182Z",
+   "commits": 225,
+   "credits": {},
    "files": []
   },
   "marcm0de/FivePocket": {
@@ -22531,9 +22672,9 @@
    ]
   },
   "mario910/buzz-quizworld-recomp": {
-   "head": "8c419ce6bd825f438c6c0804187084d1f3ddd4f5",
-   "scannedAt": "2026-12-19T12:19:56.140Z",
-   "commits": 618,
+   "head": "97b1d966f67a7d2ceb0c832b42ee9b12f442e8de",
+   "scannedAt": "2026-12-20T15:43:55.837Z",
+   "commits": 635,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -25238,9 +25379,9 @@
    ]
   },
   "MorpheusCode117/xc1de-ns2-recomp": {
-   "head": "90dafb088ba3e9a9a58110d91b7dc2b6e17f4c22",
-   "scannedAt": "2026-12-19T12:19:47.660Z",
-   "commits": 30,
+   "head": "2de47f048194cbc74e50e9bb761e9dfb59ab10d0",
+   "scannedAt": "2026-12-20T15:43:49.269Z",
+   "commits": 31,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -29141,9 +29282,9 @@
    ]
   },
   "n64hub/mario-party-3-recomp": {
-   "head": "6b51194124731625cf598c033848514097529fc6",
-   "scannedAt": "2026-12-20T12:38:25.109Z",
-   "commits": 1078,
+   "head": "86a35db8a29cc9617bce9c687ff259093c61a3f7",
+   "scannedAt": "2026-12-20T15:43:44.641Z",
+   "commits": 1086,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -29200,7 +29341,7 @@
       "2026-12-17": 29,
       "2026-12-18": 25,
       "2026-12-19": 10,
-      "2026-12-20": 10
+      "2026-12-20": 14
      }
     }
    },
@@ -29465,9 +29606,9 @@
    "files": []
   },
   "nacholuver1/Blitz-TheLeague-II-Recomp": {
-   "head": "010de111f9b0a571b5d957a8500b2766b7627367",
-   "scannedAt": "2026-12-12T21:51:07.220Z",
-   "commits": 46,
+   "head": "86f61e5138a77c16f5bbb1ba582f3accf2b956c9",
+   "scannedAt": "2026-12-20T15:44:00.257Z",
+   "commits": 47,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -29490,7 +29631,8 @@
      "days": {
       "2026-12-06": 2,
       "2026-12-07": 1,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-20": 1
      }
     }
    },
@@ -30919,9 +31061,9 @@
    ]
   },
   "ogdanimal/FFDimensions-Recomp": {
-   "head": "c4610733d3a8c4bc5e2c2545125d5e40f1b3c6ad",
-   "scannedAt": "2026-12-20T12:38:55.809Z",
-   "commits": 47,
+   "head": "9046d8241a4ed36461d42f3a1f73a23498283e59",
+   "scannedAt": "2026-12-20T15:44:08.552Z",
+   "commits": 48,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -30933,7 +31075,7 @@
       "2026-12-16": 4,
       "2026-12-17": 1,
       "2026-12-18": 6,
-      "2026-12-20": 1
+      "2026-12-20": 2
      }
     }
    },
@@ -33461,9 +33603,9 @@
    "files": []
   },
   "projectarchangelrecomped/RecompHeroes": {
-   "head": "515ded9ac685de230868a6ee8cd56d30c974dafa",
-   "scannedAt": "2026-12-19T21:32:52.927Z",
-   "commits": 378,
+   "head": "eff6c2b2354d5919cdc84ec27e25bf62815663aa",
+   "scannedAt": "2026-12-20T15:43:45.336Z",
+   "commits": 379,
    "credits": {},
    "files": []
   },
@@ -33531,9 +33673,9 @@
    "files": []
   },
   "ProjectHorizons/Horizons": {
-   "head": "9ca6b63844faa295fc1f61a346ce86335ca188b7",
-   "scannedAt": "2026-12-19T18:23:13.198Z",
-   "commits": 799,
+   "head": "73ed0287ee4338b3f9e5c88f65a09955746ccf5e",
+   "scannedAt": "2026-12-20T15:43:48.160Z",
+   "commits": 804,
    "credits": {},
    "files": [
     "AGENTS.md",
@@ -33800,9 +33942,9 @@
    "files": []
   },
   "Qilin1066/RidgeRacer7--QilinRecomp": {
-   "head": "dead8620042b2e075faaa49ff25b5a62cf81c10e",
-   "scannedAt": "2026-12-19T17:15:38.624Z",
-   "commits": 674,
+   "head": "51b81abcfc9566b54ac361b26199b11b8885f55d",
+   "scannedAt": "2026-12-20T15:43:56.605Z",
+   "commits": 678,
    "credits": {},
    "files": []
   },
@@ -34224,9 +34366,9 @@
    "files": []
   },
   "ran-j/PS2Recomp": {
-   "head": "a25c97a4284aab547cbf6f50758238c8cf4ac827",
-   "scannedAt": "2026-12-11T15:22:49.706Z",
-   "commits": 195,
+   "head": "5f8756a3235ad42240f96558f4bbf2a44e8b9997",
+   "scannedAt": "2026-12-20T15:44:12.939Z",
+   "commits": 196,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -34863,9 +35005,9 @@
    ]
   },
   "RetroPortingToolKit/psxrecomp": {
-   "head": "a4243da598516bf9db6447cab104d4cf5555e95e",
-   "scannedAt": "2026-12-19T18:23:38.967Z",
-   "commits": 5054,
+   "head": "76458d969881cbfa5ca11c48be95687dfda04289",
+   "scannedAt": "2026-12-20T15:44:13.369Z",
+   "commits": 5058,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -35829,9 +35971,9 @@
    "files": []
   },
   "RodoLy/TraumaCenterSORecomp": {
-   "head": "8f5dfbc15be851e487420ffd289f7a28c3f0b3b5",
-   "scannedAt": "2026-12-19T05:26:08.862Z",
-   "commits": 258,
+   "head": "0ce7cc9f0d3f9e829b04ab3097d15af1f7f71723",
+   "scannedAt": "2026-12-20T15:43:47.008Z",
+   "commits": 259,
    "credits": {},
    "files": []
   },
@@ -38117,10 +38259,34 @@
    "files": []
   },
   "SickSartori/mc3port": {
-   "head": "076807a2e27242966e3caced59edb8cfc663c84d",
-   "scannedAt": "2026-12-20T12:38:45.702Z",
-   "commits": 514,
+   "head": "f93ae80249c626cd2245dfcccf5007a2d447f836",
+   "scannedAt": "2026-12-20T15:43:59.562Z",
+   "commits": 518,
    "credits": {},
+   "files": []
+  },
+  "SideKickSpam/devils-third-recomp": {
+   "head": "7261cb9acc2b10a5f20ed0d47695cb73443c5c69",
+   "scannedAt": "2026-12-20T15:43:47.312Z",
+   "commits": 20,
+   "credits": {
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-13": 3,
+      "2026-12-12": 2,
+      "2026-12-08": 1,
+      "2026-12-06": 2,
+      "2026-12-05": 1,
+      "2026-11-24": 1,
+      "2026-11-23": 1,
+      "2026-11-22": 3,
+      "2026-11-21": 1
+     }
+    }
+   },
    "files": []
   },
   "sidreshot/openMERC": {
@@ -38543,6 +38709,34 @@
    "scannedAt": "2026-11-03T10:05:00.029Z",
    "commits": 90,
    "credits": {},
+   "files": []
+  },
+  "SlickAmogus/GTAAdvanceRecomp": {
+   "head": "eeb3f7b28abc01684206e99a5eae35f7b9144abe",
+   "scannedAt": "2026-12-20T15:43:49.541Z",
+   "commits": 28,
+   "credits": {
+    "Claude Fable 5.2": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-11-19": 8
+     }
+    },
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-11-30": 1,
+      "2026-11-29": 4,
+      "2026-11-21": 1,
+      "2026-11-20": 11,
+      "2026-11-19": 3
+     }
+    }
+   },
    "files": []
   },
   "SlickAmogus/sh1pc": {
@@ -40002,6 +40196,49 @@
    },
    "files": []
   },
+  "spartaque12/c12-recomp": {
+   "head": "d3b1eeb50ff231b2504ade87249bbbfbd1275535",
+   "scannedAt": "2026-12-20T15:43:51.460Z",
+   "commits": 116,
+   "credits": {
+    "Claude Fable 5.2": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-01": 1,
+      "2026-11-11": 14,
+      "2026-11-10": 1
+     }
+    },
+    "Claude Opus 4.8": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-04": 2
+     }
+    },
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-19": 1,
+      "2026-12-14": 1,
+      "2026-12-06": 2,
+      "2026-12-04": 4,
+      "2026-12-01": 5,
+      "2026-11-29": 8,
+      "2026-11-14": 3,
+      "2026-11-13": 28,
+      "2026-11-12": 15,
+      "2026-11-11": 19
+     }
+    }
+   },
+   "files": []
+  },
   "SpeedBreakerProject/speedbreaker": {
    "head": "35aba398ada248301c72ffb9102fe4f4a77599d2",
    "scannedAt": "2026-12-04T21:04:57.146Z",
@@ -40208,9 +40445,9 @@
    "files": []
   },
   "Spooky098529/ITC-Recomp": {
-   "head": "d0695340daef7f280d0bde62c683a8ce814a9334",
-   "scannedAt": "2026-12-20T05:14:50.676Z",
-   "commits": 5048,
+   "head": "d506accdd5e9a90065b68f77ce2f7a1585d4ed11",
+   "scannedAt": "2026-12-20T15:44:02.113Z",
+   "commits": 5073,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -40283,7 +40520,7 @@
       "2026-12-17": 50,
       "2026-12-16": 12,
       "2026-12-19": 107,
-      "2026-12-20": 6
+      "2026-12-20": 31
      }
     }
    },
@@ -41387,11 +41624,26 @@
    },
    "files": []
   },
+  "suzuya-akari/Ultimate-Spider-Man": {
+   "head": "6a400c34d961136130b5cdc5237336f87fc0f2f5",
+   "scannedAt": "2026-12-20T15:44:08.225Z",
+   "commits": 36,
+   "credits": {},
+   "files": []
+  },
   "Swisha33/NFSCVita": {
-   "head": "94ef844b987838d6e6ea483979a89ac935d61a34",
-   "scannedAt": "2026-12-19T21:33:22.002Z",
-   "commits": 151,
+   "head": "deca3bfc929678ff79523260cfcdb986430700a5",
+   "scannedAt": "2026-12-20T15:44:06.518Z",
+   "commits": 154,
    "credits": {
+    "Claude Fable 5.2": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-20": 3
+     }
+    },
     "Claude Opus 5.5": {
      "vendor": "anthropic",
      "tool": "Claude Code",
@@ -41621,9 +41873,9 @@
    "files": []
   },
   "tangerineturtle1/Faceship": {
-   "head": "4390a824a0e1b61eb4d1f7095287f3c41bf1b1af",
-   "scannedAt": "2026-12-18T05:38:14.538Z",
-   "commits": 250,
+   "head": "8cf4af0216772499f705fd63c215eabe5008e01f",
+   "scannedAt": "2026-12-20T15:43:46.276Z",
+   "commits": 487,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -41640,8 +41892,9 @@
      "days": {
       "2026-12-14": 29,
       "2026-12-13": 9,
-      "2026-12-18": 10,
-      "2026-12-17": 9
+      "2026-12-18": 19,
+      "2026-12-17": 9,
+      "2026-12-20": 8
      }
     },
     "Claude Opus 5.5": {
@@ -41654,7 +41907,10 @@
       "2026-12-14": 46,
       "2026-12-13": 7,
       "2026-12-12": 3,
-      "2026-12-17": 5
+      "2026-12-17": 5,
+      "2026-12-20": 6,
+      "2026-12-19": 37,
+      "2026-12-18": 33
      }
     },
     "Claude Sonnet 5.5": {
@@ -41663,7 +41919,8 @@
      "versioned": true,
      "days": {
       "2026-12-16": 35,
-      "2026-12-17": 5
+      "2026-12-17": 5,
+      "2026-12-18": 15
      }
     }
    },
@@ -44941,6 +45198,13 @@
    "credits": {},
    "files": []
   },
+  "ttom795/LMS_Android": {
+   "head": "12181034377ec32aac3d01b65f79b6b4181b82d8",
+   "scannedAt": "2026-12-20T15:44:05.192Z",
+   "commits": 24,
+   "credits": {},
+   "files": []
+  },
   "ttom795/Oblivion_Android": {
    "head": "eea30608505659f9b7bd2958dcfe8c1fe41ea22d",
    "scannedAt": "2026-12-17T06:08:41.921Z",
@@ -45003,6 +45267,28 @@
    "scannedAt": "2026-12-13T22:08:04.464Z",
    "commits": 19,
    "credits": {},
+   "files": []
+  },
+  "Txukie/joyride": {
+   "head": "68b1554e4b20491dc52b8a81c7f832a22641e3b6",
+   "scannedAt": "2026-12-20T15:44:04.917Z",
+   "commits": 103,
+   "credits": {
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-16": 4,
+      "2026-11-26": 8,
+      "2026-11-25": 25,
+      "2026-11-24": 2,
+      "2026-11-23": 15,
+      "2026-11-22": 26,
+      "2026-11-21": 23
+     }
+    }
+   },
    "files": []
   },
   "tyle-beep/Haiku": {
@@ -45114,9 +45400,9 @@
    "files": []
   },
   "Unchiga/Yu-Gi-Oh-Forbidden-Memories-Recompiled": {
-   "head": "f7dc7696f3dc99a717e1b0af5edbf9417352ad34",
-   "scannedAt": "2026-12-20T12:38:36.988Z",
-   "commits": 14481,
+   "head": "0e502cc3f7cf7bd71b3483b3975402b7543648d4",
+   "scannedAt": "2026-12-20T15:43:54.196Z",
+   "commits": 14487,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -45260,7 +45546,7 @@
       "2026-12-17": 3,
       "2026-12-18": 11,
       "2026-12-19": 72,
-      "2026-12-20": 33
+      "2026-12-20": 35
      }
     },
     "Claude Sonnet 5": {
@@ -45865,9 +46151,9 @@
    ]
   },
   "veritr1x/reincomp": {
-   "head": "4b348044437307ca7160b16304e7df0549512f15",
-   "scannedAt": "2026-12-20T12:38:56.171Z",
-   "commits": 542,
+   "head": "56a6f72bf1be22c78b40a2c674c3910b4e35aea6",
+   "scannedAt": "2026-12-20T15:44:08.927Z",
+   "commits": 547,
    "credits": {},
    "files": []
   },
@@ -46664,9 +46950,9 @@
    "files": []
   },
   "VoltTMC/SonicColorsRecomp": {
-   "head": "a358dafcd1271c9b4f7a5d1e1e4701b27fdec61e",
-   "scannedAt": "2026-12-19T21:32:55.087Z",
-   "commits": 364,
+   "head": "3379f9b42ca0d278a4c5c3f0c869fdea5057400f",
+   "scannedAt": "2026-12-20T15:43:46.674Z",
+   "commits": 367,
    "credits": {
     "Claude Opus 5.5": {
      "vendor": "anthropic",
@@ -46674,7 +46960,8 @@
      "versioned": true,
      "days": {
       "2026-12-18": 1,
-      "2026-12-19": 1
+      "2026-12-19": 2,
+      "2026-12-20": 2
      }
     },
     "Cursor": {
@@ -46931,8 +47218,8 @@
    "files": []
   },
   "weile10000/xc2-ns2-recomp": {
-   "head": "b18359b3c0ccd53ab841d5976e7ccbeaa9702c64",
-   "scannedAt": "2026-12-20T12:38:31.537Z",
+   "head": "89e64932dc80a9f026999a544573c8953f3df1b8",
+   "scannedAt": "2026-12-20T15:43:48.589Z",
    "commits": 902,
    "credits": {},
    "files": [
@@ -47753,9 +48040,9 @@
    "files": []
   },
   "wszqkzqk/PvZ-Portable": {
-   "head": "25b7b0365abcc5aed7ecc07e18392898dc2f7266",
-   "scannedAt": "2026-12-20T12:38:54.743Z",
-   "commits": 770,
+   "head": "b65a024abf571bd4ce679f3113c35e16c0f4831d",
+   "scannedAt": "2026-12-20T15:44:06.954Z",
+   "commits": 771,
    "credits": {},
    "files": []
   },
@@ -47865,9 +48152,9 @@
    "files": []
   },
   "XiONDiGiTaL/EmblemWeave": {
-   "head": "8f70644b909500a67d9a8cc9f9a2f54c9aa42bd6",
-   "scannedAt": "2026-12-20T12:38:32.376Z",
-   "commits": 1522,
+   "head": "9aad9e410f273df3a6e8576ed2a602ad23eb55ee",
+   "scannedAt": "2026-12-20T15:43:48.929Z",
+   "commits": 1523,
    "credits": {
     "Claude": {
      "vendor": "anthropic",
@@ -49781,6 +50068,26 @@
       "2026-11-07": 13,
       "2026-11-06": 8,
       "2026-11-05": 7
+     }
+    }
+   },
+   "files": []
+  },
+  "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen": {
+   "head": "9a5a42e47dbd4ffea5f03f0d8c10e0fb6e8263a1",
+   "scannedAt": "2026-12-20T15:43:47.618Z",
+   "commits": 47,
+   "credits": {
+    "Claude Opus 5.5": {
+     "vendor": "anthropic",
+     "tool": "Claude Code",
+     "versioned": true,
+     "days": {
+      "2026-12-19": 7,
+      "2026-12-16": 6,
+      "2026-12-10": 9,
+      "2026-12-09": 13,
+      "2026-12-07": 2
      }
     }
    },
