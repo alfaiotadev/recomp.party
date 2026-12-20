@@ -1843,12 +1843,24 @@
   added: 2026-11-14
 
 # --- Wii U -----------------------------------------------------------------------
+- repo: SideKickSpam/devils-third-recomp
+  game: Devil's Third
+  platform: wiiu
+  kind: recomp
+  wikidata: Q5267229
+  added: 2026-12-20
 - repo: BoyClinton/Cha-Cha
   game: Monster Hunter 3 Ultimate
   platform: wiiu
   kind: recomp
   wikidata: Q3861000
   added: 2026-11-04
+- repo: Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen
+  game: "Need for Speed: Most Wanted U"
+  platform: wiiu
+  kind: recomp
+  wikidata: Q1880781
+  added: 2026-12-20
 - repo: nsmbu-recomp/nsmbu-recomp
   game: New Super Mario Bros. U
   platform: wiiu
@@ -3068,6 +3080,14 @@
   tool: gbarecomp
   wikidata: Q1545555
   added: 2026-11-01
+- repo: SlickAmogus/GTAAdvanceRecomp
+  game: Grand Theft Auto Advance
+  platform: gba
+  kind: recomp
+  tool: GBARecomp
+  based_on: [mstan/gbarecomp, mstan/recomp-ui]
+  wikidata: Q648099
+  added: 2026-12-20
 - repo: MatyMeatBoy/ReKHCoM
   game: "Kingdom Hearts: Chain of Memories"
   platform: gba
@@ -3668,6 +3688,14 @@
   tool: satrecomp
   wikidata: Q4038731
   added: 2026-12-13
+- repo: desmou/MM8Recomp
+  game: Mega Man 8
+  platform: saturn
+  kind: recomp
+  tool: satrecomp
+  based_on: [tmcleroy/satrecomp]
+  wikidata: Q2302721
+  added: 2026-12-20
 - repo: danisandoval/Stratos
   game: Sega Rally Championship
   platform: saturn
@@ -3876,6 +3904,12 @@
   based_on: [tisquantum/bushido]
   wikidata: Q2595747
   added: 2026-12-09
+- repo: spartaque12/c12-recomp
+  game: "C-12: Final Resistance"
+  platform: ps1
+  kind: recomp
+  wikidata: Q4035543
+  added: 2026-12-20
 - repo: Spicywonda/castlevania-chronicles-recomp
   game: Castlevania Chronicles
   platform: ps1
@@ -4317,6 +4351,13 @@
   based_on: [mstan/psxrecomp, mstan/recomp-ui]
   wikidata: Q7290005
   added: 2026-12-03
+- repo: JulioCacko/RE15pc
+  game: Resident Evil 1.5
+  platform: ps1
+  kind: recomp
+  tool: RecompOne
+  wikidata: Q10359825
+  added: 2026-12-20
 - repo: alexbeavs-ps1-ports/resident-evil-3-recomp
   game: "Resident Evil 3: Nemesis"
   platform: ps1
@@ -6255,6 +6296,12 @@
   kind: recomp
   wikidata: Q1872579
   added: 2026-12-07
+- repo: GreenStrangerJr/AljibaXC-Recomp
+  game: "Castlevania: The Dracula X Chronicles"
+  platform: psp
+  kind: recomp
+  wikidata: Q2561031
+  added: 2026-12-20
 - repo: MikeTheSavage/chili-con-carnage-pc
   game: Chili Con Carnage
   platform: psp
@@ -9553,6 +9600,12 @@
   tool: Xbox360XEX-Recomp
   wikidata: Q869960
   added: 2026-12-10
+- repo: 760hdz-creator/TTT2-Recomp
+  game: Tekken Tag Tournament 2
+  platform: x360
+  kind: recomp
+  wikidata: Q672049
+  added: 2026-12-20
 - repo: shihabal3amri/tekken-tag-tournament-2-pc
   game: Tekken Tag Tournament 2
   platform: x360
@@ -10186,6 +10239,12 @@
   platform: pc
   kind: port
   added: 2026-11-10
+- repo: Txukie/joyride
+  game: Grand Theft Auto
+  platform: pc
+  kind: recomp
+  wikidata: Q94501
+  added: 2026-12-20
 - repo: almost-drowned-rat/Grand-Theft-Auto-2-Recompiled
   game: Grand Theft Auto 2
   platform: pc
@@ -10239,6 +10298,12 @@
   kind: recomp
   wikidata: Q1299587
   added: 2026-11-24
+- repo: ttom795/LMS_Android
+  game: LEGO Marvel Super Heroes
+  platform: pc
+  kind: recomp
+  wikidata: Q3662198
+  added: 2026-12-20
 - repo: ps4star/WeissRecomp
   game: "Lightning Returns: Final Fantasy XIII"
   platform: pc
@@ -10246,6 +10311,12 @@
   tool: XRC
   wikidata: Q2155150
   added: 2026-12-06
+- repo: MapleRecompile/ReMaple
+  game: MapleStory
+  platform: pc
+  kind: recomp
+  wikidata: Q569624
+  added: 2026-12-20
 - repo: Aleph-One-Marathon/alephone
   game: "Marathon 2: Durandal"
   platform: pc
@@ -10686,6 +10757,13 @@
   kind: port
   wikidata: Q2376909
   added: 2026-10-28
+- repo: suzuya-akari/Ultimate-Spider-Man
+  game: Ultimate Spider-Man
+  platform: pc
+  kind: recomp
+  based_on: [the-deshpande/usm_switch]
+  wikidata: Q2583842
+  added: 2026-12-20
 - repo: dorakyuraduang/whitealbum2-Android
   game: WHITE ALBUM2
   platform: pc
@@ -10840,6 +10918,12 @@
   kind: recomp
   wikidata: Q2084001
   added: 2026-12-07
+- repo: KG2G/ghostsquad-recomp
+  game: Ghost Squad
+  platform: arcade
+  kind: recomp
+  wikidata: Q4386452
+  added: 2026-12-20
 - repo: rsantos722/imsa-wcr-m2-recomp
   game: IMSA presents World Championship Racing
   platform: arcade
