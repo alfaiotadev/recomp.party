@@ -112,6 +112,14 @@
   kind: recomp
   wikidata: Q343033
   added: 2026-11-07
+- repo: rages4calm/BreathOfFireSNESRecomp
+  game: Breath of Fire
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  based_on: [RetroPortingToolKit/snesrecomp]
+  wikidata: Q2532658
+  added: 2026-12-21
 - repo: jeff-strutb/aladdinsvhc
   game: Disney's Aladdin
   platform: snes
@@ -862,6 +870,13 @@
   kind: port
   wikidata: Q2034425
   added: 2026-11-29
+- repo: davzzzd/Stadium2-n3ds
+  game: Pokémon Stadium 2
+  platform: n64
+  kind: port
+  tool: N64Recomp
+  wikidata: Q2290930
+  added: 2026-12-21
 - repo: leonzordhue/PokemonStadium2-3DS
   game: Pokémon Stadium 2
   platform: n64
@@ -1045,6 +1060,12 @@
   based_on: [VetriTheRetri/ssb-decomp-re]
   wikidata: Q870981
   added: 2026-10-28
+- repo: Mcm190/Superman64Unfortunately
+  game: Superman 64
+  platform: n64
+  kind: recomp
+  tool: N64Recomp
+  added: 2026-12-21
 - repo: djultra64/Blocksphere
   game: Tetrisphere
   platform: n64
@@ -2699,6 +2720,11 @@
   added: 2026-11-01
 
 # --- Switch 2 --------------------------------------------------------------------
+- repo: chivien99999/Dark-Emblem
+  game: Dark Emblem
+  platform: switch2
+  kind: recomp
+  added: 2026-12-21
 - repo: Cloudiny/dkb-ps5-recomp
   game: Donkey Kong Bananza
   platform: switch2
@@ -3784,6 +3810,13 @@
   kind: recomp
   wikidata: Q28136682
   added: 2026-11-12
+- repo: alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp
+  game: "Ace Combat 3: Electrosphere"
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [alexbeavs/psxrecomp]
+  added: 2026-12-21
 - repo: alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp
   game: "Ace Combat 3: Electrosphere"
   platform: ps1
@@ -3791,6 +3824,14 @@
   tool: psxrecomp
   based_on: [alexbeavs/psxrecomp]
   added: 2026-11-16
+- repo: alexbeavs-ps1-ports/alien-resurrection-recomp
+  game: Alien Resurrection
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp, mstan/recomp-ui]
+  wikidata: Q2836836
+  added: 2026-12-21
 - repo: DiegoDeDios/AlienReRecomp
   game: Alien Resurrection
   platform: ps1
@@ -3803,6 +3844,14 @@
   kind: port
   wikidata: Q953890
   added: 2026-12-02
+- repo: alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp
+  game: "Alone in the Dark: The New Nightmare"
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q2337936
+  added: 2026-12-21
 - repo: aitorcachero/alundra-recomp
   game: Alundra
   platform: ps1
@@ -3810,6 +3859,14 @@
   tool: psxrecomp
   wikidata: Q861322
   added: 2026-11-17
+- repo: alexbeavs-ps1-ports/alundra-recomp
+  game: Alundra
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q861322
+  added: 2026-12-21
 - repo: mstan/ApeEscapeRecomp
   game: Ape Escape
   platform: ps1
@@ -3860,6 +3917,14 @@
   tool: psxrecomp
   wikidata: Q810984
   added: 2026-11-17
+- repo: alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp
+  game: "Blood Omen: Legacy of Kain"
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp, mstan/recomp-ui]
+  wikidata: Q2294466
+  added: 2026-12-21
 - repo: novapowers0/BloodyRoar2Recomp
   game: Bloody Roar II
   platform: ps1
@@ -3904,6 +3969,14 @@
   based_on: [tisquantum/bushido]
   wikidata: Q2595747
   added: 2026-12-09
+- repo: alexbeavs-ps1-ports/bushido-blade-2-recomp
+  game: Bushido Blade 2
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q4035523
+  added: 2026-12-21
 - repo: spartaque12/c12-recomp
   game: "C-12: Final Resistance"
   platform: ps1
@@ -3924,6 +3997,14 @@
   tool: RecompOne
   wikidata: Q2007022
   added: 2026-10-28
+- repo: alexbeavs-ps1-ports/colin-mcrae-rally-2-0-recomp
+  game: Colin McRae Rally 2.0
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q2630066
+  added: 2026-12-21
 - repo: Matteo842/CrashBandicoot-Launcher
   game: Crash Bandicoot
   platform: ps1
@@ -3936,6 +4017,13 @@
   kind: recomp
   wikidata: Q569822
   added: 2026-11-11
+- repo: alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp
+  game: "Crash Bandicoot 3: Warped"
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  based_on: [mstan/psxrecomp]
+  added: 2026-12-21
 - repo: CTR-tools/ctr-native
   game: Crash Team Racing
   platform: ps1
@@ -3956,6 +4044,37 @@
   kind: recomp
   wikidata: Q2548236
   added: 2026-10-30
+- repo: alexbeavs-ps1-ports/destruction-derby-2-recomp
+  game: Destruction Derby 2
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q1170309
+  added: 2026-12-21
+- repo: alexbeavs-ps1-ports/destruction-derby-raw-recomp
+  game: Destruction Derby Raw
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp, RetroPortingToolKit/recomp-ui]
+  wikidata: Q2803280
+  added: 2026-12-21
+- repo: alexbeavs-ps1-ports/diablo-recomp
+  game: Diablo
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q220960
+  added: 2026-12-21
+- repo: alexbeavs-ps1-ports/die-hard-trilogy-recomp
+  game: Die Hard Trilogy
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q761941
+  added: 2026-12-21
 - repo: Wyrelade/DW2-PC
   game: Digimon World 2
   platform: ps1
@@ -3963,6 +4082,14 @@
   based_on: [Wyrelade/Digimon-World-2-Decomp]
   wikidata: Q3027795
   added: 2026-11-15
+- repo: alexbeavs-ps1-ports/digimon-world-2003-recomp
+  game: Digimon World 2003
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q1224677
+  added: 2026-12-21
 - repo: Feerdus95/dw3-native-port
   game: Digimon World 2003
   platform: ps1
@@ -4268,6 +4395,13 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q1072820
   added: 2026-11-17
+- repo: alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp
+  game: Mortal Kombat Trilogy
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  wikidata: Q1300499
+  added: 2026-12-21
 - repo: TekRantGaming/muppet-racemania-recompiled
   game: Muppet RaceMania
   platform: ps1
@@ -4283,6 +4417,13 @@
   based_on: [mstan/psxrecomp]
   wikidata: Q1340462
   added: 2026-12-03
+- repo: alexbeavs-ps1-ports/parasite-eve-recomp
+  game: Parasite Eve
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q2165750
+  added: 2026-12-21
 - repo: khasinski/parasite-eve-pc
   game: Parasite Eve
   platform: ps1
@@ -4572,6 +4713,14 @@
   tool: psxrecomp
   wikidata: Q13479278
   added: 2026-11-16
+- repo: alexbeavs-ps1-ports/tony-hawk-s-pro-skater-3-recomp
+  game: Tony Hawk's Pro Skater 3
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [mstan/psxrecomp]
+  wikidata: Q1463730
+  added: 2026-12-21
 - repo: PeriBluGaming/ToyStory2Recomp
   game: "Toy Story 2: Buzz Lightyear to the Rescue!"
   platform: ps1
@@ -4641,6 +4790,13 @@
   tool: psxrecomp
   wikidata: Q4019766
   added: 2026-11-02
+- repo: alexbeavs-ps1-ports/wipeout-xl-recomp
+  game: Wipeout XL
+  platform: ps1
+  kind: recomp
+  tool: PSXRecomp
+  based_on: [mstan/psxrecomp]
+  added: 2026-12-21
 - repo: NJH-1001/Wipeout2K97XL
   game: Wipeout XL
   platform: ps1
@@ -4919,6 +5075,14 @@
   kind: recomp
   wikidata: Q2553176
   added: 2026-11-03
+- repo: PotatoRecomp/GodHand-PS2Recomp
+  game: God Hand
+  platform: ps2
+  kind: recomp
+  tool: PS2-ELFRecomp
+  based_on: [PotatoRecomp/PS2-ELFRecomp]
+  wikidata: Q2553176
+  added: 2026-12-21
 - repo: danielalves96/gow-pc-port
   game: God of War
   platform: ps2
@@ -5657,6 +5821,14 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q1450668
   added: 2026-11-16
+- repo: rrutter/heavenly-sword-recomp
+  game: Heavenly Sword
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q772830
+  added: 2026-12-21
 - repo: whompay/inFAMOUSreborn
   game: inFamous
   platform: ps3
@@ -6966,6 +7138,13 @@
   based_on: [TGP482/SCDA-XBERecomp]
   wikidata: Q31930791
   added: 2026-12-03
+- repo: ezdahmad/FifaStreet_2
+  game: FIFA Street 2
+  platform: xbox
+  kind: recomp
+  based_on: [otavix010/FifaStreet_2]
+  wikidata: Q592758
+  added: 2026-12-21
 - repo: hk21x/fightnight2-recomp
   game: Fight Night Round 2
   platform: xbox
@@ -7500,6 +7679,13 @@
   kind: port
   wikidata: Q54846
   added: 2026-11-11
+- repo: The128ReBits/obiwan-pc-port
+  game: "Star Wars: Obi-Wan"
+  platform: xbox
+  kind: port
+  based_on: [soltros/obiwan-recomp]
+  wikidata: Q54843
+  added: 2026-12-21
 - repo: GTTeancum/StarWars-CloneWars-PC
   game: "Star Wars: The Clone Wars"
   platform: xbox
@@ -7508,6 +7694,12 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q55232
   added: 2026-11-17
+- repo: AsukaNeo/titanium-legion
+  game: Steel Battalion
+  platform: xbox
+  kind: recomp
+  wikidata: Q3497777
+  added: 2026-12-21
 - repo: timftw21/smbd-recompilation
   game: Super Monkey Ball Deluxe
   platform: xbox
@@ -7582,6 +7774,13 @@
   tool: XboxRecomp
   wikidata: Q3876782
   added: 2026-11-03
+- repo: Qilin1066/SimsponsRoadRage--QilinRecomp
+  game: "The Simpsons: Road Rage"
+  platform: xbox
+  kind: recomp
+  tool: QilinRecomp
+  wikidata: Q2031634
+  added: 2026-12-21
 - repo: abilliontokens/sims1-recomp
   game: The Sims
   platform: xbox
@@ -7744,6 +7943,13 @@
   tool: xboxrecomp
   wikidata: Q2389052
   added: 2026-11-05
+- repo: ClydeyEXE/uc2-recomp
+  game: "Unreal Championship 2: The Liandri Conflict"
+  platform: xbox
+  kind: recomp
+  tool: xboxrecomp
+  wikidata: Q4006065
+  added: 2026-12-21
 - repo: linkssy2/UrbanChaosRiotResponseBurnerEdition
   game: "Urban Chaos: Riot Response"
   platform: xbox
@@ -7838,6 +8044,13 @@
   kind: recomp
   tool: ReXGlue
   added: 2026-11-15
+- repo: fromsoftserve/ACFA-Recomp
+  game: "Armored Core: For Answer"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q773771
+  added: 2026-12-21
 - repo: nikolaygorb/ArmyOfTwoRecomp
   game: Army of Two
   platform: x360
@@ -10037,6 +10250,11 @@
   kind: recomp
   wikidata: Q131906486
   added: 2026-12-09
+- repo: Dr3amyBerry/callofrecomp
+  game: Call of Duty
+  platform: pc
+  kind: recomp
+  added: 2026-12-21
 - repo: adrbn/bo2-mac
   game: "Call of Duty: Black Ops II"
   platform: pc
@@ -10234,6 +10452,13 @@
   kind: port
   wikidata: Q17618314
   added: 2026-11-23
+- repo: rages4calm/g-nome-recomp
+  game: G-Nome
+  platform: pc
+  kind: recomp
+  tool: pcrecomp
+  wikidata: Q3093025
+  added: 2026-12-21
 - repo: Try/OpenGothic
   game: "Gothic 2: Night of the Raven"
   platform: pc
@@ -10875,6 +11100,12 @@
   platform: arcade
   kind: recomp
   added: 2026-12-04
+- repo: QuietClubGames/ReBuriki
+  game: Buriki One
+  platform: arcade
+  kind: port
+  wikidata: Q3279227
+  added: 2026-12-21
 - repo: tmcleroy/cps2recomp
   game: Capcom CPS-2 arcade games
   platform: arcade
@@ -10912,6 +11143,18 @@
   based_on: [cheviman/arcade-decomp]
   wikidata: Q2262840
   added: 2026-11-18
+- repo: QuietClubGames/ReFury
+  game: "Fatal Fury: Wild Ambition"
+  platform: arcade
+  kind: recomp
+  wikidata: Q1137028
+  added: 2026-12-21
+- repo: QuietClubGames/ReLayer
+  game: Fighting Layer
+  platform: arcade
+  kind: recomp
+  wikidata: Q5447912
+  added: 2026-12-21
 - repo: meathax/gauntletdarkleg
   game: "Gauntlet: Dark Legacy"
   platform: arcade
@@ -11009,6 +11252,12 @@
   kind: recomp
   wikidata: Q3371596
   added: 2026-11-18
+- repo: QuietClubGames/ReSho64
+  game: Samurai Shodown 64
+  platform: arcade
+  kind: recomp
+  wikidata: Q3283604
+  added: 2026-12-21
 - repo: asdfgasfhsn/reModel
   game: Sega Model 2 arcade games
   platform: arcade
