@@ -1430,3 +1430,22 @@
   reason: Project is a matching decompilation that requires user‑built binaries
     and provides no ready‑to‑run release
   date: 2026-12-20
+- repo: Aeyth8/AJB
+  reason: Repository appears to distribute a PC port/patch via external file-host
+    links rather than a documented static recompilation or source-port release,
+    and the README contains suspicious spam content.
+  date: 2026-12-21
+- repo: monteslu/romdev
+  reason: This is a general retro game development/reverse-engineering tool
+    server, not a game-specific static recompilation, source port, or a
+    recompiler toolchain used by such playable port projects.
+  date: 2026-12-21
+- repo: chivien99999/Dark-Emblem
+  reason: '"Dark Emblem" is not a real released game (no Wikidata entry, no such
+    Switch 2 title); the repo ships a closed-source binary installer with a
+    Discord, matching a fake/lure pattern rather than a game-specific recomp.'
+  date: 2026-12-21
+- repo: AsukaNeo/titanium-legion
+  reason: Pre-alpha Steel Battalion recompilation that is not playable yet
+    (the repo's own README states "Not playable yet").
+  date: 2026-12-21
