@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:53:30.497Z",
+ "generatedAt": "2026-12-21T05:54:16.245Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -1968,7 +1968,7 @@
   "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled": {
    "id": "sonic-4-episode-1-definitive-edition-recompiled",
    "easy": false,
-   "own": false
+   "own": true
   },
   "gustavomorinaga/project-vekta": {
    "id": "project-vekta",
@@ -2760,8 +2760,9 @@
   },
   "lapothecary/bloodborne-pc-vulkan": {
    "id": "bloodborne-pc-vulkan",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-21"
   },
   "LegendarySavageGamer/ClockTower3Recompiled": {
    "id": "clocktower3recompiled",
@@ -2845,6 +2846,11 @@
   },
   "LittleBitUA/DPRecomp": {
    "id": "dprecomp",
+   "easy": false,
+   "own": false
+  },
+  "livmaster-dev/HommaRe-public": {
+   "id": "hommare-public",
    "easy": false,
    "own": false
   },
@@ -3747,7 +3753,7 @@
   "NassCT/ie-recomp": {
    "id": "ie-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "nathanialf/ico-pc": {
    "id": "ico-pc",
