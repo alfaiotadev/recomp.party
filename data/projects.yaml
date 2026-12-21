@@ -1065,6 +1065,7 @@
   platform: n64
   kind: recomp
   tool: N64Recomp
+  wikidata: Q2530979
   added: 2026-12-21
 - repo: djultra64/Blocksphere
   game: Tetrisphere
@@ -2720,11 +2721,6 @@
   added: 2026-11-01
 
 # --- Switch 2 --------------------------------------------------------------------
-- repo: chivien99999/Dark-Emblem
-  game: Dark Emblem
-  platform: switch2
-  kind: recomp
-  added: 2026-12-21
 - repo: Cloudiny/dkb-ps5-recomp
   game: Donkey Kong Bananza
   platform: switch2
@@ -3816,6 +3812,7 @@
   kind: recomp
   tool: psxrecomp
   based_on: [alexbeavs/psxrecomp]
+  wikidata: Q2300289
   added: 2026-12-21
 - repo: alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp
   game: "Ace Combat 3: Electrosphere"
@@ -4023,6 +4020,7 @@
   kind: recomp
   tool: PSXRecomp
   based_on: [mstan/psxrecomp]
+  wikidata: Q840308
   added: 2026-12-21
 - repo: CTR-tools/ctr-native
   game: Crash Team Racing
@@ -4145,6 +4143,14 @@
   based_on: [RetroPortingToolKit/psxrecomp]
   wikidata: Q3715070
   added: 2026-11-22
+- repo: alexbeavs-ps1-ports/driver-recomp
+  game: Driver
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  based_on: [Alexbeav/psxrecomp]
+  wikidata: Q2293778
+  added: 2026-12-21
 - repo: OpenDriver2/REDRIVER2
   game: Driver 2
   platform: ps1
@@ -4796,6 +4802,7 @@
   kind: recomp
   tool: PSXRecomp
   based_on: [mstan/psxrecomp]
+  wikidata: Q3004206
   added: 2026-12-21
 - repo: NJH-1001/Wipeout2K97XL
   game: Wipeout XL
@@ -7694,12 +7701,6 @@
   based_on: [sp00nznet/xboxrecomp]
   wikidata: Q55232
   added: 2026-11-17
-- repo: AsukaNeo/titanium-legion
-  game: Steel Battalion
-  platform: xbox
-  kind: recomp
-  wikidata: Q3497777
-  added: 2026-12-21
 - repo: timftw21/smbd-recompilation
   game: Super Monkey Ball Deluxe
   platform: xbox
@@ -10254,6 +10255,7 @@
   game: Call of Duty
   platform: pc
   kind: recomp
+  wikidata: Q211096
   added: 2026-12-21
 - repo: adrbn/bo2-mac
   game: "Call of Duty: Black Ops II"
