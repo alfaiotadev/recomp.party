@@ -1446,6 +1446,25 @@
     Discord, matching a fake/lure pattern rather than a game-specific recomp.'
   date: 2026-12-21
 - repo: AsukaNeo/titanium-legion
-  reason: Pre-alpha Steel Battalion recompilation that is not playable yet
-    (the repo's own README states "Not playable yet").
+  reason: Pre-alpha Steel Battalion recompilation that is not playable yet (the
+    repo's own README states "Not playable yet").
   date: 2026-12-21
+- repo: 0xm3trix/elden-native
+  reason: This is an Android wrapper around emulator/runtime projects (Banana
+    Native/Daedalus), not a game-specific static recompilation or native source
+    port.
+  date: 2026-12-22
+- repo: akoaysigod/pocket_saturn_core
+  reason: This is an FPGA core for running Sega Saturn games on Analogue Pocket
+    hardware, not a static recompilation, source port, or recompiler toolchain.
+  date: 2026-12-22
+- repo: RetroPortLab/ZXNEXT-SNES
+  reason: This is an FPGA core/port of MiSTer's SNES core to ZX Spectrum Next
+    hardware, not a static recompilation or native source-port style project
+    fitting the list criteria.
+  date: 2026-12-22
+- repo: Sekyleky/Zakuroishi
+  reason: This is an Android 3DS emulator (Zakuro/Citra-based) using recompiled
+    game code, not a game-specific native recompilation or source port eligible
+    for the list.
+  date: 2026-12-22
