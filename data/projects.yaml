@@ -1291,6 +1291,7 @@
   game: "Mario Kart: Double Dash!!"
   platform: gc
   kind: recomp
+  tool: QilinRecomp
   based_on: [doldecomp/mkdd]
   wikidata: Q5721431
   added: 2026-12-22
@@ -1760,7 +1761,7 @@
   game: Rhythm Heaven Fever
   platform: wii
   kind: recomp
-  tool: N64Recomp-style static recompilation (QilinRecomp)
+  tool: QilinRecomp
   wikidata: Q2705651
   added: 2026-12-22
 - repo: PotatoRecomp/B2HWii-Android
@@ -7676,6 +7677,14 @@
   tool: xboxrecomp
   wikidata: Q2539517
   added: 2026-11-16
+- repo: itouchdennis/scda-nx
+  game: "Splinter Cell: Double Agent"
+  platform: xbox
+  kind: recomp
+  tool: XboxXBE-Recomp
+  based_on: [TGP482/SCDA-XBERecomp]
+  wikidata: Q878492
+  added: 2026-12-22
 - repo: TGP482/SCDA-XBERecomp
   game: "Splinter Cell: Double Agent"
   platform: xbox
@@ -7950,14 +7959,6 @@
   kind: recomp
   tool: DirectXbox-Recomp
   added: 2026-12-03
-- repo: itouchdennis/scda-nx
-  game: "Tom Clancy's Splinter Cell: Double Agent"
-  platform: xbox
-  kind: port
-  tool: XenonRecomp
-  based_on: [TGP482/SCDA-XBERecomp]
-  wikidata: Q878492
-  added: 2026-12-22
 - repo: almost-drowned-rat/THPS2X-Recompiled
   game: Tony Hawk's Pro Skater 2X
   platform: xbox
@@ -11378,6 +11379,13 @@
   kind: recomp
   wikidata: Q2069574
   added: 2026-11-14
+- repo: deten/offroad-recomp
+  game: Super Off Road
+  platform: arcade
+  kind: recomp
+  wikidata: Q2017774
+  note: Recompiles the arcade, SNES and NES versions; bring any copy you own.
+  added: 2026-12-22
 - repo: cheviman/tmnt-port
   game: Teenage Mutant Ninja Turtles
   platform: arcade
