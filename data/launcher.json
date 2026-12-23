@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T14:18:09.221Z",
+ "generatedAt": "2026-12-23T23:14:13.964Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -820,8 +820,9 @@
   },
   "CarlosExabyte/Arceuszada": {
    "id": "arceuszada",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-23"
   },
   "Castlesea/infamous-second-son-pc-port": {
    "id": "infamous-second-son-pc-port",
@@ -977,7 +978,7 @@
   "conongnang/totk-sw2-recomp": {
    "id": "totk-sw2-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "cookingwithsimon/Skate1Recompiled": {
    "id": "skate1recompiled",
@@ -1173,6 +1174,12 @@
    "id": "pmd-sky-recomp",
    "easy": false,
    "own": false
+  },
+  "davidptrssvea/Cobra-The-Arcade-Recomp": {
+   "id": "cobra-the-arcade-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-23"
   },
   "davidptrssvea/HOTD-4-Special-recomp": {
    "id": "hotd-4-special-recomp",
@@ -5429,6 +5436,11 @@
    "easy": false,
    "own": false
   },
+  "SuperCatElvis/UntilDawn_PC": {
+   "id": "untildawn-pc",
+   "easy": false,
+   "own": false
+  },
   "Supermedo/gowc-pc": {
    "id": "gowc-pc",
    "easy": false,
@@ -5673,11 +5685,6 @@
   },
   "The-New-Platinum-Team/OpenMBG": {
    "id": "openmbg",
-   "easy": false,
-   "own": false
-  },
-  "The-OPERATIONS-Team/Ace-combat-infinity-recomp": {
-   "id": "ace-combat-infinity-recomp",
    "easy": false,
    "own": false
   },
