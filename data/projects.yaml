@@ -514,6 +514,7 @@
   platform: n64
   kind: recomp
   based_on: [DankZoneStudios/CV64Recomp]
+  wikidata: Q2453573
   added: 2026-12-23
 - repo: fliperama86/cvlod_recomp
   game: "Castlevania: Legacy of Darkness"
@@ -5103,6 +5104,7 @@
   platform: ps2
   kind: recomp
   tool: PS2Recomp
+  wikidata: Q247161
   added: 2026-12-23
 - repo: marlonmikami/eppc
   game: Eternal Poison
@@ -5483,7 +5485,7 @@
 - repo: HenryKun55/celosia
   game: Shadow of the Colossus
   platform: ps2
-  kind: port
+  kind: recomp
   tool: PS2Recomp
   wikidata: Q47474153
   added: 2026-12-23
@@ -5977,7 +5979,7 @@
 - repo: dodoflump/K2XPC
   game: Killzone 2
   platform: ps3
-  kind: port
+  kind: recomp
   wikidata: Q608954
   added: 2026-12-23
 - repo: undecuple/project-pyrrhus
@@ -8512,6 +8514,7 @@
   platform: x360
   kind: recomp
   tool: Xbox360XEXRecomp
+  wikidata: Q1138424
   added: 2026-12-23
 - repo: OAleex/MojoRecomp
   game: Crash of the Titans
@@ -11278,6 +11281,7 @@
   game: Cobra The Arcade
   platform: arcade
   kind: recomp
+  wikidata: Q11302399
   added: 2026-12-23
 - repo: yodo113/Daytona-Reborn-Beta
   game: Daytona USA
