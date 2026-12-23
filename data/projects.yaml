@@ -509,6 +509,12 @@
   based_on: [Mr-Wiseguy/N64Recomp]
   wikidata: Q690394
   added: 2026-11-11
+- repo: spacefarergames/CV64-Recomp
+  game: Castlevania 64
+  platform: n64
+  kind: recomp
+  based_on: [DankZoneStudios/CV64Recomp]
+  added: 2026-12-23
 - repo: fliperama86/cvlod_recomp
   game: "Castlevania: Legacy of Darkness"
   platform: n64
@@ -701,6 +707,12 @@
   based_on: [N64Recomp/N64Recomp]
   wikidata: Q13743368
   added: 2026-11-15
+- repo: JR3DFUL/HALBERD
+  game: "Kirby 64: The Crystal Shards"
+  platform: n64
+  kind: recomp
+  wikidata: Q1366980
+  added: 2026-12-23
 - repo: n64hub/mario-golf-recomp
   game: Mario Golf
   platform: n64
@@ -2511,6 +2523,14 @@
   kind: recomp
   wikidata: Q119819453
   added: 2026-11-12
+- repo: Lucas-blip-png/smg2-pc-recomp
+  game: Super Mario Galaxy 2
+  platform: switch
+  kind: recomp
+  tool: DKB Recomp
+  based_on: [Lucas-blip-png/dkb-pc-recomp]
+  wikidata: Q854487
+  added: 2026-12-23
 - repo: smm2recomp/smm2recomp
   game: Super Mario Maker 2
   platform: switch
@@ -3517,6 +3537,12 @@
   based_on: [fearkov/3dsrecomp, fearkov/zakuro]
   wikidata: Q3959542
   added: 2026-11-03
+- repo: K1ngst0m/Masakado
+  game: Shin Megami Tensei IV
+  platform: 3ds
+  kind: port
+  wikidata: Q3959542
+  added: 2026-12-23
 - repo: K1ngst0m/Dagda
   game: "Shin Megami Tensei IV: Apocalypse"
   platform: 3ds
@@ -5072,6 +5098,12 @@
   based_on: [ran-j/PS2Recomp]
   wikidata: Q1255566
   added: 2026-11-30
+- repo: TheSlackbringer/dw5xl-recomp
+  game: "Dynasty Warriors 5: Xtreme Legends"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  added: 2026-12-23
 - repo: marlonmikami/eppc
   game: Eternal Poison
   platform: ps2
@@ -5177,6 +5209,12 @@
   tool: PS2Recomp
   wikidata: Q94778
   added: 2026-12-05
+- repo: knackers4/res
+  game: "Grand Theft Auto: Liberty City Stories"
+  platform: ps2
+  kind: port
+  wikidata: Q94778
+  added: 2026-12-23
 - repo: batinium/gta-stories-recompiled
   game: "Grand Theft Auto: Liberty City Stories / Vice City Stories"
   platform: ps2
@@ -5241,6 +5279,14 @@
   wikidata: Q1784103
   note: OpenGOAL — decompiles and recompiles the GOAL language the games were written in.
   added: 2026-10-28
+- repo: nacholuver1/Kessen2-Recomp
+  game: Kessen II
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  based_on: [ran-j/PS2Recomp]
+  wikidata: Q2498049
+  added: 2026-12-23
 - repo: drakolordx7/KillzoneRecomp
   game: Killzone
   platform: ps2
@@ -5317,6 +5363,14 @@
   kind: recomp
   wikidata: Q866397
   added: 2026-12-02
+- repo: TheBozos/Onimusha_Recomp
+  game: "Onimusha: Warlords"
+  platform: ps2
+  kind: recomp
+  tool: BozoEngine
+  based_on: [TheBozos/BozoEngine]
+  wikidata: Q1144140
+  added: 2026-12-23
 - repo: C-GBL/P3FES-Decompilation
   game: Persona 3 FES
   platform: ps2
@@ -5426,6 +5480,13 @@
   based_on: [HenryKun55/celosia]
   wikidata: Q47474153
   added: 2026-12-17
+- repo: HenryKun55/celosia
+  game: Shadow of the Colossus
+  platform: ps2
+  kind: port
+  tool: PS2Recomp
+  wikidata: Q47474153
+  added: 2026-12-23
 - repo: LightVelox/sotc-vibe-pc
   game: Shadow of the Colossus
   platform: ps2
@@ -5688,6 +5749,12 @@
   kind: recomp
   wikidata: Q229436
   added: 2026-11-21
+- repo: The-OPERATIONS-Team/Ace-combat-infinity-recomp
+  game: ACE COMBAT INFINITY
+  platform: ps3
+  kind: recomp
+  wikidata: Q15096795
+  added: 2026-12-23
 - repo: SulphurS16/AC4-Port
   game: ARMORED CORE 4
   platform: ps3
@@ -5907,6 +5974,12 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q24300
   added: 2026-11-30
+- repo: dodoflump/K2XPC
+  game: Killzone 2
+  platform: ps3
+  kind: port
+  wikidata: Q608954
+  added: 2026-12-23
 - repo: undecuple/project-pyrrhus
   game: Killzone 2
   platform: ps3
@@ -7358,6 +7431,13 @@
   kind: recomp
   wikidata: Q2312016
   added: 2026-12-02
+- repo: meandmydawgcoco-collab/manhunt-pc
+  game: Manhunt
+  platform: xbox
+  kind: recomp
+  tool: XboxXBERecomp
+  wikidata: Q853344
+  added: 2026-12-23
 - repo: 15Cyber/marvel-nemesis-recomp
   game: "Marvel Nemesis: Rise of the Imperfects"
   platform: xbox
@@ -8427,6 +8507,12 @@
   kind: recomp
   wikidata: Q2598287
   added: 2026-11-14
+- repo: linkssy2/Crackdown-The-Agency-Edition
+  game: "Crackdown: The Agency Edition"
+  platform: x360
+  kind: recomp
+  tool: Xbox360XEXRecomp
+  added: 2026-12-23
 - repo: OAleex/MojoRecomp
   game: Crash of the Titans
   platform: x360
@@ -8620,6 +8706,13 @@
   tool: ReXGlue
   wikidata: Q5327340
   added: 2026-10-28
+- repo: thegh0sts/EAT-LEAD-X360-PORT
+  game: "Eat Lead: The Return of Matt Hazard"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q3046642
+  added: 2026-12-23
 - repo: saulob/el-chavo-kart-recompiled
   game: El Chavo Kart
   platform: x360
@@ -11054,6 +11147,12 @@
   based_on: [NightSightProductions/Recomp-Framework]
   wikidata: Q12956031
   added: 2026-11-18
+- repo: jjmhalew/WoodyRE
+  game: "Woody Woodpecker: Escape from Buzz Buzzard Park"
+  platform: pc
+  kind: port
+  wikidata: Q8033716
+  added: 2026-12-23
 
 # --- Java phone (J2ME) -----------------------------------------------------------
 - repo: samioan/gow-betrayal-remastered
@@ -11175,6 +11274,11 @@
   platform: arcade
   kind: recomp
   added: 2026-11-25
+- repo: davidptrssvea/Cobra-The-Arcade-Recomp
+  game: Cobra The Arcade
+  platform: arcade
+  kind: recomp
+  added: 2026-12-23
 - repo: yodo113/Daytona-Reborn-Beta
   game: Daytona USA
   platform: arcade
@@ -11248,6 +11352,12 @@
   tool: gekkorecomp
   wikidata: Q2575214
   added: 2026-11-13
+- repo: MrPinguimBr/Arcade-GDX
+  game: Mario Kart Arcade GP DX
+  platform: arcade
+  kind: port
+  wikidata: Q16040657
+  added: 2026-12-23
 - repo: gibletto/mvc2-naomi-dc
   game: "Marvel vs. Capcom 2: New Age of Heroes"
   platform: arcade
