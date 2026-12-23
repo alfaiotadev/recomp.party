@@ -1468,3 +1468,12 @@
     game code, not a game-specific native recompilation or source port eligible
     for the list.
   date: 2026-12-22
+- repo: OpenPhantom/OpenPhantom
+  reason: This is a patch/loader and in-progress engine reimplementation for an
+    existing PC game, not a static recompilation or native port of a
+    console/classic title.
+  date: 2026-12-23
+- repo: pinedra-collection/collection
+  reason: The repo provides a MiSTer FPGA collection manager, not a playable
+    static recompilation or source port of a specific game.
+  date: 2026-12-23
