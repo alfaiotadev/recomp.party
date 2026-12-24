@@ -1578,7 +1578,7 @@
 - repo: IlluminaeX/Recompful-Joe-2
   game: Viewtiful Joe 2
   platform: gc
-  kind: port
+  kind: recomp
   tool: wiikit
   wikidata: Q3283546
   added: 2026-12-24
@@ -1927,9 +1927,9 @@
 - repo: Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled
   game: "Sonic Boom: Rise of Lyric"
   platform: wiiu
-  kind: port
-  tool: ZeldaWWHDRecomp (Wii U recompiler toolchain)
-  based_on: [Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled]
+  kind: recomp
+  tool: ZeldaWWHDRecomp
+  based_on: [ZeldaWWHDRecomp/ZeldaWWHDRecomp]
   wikidata: Q18536880
   added: 2026-12-24
 - repo: PC-PORTERS/SplatPC-Splatoon-Native-PC-Port
@@ -2485,14 +2485,6 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q54456778
   added: 2026-11-01
-- repo: barelyagamer/rePOP-Switch
-  game: "Prince of Persia: The Sands of Time"
-  platform: switch
-  kind: port
-  tool: reSOT (Xbox recompiler)
-  based_on: [FulGerNet/reSOT]
-  wikidata: Q715292
-  added: 2026-12-24
 - repo: SFEZSergey/SXSG-Native
   game: Sonic X Shadow Generations
   platform: switch
@@ -3622,7 +3614,7 @@
 - repo: starboard-nx/albw-switch
   game: "The Legend of Zelda: A Link Between Worlds"
   platform: 3ds
-  kind: port
+  kind: recomp
   tool: starboard-recomp
   based_on: [starboard-nx/starboard-recomp, starboard-nx/starboard-ctr]
   wikidata: Q11300470
@@ -5892,7 +5884,8 @@
 - repo: LUUKASR1/disgaea3-absence-of-justice-recomp
   game: "Disgaea 3: Absence of Justice"
   platform: ps3
-  kind: port
+  kind: recomp
+  wikidata: Q2364459
   added: 2026-12-24
 - repo: soyjxck/dod3-recomp
   game: Drakengard 3
@@ -6202,7 +6195,7 @@
   platform: ps3
   kind: recomp
   tool: ps3recomp
-  based_on: [SilvioDiaz/tokyojungle]
+  based_on: [sp00nznet/ps3recomp]
   wikidata: Q683662
   added: 2026-12-24
 - repo: MaxLeiter/project-8-plus
@@ -6216,7 +6209,7 @@
 - repo: TheEvilMF/Calypso
   game: Twisted Metal (2012)
   platform: ps3
-  kind: port
+  kind: recomp
   wikidata: Q2982122
   added: 2026-12-24
 - repo: IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp
@@ -7738,6 +7731,13 @@
   based_on: [Adolini1715/Concrete-Jungle-Decomp]
   wikidata: Q2633517
   added: 2026-11-18
+- repo: barelyagamer/rePOP-Switch
+  game: "Prince of Persia: The Sands of Time"
+  platform: xbox
+  kind: port
+  based_on: [FulGerNet/rePOP]
+  wikidata: Q715292
+  added: 2026-12-24
 - repo: FulGerNet/rePOP
   game: "Prince of Persia: The Sands of Time"
   platform: xbox
@@ -9640,7 +9640,7 @@
 - repo: Tacitts/Peggle2Recomp
   game: Peggle 2
   platform: x360
-  kind: port
+  kind: recomp
   wikidata: Q16267649
   added: 2026-12-24
 - repo: CaiusCodes/Perfect-Dark-XBLA-PC-Recomp
@@ -10441,7 +10441,7 @@
 - repo: Plastiquewind/BatmanArkhamAsylumRecomp
   game: "Batman: Arkham Asylum"
   platform: pc
-  kind: port
+  kind: recomp
   wikidata: Q746228
   added: 2026-12-24
 - repo: Plastiquewind/BatmanArkhamCityRecomp
@@ -11308,12 +11308,6 @@
   kind: recomp
   tool: AndroidRecomp
   added: 2026-12-03
-- repo: UndeadObvlivion/dead-space-mobile-pc
-  game: Dead Space
-  platform: android
-  kind: port
-  wikidata: Q4037091
-  added: 2026-12-24
 - repo: dafioram/dead-space-mobile-pc
   game: Dead Space (2011)
   platform: android
