@@ -1477,3 +1477,8 @@
   reason: The repo provides a MiSTer FPGA collection manager, not a playable
     static recompilation or source port of a specific game.
   date: 2026-12-23
+- repo: UndeadObvlivion/dead-space-mobile-pc
+  reason: Duplicate of the already-listed dafioram/dead-space-mobile-pc, the
+    actively-maintained Dead Space (2011) Android-to-PC port that already credits
+    this repo as its based_on upstream.
+  date: 2026-12-24

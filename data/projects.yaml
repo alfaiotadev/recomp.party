@@ -1575,6 +1575,13 @@
   tool: wiikit
   wikidata: Q1886410
   added: 2026-12-12
+- repo: IlluminaeX/Recompful-Joe-2
+  game: Viewtiful Joe 2
+  platform: gc
+  kind: recomp
+  tool: wiikit
+  wikidata: Q3283546
+  added: 2026-12-24
 - repo: LetsPlaymaker/vs4-2006-enhanced
   game: Virtua Striker 4
   platform: gc
@@ -1917,6 +1924,14 @@
   kind: recomp
   wikidata: Q1506526
   added: 2026-10-31
+- repo: Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled
+  game: "Sonic Boom: Rise of Lyric"
+  platform: wiiu
+  kind: recomp
+  tool: ZeldaWWHDRecomp
+  based_on: [ZeldaWWHDRecomp/ZeldaWWHDRecomp]
+  wikidata: Q18536880
+  added: 2026-12-24
 - repo: PC-PORTERS/SplatPC-Splatoon-Native-PC-Port
   game: Splatoon
   platform: wiiu
@@ -3596,6 +3611,14 @@
   based_on: [7akeem0/albw-decomp-ai]
   wikidata: Q11300470
   added: 2026-11-25
+- repo: starboard-nx/albw-switch
+  game: "The Legend of Zelda: A Link Between Worlds"
+  platform: 3ds
+  kind: recomp
+  tool: starboard-recomp
+  based_on: [starboard-nx/starboard-recomp, starboard-nx/starboard-ctr]
+  wikidata: Q11300470
+  added: 2026-12-24
 - repo: Volpe34/MM3D-PC
   game: "The Legend of Zelda: Majora's Mask 3D"
   platform: 3ds
@@ -4604,6 +4627,12 @@
   based_on: [RetroPortingToolKit/psxrecomp]
   wikidata: Q3434070
   added: 2026-11-17
+- repo: toxicUnicorn/roadrash-jailbreak-decomp
+  game: "Road Rash: Jailbreak"
+  platform: ps1
+  kind: port
+  wikidata: Q3434070
+  added: 2026-12-24
 - repo: Bitsandbreakpoints/roll-away-psx-pc-recomp
   game: Roll Away
   platform: ps1
@@ -4788,6 +4817,13 @@
   tool: psxrecomp
   wikidata: Q2709135
   added: 2026-11-09
+- repo: kingTaven/TreasurePlanetRecomp
+  game: Treasure Planet
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q3211722
+  added: 2026-12-24
 - repo: jcoker85/TwistedMetal1234Recomp
   game: Twisted Metal 1-4
   platform: ps1
@@ -5312,6 +5348,12 @@
   based_on: [exoteric33/ps2-native-recomp]
   wikidata: Q2221106
   added: 2026-12-16
+- repo: jyjubileu/PS2Native-Maximo-Recomp
+  game: Maximo vs. Army of Zin
+  platform: ps2
+  kind: recomp
+  wikidata: Q11673882
+  added: 2026-12-24
 - repo: BioRhythmicStudios/Maximo-GTG
   game: "Maximo: Ghosts to Glory"
   platform: ps2
@@ -5839,6 +5881,12 @@
   tool: ps3recomp
   wikidata: Q1153708
   added: 2026-11-04
+- repo: LUUKASR1/disgaea3-absence-of-justice-recomp
+  game: "Disgaea 3: Absence of Justice"
+  platform: ps3
+  kind: recomp
+  wikidata: Q2364459
+  added: 2026-12-24
 - repo: soyjxck/dod3-recomp
   game: Drakengard 3
   platform: ps3
@@ -5931,6 +5979,14 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q1450668
   added: 2026-11-16
+- repo: erikomis/heavenly-sword-recomp
+  game: Heavenly Sword
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q772830
+  added: 2026-12-24
 - repo: rrutter/heavenly-sword-recomp
   game: Heavenly Sword
   platform: ps3
@@ -6134,6 +6190,14 @@
   kind: recomp
   tool: ps3recomp
   added: 2026-11-16
+- repo: sumeriangod/TokyoJungleRecomp
+  game: Tokyo Jungle
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  based_on: [sp00nznet/ps3recomp]
+  wikidata: Q683662
+  added: 2026-12-24
 - repo: MaxLeiter/project-8-plus
   game: Tony Hawk's Project 8
   platform: ps3
@@ -6142,6 +6206,12 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q2287952
   added: 2026-12-02
+- repo: TheEvilMF/Calypso
+  game: Twisted Metal (2012)
+  platform: ps3
+  kind: recomp
+  wikidata: Q2982122
+  added: 2026-12-24
 - repo: IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp
   game: "Yakuza: Dead Souls"
   platform: ps3
@@ -6828,6 +6898,13 @@
   kind: recomp
   wikidata: Q110147539
   added: 2026-11-18
+- repo: joao-rab/tales-of-hearts-r-recomp
+  game: Tales of Hearts R
+  platform: vita
+  kind: recomp
+  tool: Project Nativ
+  based_on: [TheLostPantheon/nativ]
+  added: 2026-12-24
 - repo: SickSartori/abyssport
   game: "Uncharted: Golden Abyss"
   platform: vita
@@ -7654,6 +7731,13 @@
   based_on: [Adolini1715/Concrete-Jungle-Decomp]
   wikidata: Q2633517
   added: 2026-11-18
+- repo: barelyagamer/rePOP-Switch
+  game: "Prince of Persia: The Sands of Time"
+  platform: xbox
+  kind: port
+  based_on: [FulGerNet/rePOP]
+  wikidata: Q715292
+  added: 2026-12-24
 - repo: FulGerNet/rePOP
   game: "Prince of Persia: The Sands of Time"
   platform: xbox
@@ -8041,6 +8125,12 @@
   kind: recomp
   tool: DirectXbox-Recomp
   added: 2026-12-03
+- repo: itouchdennis/scct-nx
+  game: "Tom Clancy's Splinter Cell: Chaos Theory"
+  platform: xbox
+  kind: recomp
+  wikidata: Q533304
+  added: 2026-12-24
 - repo: almost-drowned-rat/THPS2X-Recompiled
   game: Tony Hawk's Pro Skater 2X
   platform: xbox
@@ -9311,6 +9401,12 @@
   kind: port
   wikidata: Q1514674
   added: 2026-10-31
+- repo: mzzvxm/LARecomp
+  game: "Midnight Club: Los Angeles"
+  platform: x360
+  kind: recomp
+  wikidata: Q1514674
+  added: 2026-12-24
 - repo: robertoaraujo77/MC_LA_Recompiled
   game: "Midnight Club: Los Angeles"
   platform: x360
@@ -9541,6 +9637,12 @@
   tool: ReXGlue
   wikidata: Q3270488
   added: 2026-11-17
+- repo: Tacitts/Peggle2Recomp
+  game: Peggle 2
+  platform: x360
+  kind: recomp
+  wikidata: Q16267649
+  added: 2026-12-24
 - repo: CaiusCodes/Perfect-Dark-XBLA-PC-Recomp
   game: Perfect Dark
   platform: x360
@@ -10336,6 +10438,12 @@
   platform: pc
   kind: recomp
   added: 2026-12-03
+- repo: Plastiquewind/BatmanArkhamAsylumRecomp
+  game: "Batman: Arkham Asylum"
+  platform: pc
+  kind: recomp
+  wikidata: Q746228
+  added: 2026-12-24
 - repo: Plastiquewind/BatmanArkhamCityRecomp
   game: "Batman: Arkham City GOTY"
   platform: pc
