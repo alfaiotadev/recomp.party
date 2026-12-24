@@ -1917,6 +1917,13 @@
   kind: recomp
   wikidata: Q1506526
   added: 2026-10-31
+- repo: SomeComputerGuy/paintsplash
+  game: "Paper Mario: Color Splash"
+  platform: wiiu
+  kind: port
+  based_on: [SomeComputerGuy/paintsplash-decomp]
+  wikidata: Q23001119
+  added: 2026-12-19
 - repo: PC-PORTERS/SplatPC-Splatoon-Native-PC-Port
   game: Splatoon
   platform: wiiu
