@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:18:02.516Z",
+ "generatedAt": "2026-12-25T14:04:40.218Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -979,8 +979,9 @@
   },
   "conongnang/totk-sw2-recomp": {
    "id": "totk-sw2-recomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-25"
   },
   "cookingwithsimon/Skate1Recompiled": {
    "id": "skate1recompiled",
@@ -3721,6 +3722,11 @@
    "easy": false,
    "own": true
   },
+  "mstan/Sonic3AndKnucklesRecomp": {
+   "id": "sonic3andknucklesrecomp",
+   "easy": false,
+   "own": false
+  },
   "mstan/SonicTheHedgehog2Recomp": {
    "id": "sonicthehedgehog2recomp",
    "easy": false,
@@ -5310,6 +5316,12 @@
    "easy": false,
    "own": false
   },
+  "spacefarergames/CV64-Recomp": {
+   "id": "cv64-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-25"
+  },
   "spacestate1/albw-native": {
    "id": "albw-native",
    "easy": true,
@@ -5796,6 +5808,11 @@
   },
   "TheDoffman/timesplitters-future-perfect-pc": {
    "id": "timesplitters-future-perfect-pc",
+   "easy": false,
+   "own": false
+  },
+  "TheEvilMF/Calypso": {
+   "id": "calypso",
    "easy": false,
    "own": false
   },
@@ -6474,6 +6491,11 @@
   },
   "zer0ducksgiven/Forza-Motorsport-2-ReGPU": {
    "id": "forza-motorsport-2-regpu",
+   "easy": false,
+   "own": false
+  },
+  "zer0ducksgiven/PGR4-ReGPU": {
+   "id": "pgr4-regpu",
    "easy": false,
    "own": false
   },
