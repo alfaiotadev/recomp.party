@@ -1479,6 +1479,26 @@
   date: 2026-12-23
 - repo: UndeadObvlivion/dead-space-mobile-pc
   reason: Duplicate of the already-listed dafioram/dead-space-mobile-pc, the
-    actively-maintained Dead Space (2011) Android-to-PC port that already credits
-    this repo as its based_on upstream.
+    actively-maintained Dead Space (2011) Android-to-PC port that already
+    credits this repo as its based_on upstream.
   date: 2026-12-24
+- repo: Guernica4u/Grand-Toronto-Area6-Arhive
+  reason: This is an archive/list aggregating third-party GTA VI port projects and
+    launchers, not a playable game recompilation or source port repository
+    itself.
+  date: 2026-12-25
+- repo: phoenixd123/sh3-pc
+  reason: README describes recompiling a user's sh3.exe but provides no evidence
+    of a working static-recompilation pipeline or playable release; its claims
+    and release packaging are inconsistent and appear promotional rather than a
+    verified playable port.
+  date: 2026-12-25
+- repo: Ay1man2/Wintainium
+  reason: This is a Windows app manager/updater for emulators and tools, not a
+    game-specific static recompilation, source port, or recompiler toolchain.
+  date: 2026-12-25
+- repo: anachronic-build/anachronic
+  reason: This is a fake/malware-lure GTA VI PC 'port' repo with no legitimate
+    source code or credible build, not a real static recompilation or source
+    port.
+  date: 2026-12-25

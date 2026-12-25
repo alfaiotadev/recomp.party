@@ -276,6 +276,12 @@
   kind: recomp
   wikidata: Q1058903
   added: 2026-11-12
+- repo: mstan/SuperMarioRPGRecomp
+  game: "Super Mario RPG: Legend of the Seven Stars"
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  added: 2026-12-25
 - repo: mstan/SuperMarioWorldRecomp
   game: Super Mario World
   platform: snes
@@ -745,6 +751,13 @@
   based_on: [mariopartyrd/marioparty]
   wikidata: Q6507722
   added: 2026-10-31
+- repo: n64hub/mario-party-trinity-recomp
+  game: Mario Party
+  platform: n64
+  kind: recomp
+  based_on: [n64hub/mario-party-recomp, n64hub/mario-party-2-recomp, n64hub/mario-party-3-recomp]
+  wikidata: Q6507722
+  added: 2026-12-25
 - repo: n64hub/mario-party-2-recomp
   game: Mario Party 2
   platform: n64
@@ -3433,6 +3446,14 @@
   based_on: [UsernameFodder/pmdsky-debug]
   wikidata: Q1620555
   added: 2026-11-06
+- repo: lachateauquay/Sonic-Rush-Rescreened
+  game: Sonic Rush
+  platform: nds
+  kind: recomp
+  tool: ndsrecomp
+  based_on: [Fantasy003/rush05-recomp]
+  wikidata: Q1863895
+  added: 2026-12-25
 - repo: dguillot-gh/phantom-hourglass-recomp
   game: "The Legend of Zelda: Phantom Hourglass"
   platform: nds
@@ -3844,6 +3865,13 @@
   tool: QilinRecomp
   wikidata: Q1431340
   added: 2026-12-12
+- repo: Mcm190/ProjectJusticeRecomp
+  game: Project Justice
+  platform: dc
+  kind: recomp
+  tool: dreamcomp
+  wikidata: Q2454348
+  added: 2026-12-25
 - repo: sonicfreak1337/SARecomp
   game: Sonic Adventure
   platform: dc
@@ -7202,6 +7230,13 @@
   kind: recomp
   wikidata: Q2630705
   added: 2026-11-03
+- repo: Mcm190/CrazyTaxi3Recomp
+  game: "Crazy Taxi 3: High Roller"
+  platform: xbox
+  kind: recomp
+  tool: Dukebox
+  wikidata: Q2431192
+  added: 2026-12-25
 - repo: Atecep/Crimson-Sea-PC-Port
   game: Crimson Sea
   platform: xbox
@@ -7843,6 +7878,13 @@
   tool: xboxrecomp
   wikidata: Q2539517
   added: 2026-11-16
+- repo: jeremybris/Splashdown-Recompiled
+  game: Splashdown
+  platform: xbox
+  kind: recomp
+  tool: XboxXBERecomp
+  wikidata: Q7578398
+  added: 2026-12-25
 - repo: itouchdennis/scda-nx
   game: "Splinter Cell: Double Agent"
   platform: xbox
@@ -8537,6 +8579,14 @@
   tool: ReXGlue
   wikidata: Q2940420
   added: 2026-12-13
+- repo: rashevskyv/cvhd-recomp
+  game: "Castlevania: Harmony of Despair"
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  based_on: [rexglue/rexglue-sdk]
+  wikidata: Q2761773
+  added: 2026-12-25
 - repo: Wrexxial/HarmonyRecomp
   game: "Castlevania: Harmony of Despair"
   platform: x360
@@ -8770,6 +8820,14 @@
   tool: ReXGlue
   wikidata: Q25403328
   added: 2026-12-03
+- repo: dfdx047/Dragon-Burst
+  game: "Dragon Ball Z: Burst Limit"
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  based_on: [iExplosiveRage/DBZ-Burst-Limit-Recompiled]
+  wikidata: Q2447113
+  added: 2026-12-25
 - repo: iExplosiveRage/DBZ-Burst-Limit-Recompiled
   game: "Dragon Ball Z: Burst Limit"
   platform: x360
@@ -8951,6 +9009,12 @@
   tool: ReXGlue
   wikidata: Q83843
   added: 2026-10-28
+- repo: KazekiKitten/fh1-nx
+  game: Forza Horizon
+  platform: x360
+  kind: port
+  wikidata: Q83843
+  added: 2026-12-25
 - repo: arcanite24/lavender-shift
   game: Forza Horizon 2
   platform: x360
@@ -9157,6 +9221,13 @@
   tool: ReXGlue
   wikidata: Q4039700
   added: 2026-11-14
+- repo: rashevskyv/guardian-heroes-recomp-public
+  game: Guardian Heroes
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  wikidata: Q2169010
+  added: 2026-12-25
 - repo: ElGuslml/GH5Recomp
   game: Guitar Hero 5
   platform: x360
@@ -10267,6 +10338,14 @@
   based_on: [zolaware/reblue]
   wikidata: Q1191816
   added: 2026-11-01
+- repo: dzepdzep/wwe13-recomp-android
+  game: WWE '13
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  based_on: [PromethenDev/wwe13-recomp]
+  wikidata: Q1339155
+  added: 2026-12-25
 - repo: PromethenDev/wwe13-recomp
   game: WWE '13
   platform: x360
@@ -10659,6 +10738,12 @@
   kind: port
   wikidata: Q474573
   added: 2026-11-18
+- repo: ElKiro1311/ffpr-recompiled
+  game: Final Fantasy Pixel Remaster
+  platform: pc
+  kind: recomp
+  wikidata: Q110492126
+  added: 2026-12-25
 - repo: GeigeeTech/AtmaRecomp
   game: FINAL FANTASY VI
   platform: pc
@@ -10773,6 +10858,13 @@
   kind: recomp
   wikidata: Q2450
   added: 2026-11-03
+- repo: yoshisuga/IndianaJones-TGC-Recomp
+  game: Indiana Jones and the Great Circle
+  platform: pc
+  kind: recomp
+  tool: Recomp-Framework
+  wikidata: Q124312399
+  added: 2026-12-25
 - repo: saulob/jurassic-park-trespasser-recomp
   game: "Jurassic Park: Trespasser"
   platform: pc
