@@ -281,6 +281,7 @@
   platform: snes
   kind: recomp
   tool: snesrecomp
+  wikidata: Q1063119
   added: 2026-12-25
 - repo: mstan/SuperMarioWorldRecomp
   game: Super Mario World
@@ -757,6 +758,7 @@
   kind: recomp
   based_on: [n64hub/mario-party-recomp, n64hub/mario-party-2-recomp, n64hub/mario-party-3-recomp]
   wikidata: Q6507722
+  note: Mario Party 1, 2 and 3 played as one game, built on n64hub's three static recompilations.
   added: 2026-12-25
 - repo: n64hub/mario-party-2-recomp
   game: Mario Party 2
@@ -8823,7 +8825,7 @@
 - repo: dfdx047/Dragon-Burst
   game: "Dragon Ball Z: Burst Limit"
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   based_on: [iExplosiveRage/DBZ-Burst-Limit-Recompiled]
   wikidata: Q2447113
@@ -9012,7 +9014,7 @@
 - repo: KazekiKitten/fh1-nx
   game: Forza Horizon
   platform: x360
-  kind: port
+  kind: recomp
   wikidata: Q83843
   added: 2026-12-25
 - repo: arcanite24/lavender-shift
@@ -9224,7 +9226,7 @@
 - repo: rashevskyv/guardian-heroes-recomp-public
   game: Guardian Heroes
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   wikidata: Q2169010
   added: 2026-12-25
@@ -10743,6 +10745,7 @@
   platform: pc
   kind: recomp
   wikidata: Q110492126
+  note: Ports all six Final Fantasy Pixel Remaster games (I–VI) to Android in one app.
   added: 2026-12-25
 - repo: GeigeeTech/AtmaRecomp
   game: FINAL FANTASY VI
@@ -11130,6 +11133,13 @@
   kind: recomp
   wikidata: Q391468
   added: 2026-11-15
+- repo: phoenixd123/sh3-pc
+  game: Silent Hill 3
+  platform: pc
+  kind: recomp
+  based_on: [cutarev/sh3-nx]
+  wikidata: Q837338
+  added: 2026-12-25
 - repo: cosmo-jar/Singularity-recompiled
   game: Singularity
   platform: pc
