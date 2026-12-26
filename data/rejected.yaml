@@ -1518,3 +1518,23 @@
   reason: This is an HLE 3DS emulator/runtime (with optional AOT via 3dsrecomp),
     not a game-specific static recompilation or source port.
   date: 2026-12-26
+- repo: whovian64/pocket-native
+  reason: A fork of the rejected zakuro HLE 3DS emulator, repackaged as a general
+    multi-game 3DS recompilation runtime for Linux handhelds, not a game-specific
+    port.
+  date: 2026-12-26
+- repo: seedds/nxnative
+  reason: A general Nintendo Switch/Switch 2 static-recompilation toolchain and
+    Horizon HLE host that packs arbitrary user-supplied games into Mac/iOS apps,
+    not a game-specific port.
+  date: 2026-12-26
+- repo: igawa6/peanuts-native
+  reason: A general Switch-on-Android build-your-own-port runtime (nxnative
+    family) for arbitrary games, not a game-specific static recompilation or
+    source port.
+  date: 2026-12-26
+- repo: moralesrenzo31-dot/DantesInferno-Android
+  reason: A fork of an existing Dante's Inferno Android port
+    (vladector/Dantes-inferno-Android), downstream of the already-listed
+    florinp93/hells-gate-recomp, not an independent recompilation.
+  date: 2026-12-26

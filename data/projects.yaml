@@ -123,7 +123,7 @@
 - repo: rages4calm/BreathOfFire2SNESRecomp
   game: Breath of Fire II
   platform: snes
-  kind: port
+  kind: recomp
   tool: snesrecomp
   wikidata: Q2414743
   added: 2026-12-26
@@ -3023,7 +3023,7 @@
   game: "The Legend of Zelda: Ocarina of Time"
   platform: switch2
   kind: port
-  wikidata: Q213911
+  wikidata: Q140140365
   added: 2026-12-26
 - repo: NotRexed/Hookshot
   game: "The Legend of Zelda: Ocarina of Time"
@@ -3576,13 +3576,6 @@
   kind: recomp
   wikidata: Q30897883
   added: 2026-11-12
-- repo: whovian64/pocket-native
-  game: multi
-  platform: 3ds
-  kind: recomp
-  tool: 3dsrecomp
-  based_on: [fearkov/zakuro, fearkov/3dsrecomp]
-  added: 2026-12-26
 - repo: Okxmir/new-super-mario-bros-2-recompiled
   game: New Super Mario Bros. 2
   platform: 3ds
@@ -5748,7 +5741,7 @@
 - repo: Isaaki87/Tekken5NativeRecomp
   game: Tekken 5
   platform: ps2
-  kind: port
+  kind: recomp
   wikidata: Q1052488
   added: 2026-12-26
 - repo: adanft/TekkenTagDecomp
@@ -8521,7 +8514,7 @@
 - repo: linkssy2/Bodycount-More-Bodies-Edition
   game: Bodycount
   platform: x360
-  kind: port
+  kind: recomp
   tool: XenonRecomp
   based_on: [TGP482/Xbox360XEXRecomp]
   wikidata: Q4936996
@@ -8782,13 +8775,6 @@
   tool: ReXGlue
   wikidata: Q2299857
   added: 2026-10-28
-- repo: moralesrenzo31-dot/DantesInferno-Android
-  game: Dante's Inferno
-  platform: x360
-  kind: port
-  tool: ReXGlue
-  wikidata: Q2299857
-  added: 2026-12-26
 - repo: dfdx047/Bonfire
   game: "Dark Souls & Dark Souls II: Scholar of the First Sin"
   platform: x360
@@ -10405,8 +10391,9 @@
 - repo: BlashtedPC/Uno-2006-Xbox-360-Recompilation
   game: UNO
   platform: x360
-  kind: port
+  kind: recomp
   tool: XenonRecomp/ReXGlue
+  wikidata: Q7897207
   added: 2026-12-26
 - repo: sp00nznet/vig8
   game: Vigilante 8 Arcade
