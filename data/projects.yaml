@@ -120,6 +120,19 @@
   based_on: [RetroPortingToolKit/snesrecomp]
   wikidata: Q2532658
   added: 2026-12-21
+- repo: rages4calm/BreathOfFire2SNESRecomp
+  game: Breath of Fire II
+  platform: snes
+  kind: port
+  tool: snesrecomp
+  wikidata: Q2414743
+  added: 2026-12-26
+- repo: TemplarServant/BelthasarProject
+  game: Chrono Trigger
+  platform: snes
+  kind: port
+  wikidata: Q761815
+  added: 2026-12-26
 - repo: jeff-strutb/aladdinsvhc
   game: Disney's Aladdin
   platform: snes
@@ -1773,6 +1786,13 @@
   kind: recomp
   wikidata: Q2421213
   added: 2026-11-16
+- repo: Qilin1066/PunchOutWii--QilinRecomp
+  game: Punch-Out!!
+  platform: wii
+  kind: recomp
+  tool: QilinRecomp
+  wikidata: Q3180421
+  added: 2026-12-26
 - repo: PotatoRecomp/RE4Wii-Android
   game: "Resident Evil 4: Wii Edition"
   platform: wii
@@ -1845,6 +1865,13 @@
   based_on: [SMGCommunity/Petari]
   wikidata: Q170489
   added: 2026-10-31
+- repo: Im-Monee/galaxyctr-beta
+  game: Super Mario Galaxy
+  platform: wii
+  kind: port
+  based_on: [SMGCommunity/Petari]
+  wikidata: Q170489
+  added: 2026-12-26
 - repo: keepvaibin/nebula
   game: Super Mario Galaxy
   platform: wii
@@ -2992,6 +3019,12 @@
   tool: nxnative
   wikidata: Q140140365
   added: 2026-11-09
+- repo: EddizEge/AnkaNative
+  game: "The Legend of Zelda: Ocarina of Time"
+  platform: switch2
+  kind: port
+  wikidata: Q213911
+  added: 2026-12-26
 - repo: NotRexed/Hookshot
   game: "The Legend of Zelda: Ocarina of Time"
   platform: switch2
@@ -3543,6 +3576,13 @@
   kind: recomp
   wikidata: Q30897883
   added: 2026-11-12
+- repo: whovian64/pocket-native
+  game: multi
+  platform: 3ds
+  kind: recomp
+  tool: 3dsrecomp
+  based_on: [fearkov/zakuro, fearkov/3dsrecomp]
+  added: 2026-12-26
 - repo: Okxmir/new-super-mario-bros-2-recompiled
   game: New Super Mario Bros. 2
   platform: 3ds
@@ -4058,6 +4098,13 @@
   tool: psxrecomp
   wikidata: Q2909732
   added: 2026-11-17
+- repo: rages4calm/BreathOfFire3PSXRecomp
+  game: Breath of Fire III
+  platform: ps1
+  kind: recomp
+  tool: psxrecomp
+  wikidata: Q2302461
+  added: 2026-12-26
 - repo: PeriBluGaming/BugsBunnyLostinTimeRecomp
   game: "Bugs Bunny: Lost in Time"
   platform: ps1
@@ -5195,6 +5242,14 @@
   kind: port
   wikidata: Q2289776
   added: 2026-12-13
+- repo: Squall1904/ffx-recomp
+  game: Final Fantasy X
+  platform: ps2
+  kind: recomp
+  tool: ps2-native-recomp
+  based_on: [exoteric33/ps2-native-recomp]
+  wikidata: Q223381
+  added: 2026-12-26
 - repo: KevinL50-sysadmin/F1-06-PC
   game: Formula One 06
   platform: ps2
@@ -5690,6 +5745,12 @@
   tool: IronGS
   wikidata: Q1073511
   added: 2026-12-16
+- repo: Isaaki87/Tekken5NativeRecomp
+  game: Tekken 5
+  platform: ps2
+  kind: port
+  wikidata: Q1052488
+  added: 2026-12-26
 - repo: adanft/TekkenTagDecomp
   game: Tekken Tag Tournament
   platform: ps2
@@ -5971,6 +6032,13 @@
   tool: ps3recomp
   wikidata: Q2298167
   added: 2026-11-12
+- repo: FrankHardman/Recompiled-At-Dawn
+  game: "God of War: Origins Collection"
+  platform: ps3
+  kind: recomp
+  tool: ps3recomp
+  wikidata: Q11682149
+  added: 2026-12-26
 - repo: mathewdouglas/Project-Tourline-5
   game: Gran Turismo 5
   platform: ps3
@@ -7803,6 +7871,13 @@
   based_on: [TGP482/XboxXBERecomp]
   wikidata: Q1814366
   added: 2026-11-26
+- repo: apexJCL/quantum-redshift-recomp
+  game: Quantum Redshift
+  platform: xbox
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q3927068
+  added: 2026-12-26
 - repo: Mortify7612/RallisportChallenge2-decomp
   game: RalliSport Challenge 2
   platform: xbox
@@ -8443,6 +8518,14 @@
   based_on: [ChanseyIsTheBest/renut_nx_ultimate_base]
   wikidata: Q886391
   added: 2026-11-24
+- repo: linkssy2/Bodycount-More-Bodies-Edition
+  game: Bodycount
+  platform: x360
+  kind: port
+  tool: XenonRecomp
+  based_on: [TGP482/Xbox360XEXRecomp]
+  wikidata: Q4936996
+  added: 2026-12-26
 - repo: james2doyle/borderlands-2-android-recomp
   game: Borderlands 2
   platform: x360
@@ -8602,6 +8685,13 @@
   kind: recomp
   wikidata: Q2007022
   added: 2026-10-28
+- repo: psyrax/child-of-eden-recomp
+  game: Child of Eden
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1072735
+  added: 2026-12-26
 - repo: ReRevvedRecomp/rerevved
   game: Civilization Revolution
   platform: x360
@@ -8692,6 +8782,13 @@
   tool: ReXGlue
   wikidata: Q2299857
   added: 2026-10-28
+- repo: moralesrenzo31-dot/DantesInferno-Android
+  game: Dante's Inferno
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  wikidata: Q2299857
+  added: 2026-12-26
 - repo: dfdx047/Bonfire
   game: "Dark Souls & Dark Souls II: Scholar of the First Sin"
   platform: x360
@@ -9907,6 +10004,13 @@
   kind: recomp
   wikidata: Q288596
   added: 2026-10-28
+- repo: 5C8/sk8pcport
+  game: Skate
+  platform: x360
+  kind: port
+  based_on: [zombiedestroyer29/skate-decomp]
+  wikidata: Q1517141
+  added: 2026-12-26
 - repo: cookingwithsimon/Skate1Recompiled
   game: Skate
   platform: x360
@@ -10298,6 +10402,12 @@
   tool: ReXGlue
   wikidata: Q595474
   added: 2026-11-04
+- repo: BlashtedPC/Uno-2006-Xbox-360-Recompilation
+  game: UNO
+  platform: x360
+  kind: port
+  tool: XenonRecomp/ReXGlue
+  added: 2026-12-26
 - repo: sp00nznet/vig8
   game: Vigilante 8 Arcade
   platform: x360
@@ -10555,6 +10665,12 @@
   kind: recomp
   wikidata: Q791569
   added: 2026-12-09
+- repo: h4570/openbeach
+  game: Beach Life
+  platform: pc
+  kind: port
+  wikidata: Q4875729
+  added: 2026-12-26
 - repo: phys-winner/pc_decomp_bs1
   game: BioShock
   platform: pc

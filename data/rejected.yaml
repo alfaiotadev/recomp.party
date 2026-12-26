@@ -1495,3 +1495,26 @@
   reason: A standalone fork of larp, a general Xbox Series compatibility layer
     (VODKA lineage), not a game-specific GTA VI recompilation or source port.
   date: 2026-12-25
+- repo: recompdev/tequila
+  reason: This is a Windows D3D12 compatibility/runtime launcher for a console
+    game, not a static recompilation or source port that reimplements the game
+    natively.
+  date: 2026-12-26
+- repo: PortsMaster/PortMaster-GUI
+  reason: PortMaster-GUI is a launcher/frontend for downloading and managing
+    ports, not a game-specific static recompilation or source port itself.
+  date: 2026-12-26
+- repo: K1rAQu/Machlator
+  reason: This is a macOS-on-Android compatibility/translation layer for multiple
+    games, not a game-specific static recompilation or source port and not a
+    recompiler toolchain for such projects.
+  date: 2026-12-26
+- repo: mamcjr/Swap2-Native
+  reason: This is an APK-based Android compatibility layer/emulation-style runner
+    for Switch 2 games, not a game-specific static recompilation or source port
+    that belongs on recomp.party.
+  date: 2026-12-26
+- repo: fearkov/zakuro
+  reason: This is an HLE 3DS emulator/runtime (with optional AOT via 3dsrecomp),
+    not a game-specific static recompilation or source port.
+  date: 2026-12-26
