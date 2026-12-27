@@ -264,6 +264,13 @@
   based_on: [RetroPortingToolKit/snesrecomp, RetroPortingToolKit/recomp-ui]
   wikidata: Q958761
   added: 2026-11-20
+- repo: devberry-m/pascal
+  game: Shin Megami Tensei
+  platform: snes
+  kind: recomp
+  tool: snesrecomp
+  wikidata: Q1061937
+  added: 2026-12-27
 - repo: jeff-strutb/stuntracefx
   game: Stunt Race FX
   platform: snes
@@ -565,6 +572,13 @@
   tool: N64Recomp
   wikidata: Q841712
   added: 2026-10-28
+- repo: sholdee/conker-decomp
+  game: Conker's Bad Fur Day
+  platform: n64
+  kind: port
+  based_on: [mkst/conker]
+  wikidata: Q841712
+  added: 2026-12-27
 - repo: akratch/goldenballoon
   game: Diddy Kong Racing
   platform: n64
@@ -1914,6 +1928,12 @@
   kind: recomp
   wikidata: Q2556692
   added: 2026-12-06
+- repo: thebradshaw/laststory-native
+  game: The Last Story
+  platform: wii
+  kind: recomp
+  wikidata: Q1780896
+  added: 2026-12-27
 - repo: Apolinario-coder/SkyRecomp
   game: "The Legend of Zelda: Skyward Sword"
   platform: wii
@@ -1940,6 +1960,12 @@
   kind: recomp
   wikidata: Q1200921
   added: 2026-11-14
+- repo: youlaX/sports-collection-nx
+  game: Wii Sports
+  platform: wii
+  kind: recomp
+  wikidata: Q71936
+  added: 2026-12-27
 
 # --- Wii U -----------------------------------------------------------------------
 - repo: SideKickSpam/devils-third-recomp
@@ -2191,6 +2217,12 @@
   based_on: [peiikai/LASRecomp]
   wikidata: Q126723063
   added: 2026-12-11
+- repo: patrickksmdev/echo-recomp
+  game: Final Fantasy Resonance
+  platform: switch
+  kind: recomp
+  wikidata: Q140139957
+  added: 2026-12-27
 - repo: imalti0r/Rengage
   game: Fire Emblem Engage
   platform: switch
@@ -2818,6 +2850,12 @@
   kind: recomp
   wikidata: Q130729158
   added: 2026-11-01
+- repo: kirianL/CraftedRecomp
+  game: Yoshi's Crafted World
+  platform: switch
+  kind: recomp
+  wikidata: Q30612356
+  added: 2026-12-27
 
 # --- Switch 2 --------------------------------------------------------------------
 - repo: Cloudiny/dkb-ps5-recomp
@@ -3495,6 +3533,13 @@
   kind: recomp
   wikidata: Q657710
   added: 2026-11-26
+- repo: LinkFarore/PH-PC-Recomp
+  game: "The Legend of Zelda: Phantom Hourglass"
+  platform: nds
+  kind: recomp
+  based_on: [zeldaret/ph]
+  wikidata: Q657710
+  added: 2026-12-27
 - repo: dguillot-gh/spirit-tracks-recomp
   game: "The Legend of Zelda: Spirit Tracks"
   platform: nds
@@ -3893,6 +3938,12 @@
   kind: recomp
   wikidata: Q3128995
   added: 2026-12-10
+- repo: djultra64/UMVC2
+  game: "Marvel vs. Capcom 2: New Age of Heroes"
+  platform: dc
+  kind: port
+  wikidata: Q383700
+  added: 2026-12-27
 - repo: Qilin1066/MetropolisStreetRacer--QilinRecomp
   game: Metropolis Street Racer
   platform: dc
@@ -5183,6 +5234,12 @@
   kind: recomp
   wikidata: Q1837400
   added: 2026-12-10
+- repo: K1ngst0m/Bianca
+  game: Dragon Quest V
+  platform: ps2
+  kind: port
+  wikidata: Q2309271
+  added: 2026-12-27
 - repo: Sinan-Karakaya/DQ8-Recompiled
   game: "Dragon Quest VIII: Journey of the Cursed King"
   platform: ps2
@@ -5218,6 +5275,12 @@
   kind: recomp
   wikidata: Q5402686
   added: 2026-12-11
+- repo: daveleone/eternal-ring-recomp
+  game: Eternal Ring
+  platform: ps2
+  kind: recomp
+  wikidata: Q5402691
+  added: 2026-12-27
 - repo: Mikompilation/MikuPan
   game: Fatal Frame
   platform: ps2
@@ -6716,6 +6779,13 @@
   based_on: [imnotsharingmyname/pcportastrobot]
   wikidata: Q96240949
   added: 2026-12-06
+- repo: satperm/boletarian-apple
+  game: Demon's Souls
+  platform: ps5
+  kind: recomp
+  based_on: [SulphurS16/Regaliant]
+  wikidata: Q1153708
+  added: 2026-12-27
 - repo: SulphurS16/Regaliant
   game: Demon's Souls (2020)
   platform: ps5
@@ -6803,6 +6873,13 @@
   based_on: [Rhalekey/psprecomp]
   wikidata: Q5681883
   added: 2026-12-07
+- repo: notsaggs/LittleBigRecomp
+  game: LittleBigPlanet
+  platform: psp
+  kind: recomp
+  tool: psprecomp
+  wikidata: Q282548
+  added: 2026-12-27
 - repo: DoubleARepos/PettonRecomp
   game: LocoRoco
   platform: psp
@@ -7463,6 +7540,12 @@
   based_on: [abilliontokens/XboxXBERecomp]
   wikidata: Q5222288
   added: 2026-12-03
+- repo: 760hdz-creator/Project-Gauntlet
+  game: "Gauntlet: Dark Legacy"
+  platform: xbox
+  kind: recomp
+  wikidata: Q2084001
+  added: 2026-12-27
 - repo: rafaelkenedy/genma-recomp
   game: Genma Onimusha
   platform: xbox
@@ -8270,6 +8353,13 @@
   tool: xboxrecomp
   wikidata: Q2389052
   added: 2026-11-05
+- repo: phobos665/turok-evolution-recomp
+  game: "Turok: Evolution"
+  platform: xbox
+  kind: recomp
+  tool: XboxRecomp
+  wikidata: Q2389052
+  added: 2026-12-27
 - repo: ClydeyEXE/uc2-recomp
   game: "Unreal Championship 2: The Liandri Conflict"
   platform: xbox
@@ -8596,6 +8686,13 @@
   kind: recomp
   wikidata: Q380918
   added: 2026-11-04
+- repo: yassinsolim/bo2-recomp
+  game: "Call of Duty: Black Ops II"
+  platform: x360
+  kind: recomp
+  tool: XenonRecomp
+  wikidata: Q380918
+  added: 2026-12-27
 - repo: arieco57/bo3-recomp
   game: "Call of Duty: Black Ops III"
   platform: x360
@@ -10670,6 +10767,12 @@
   kind: recomp
   wikidata: Q4943319
   added: 2026-12-17
+- repo: Charliebear31/borderlands2-vr-standalone
+  game: Borderlands 2 VR
+  platform: pc
+  kind: port
+  wikidata: Q118112729
+  added: 2026-12-27
 - repo: kerokline/BreathOfFire3PCPort
   game: Breath of Fire III
   platform: pc
@@ -10977,6 +11080,12 @@
   kind: recomp
   wikidata: Q1299587
   added: 2026-11-24
+- repo: ukoproductions/Left4Dead2Vita
+  game: Left 4 Dead 2
+  platform: pc
+  kind: port
+  wikidata: Q472909
+  added: 2026-12-27
 - repo: ttom795/LMS_Android
   game: LEGO Marvel Super Heroes
   platform: pc
@@ -11656,6 +11765,12 @@
   platform: arcade
   kind: recomp
   added: 2026-11-10
+- repo: laphlaw/killer-instinct
+  game: Killer Instinct
+  platform: arcade
+  kind: recomp
+  wikidata: Q973459
+  added: 2026-12-27
 - repo: thefixinhixon/UltraCombo
   game: Killer Instinct (arcade) / Killer Instinct 2
   platform: arcade
@@ -11711,6 +11826,13 @@
   kind: port
   wikidata: Q135061283
   added: 2026-11-10
+- repo: davidptrssvea/OutRun-2-SP-SDX-Recomp
+  game: OutRun 2 SP
+  platform: arcade
+  kind: recomp
+  tool: lindberghrecomp
+  based_on: [lialan/lindberghrecomp]
+  added: 2026-12-27
 - repo: cheviman/outrunners-port
   game: OutRunners
   platform: arcade
