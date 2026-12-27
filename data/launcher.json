@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:21:37.580Z",
+ "generatedAt": "2026-12-27T22:31:47.065Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -603,11 +603,6 @@
   },
   "BeyondTomrrow/2K5Remade": {
    "id": "2k5remade",
-   "easy": false,
-   "own": false
-  },
-  "BigDaddyJRich/hctp-recomp": {
-   "id": "hctp-recomp",
    "easy": false,
    "own": false
   },
@@ -4527,7 +4522,7 @@
   "portingpete/Saros-Recomp": {
    "id": "saros-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "portingpete/The-Darkness-Recomp": {
    "id": "the-darkness-recomp",
@@ -5490,8 +5485,9 @@
   },
   "Spicywonda/castlevania-chronicles-recomp": {
    "id": "castlevania-chronicles-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-27"
   },
   "spita90/konami-viper-recomp": {
    "id": "konami-viper-recomp",
@@ -6469,11 +6465,6 @@
   },
   "wwesun2000/PN03-WinPort": {
    "id": "pn03-winport",
-   "easy": false,
-   "own": false
-  },
-  "Wyrelade/DW2-PC": {
-   "id": "dw2-pc",
    "easy": false,
    "own": false
   },
