@@ -848,6 +848,12 @@
   tool: N64Recomp
   wikidata: Q2562893
   added: 2026-10-28
+- repo: mr-finster/miyoo64
+  game: N64 games on the Miyoo Mini
+  platform: n64
+  kind: port
+  note: 24 N64 games (Super Mario 64, Ocarina of Time, GoldenEye 007, Perfect Dark, Mario Kart 64 and more) as native Miyoo Mini ports, built from the decompilation projects and N64Recomp. Bring your own ROMs.
+  added: 2026-12-27
 - repo: 8bitninja64/HangtimeRecomp
   game: NBA Hangtime
   platform: n64
@@ -1961,10 +1967,11 @@
   wikidata: Q1200921
   added: 2026-11-14
 - repo: youlaX/sports-collection-nx
-  game: Wii Sports
+  game: Wii Sports / Wii Sports Resort
   platform: wii
   kind: recomp
   wikidata: Q71936
+  note: Wii Sports and Wii Sports Resort as one Switch homebrew, built from your own discs.
   added: 2026-12-27
 
 # --- Wii U -----------------------------------------------------------------------
@@ -3942,6 +3949,7 @@
   game: "Marvel vs. Capcom 2: New Age of Heroes"
   platform: dc
   kind: port
+  based_on: [gibletto/mvc2-naomi-dc]
   wikidata: Q383700
   added: 2026-12-27
 - repo: Qilin1066/MetropolisStreetRacer--QilinRecomp
@@ -5237,7 +5245,7 @@
 - repo: K1ngst0m/Bianca
   game: Dragon Quest V
   platform: ps2
-  kind: port
+  kind: recomp
   wikidata: Q2309271
   added: 2026-12-27
 - repo: Sinan-Karakaya/DQ8-Recompiled
@@ -10770,7 +10778,7 @@
 - repo: Charliebear31/borderlands2-vr-standalone
   game: Borderlands 2 VR
   platform: pc
-  kind: port
+  kind: recomp
   wikidata: Q118112729
   added: 2026-12-27
 - repo: kerokline/BreathOfFire3PCPort
@@ -11832,6 +11840,7 @@
   kind: recomp
   tool: lindberghrecomp
   based_on: [lialan/lindberghrecomp]
+  wikidata: Q2633382
   added: 2026-12-27
 - repo: cheviman/outrunners-port
   game: OutRunners
