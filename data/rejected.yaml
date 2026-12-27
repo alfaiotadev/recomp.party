@@ -1520,8 +1520,8 @@
   date: 2026-12-26
 - repo: whovian64/pocket-native
   reason: A fork of the rejected zakuro HLE 3DS emulator, repackaged as a general
-    multi-game 3DS recompilation runtime for Linux handhelds, not a game-specific
-    port.
+    multi-game 3DS recompilation runtime for Linux handhelds, not a
+    game-specific port.
   date: 2026-12-26
 - repo: seedds/nxnative
   reason: A general Nintendo Switch/Switch 2 static-recompilation toolchain and
@@ -1538,3 +1538,15 @@
     (vladector/Dantes-inferno-Android), downstream of the already-listed
     florinp93/hells-gate-recomp, not an independent recompilation.
   date: 2026-12-26
+- repo: raparici/BigMig-Emu68A9
+  reason: The repository is an FPGA core/emulator for the Amiga system, not a
+    game-specific static recompilation or source port.
+  date: 2026-12-27
+- repo: catallo/pinedra-gpu
+  reason: It is an FPGA 3D GPU core, driver, and SDK for MiSTer, not a game source
+    port or recompilation tool.
+  date: 2026-12-27
+- repo: anarqz/MKWRecompMP
+  reason: This repository is a mod for mkw-recomp, not a standalone static
+    recompilation or source port; mods are excluded per guidelines.
+  date: 2026-12-27
