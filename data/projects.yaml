@@ -3060,7 +3060,7 @@
 - repo: STS78721/WildWinds
   game: "The Legend of Zelda: Breath of the Wild"
   platform: switch2
-  kind: port
+  kind: recomp
   wikidata: Q17185964
   added: 2026-12-28
 - repo: dsi-hub/HookLink
@@ -3431,7 +3431,8 @@
 - repo: GoldieLeGenie/DQV-Recompiled
   game: "Dragon Quest V: Hand of the Heavenly Bride"
   platform: nds
-  kind: recomp
+  kind: port
+  wikidata: Q2309271
   added: 2026-12-28
 - repo: JonathanDC64/FFCCEOT-Recomp
   game: "Final Fantasy Crystal Chronicles: Echoes of Time"
@@ -3966,7 +3967,7 @@
 - repo: edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix
   game: Metropolis Street Racer
   platform: dc
-  kind: port
+  kind: recomp
   tool: dreamcomp
   based_on: [cherryduck/dreamcomp]
   wikidata: Q1431340
@@ -4901,7 +4902,7 @@
 - repo: astromen2009/Syphon-Filter-3-pc-port
   game: Syphon Filter 3
   platform: ps1
-  kind: port
+  kind: recomp
   wikidata: Q692320
   added: 2026-12-28
 - repo: FishB0nes98/Tekken3Recompiled
@@ -6407,9 +6408,9 @@
   wikidata: Q2287952
   added: 2026-12-02
 - repo: Simon3Sarkis/twisted-metal-2012-pc-recomp
-  game: Twisted Metal
+  game: Twisted Metal (2012)
   platform: ps3
-  kind: port
+  kind: recomp
   wikidata: Q2982122
   added: 2026-12-28
 - repo: TheEvilMF/Calypso
@@ -7673,7 +7674,8 @@
 - repo: Atecep/Headhunter-Redemption-PC-Port
   game: "Headhunter: Redemption"
   platform: xbox
-  kind: port
+  kind: recomp
+  tool: XBER-Cross
   wikidata: Q5689598
   added: 2026-12-28
 - repo: dalves408/hunter-redeemer-recomp
@@ -9385,7 +9387,7 @@
 - repo: rauwman/vector-evolved
   game: "Geometry Wars: Retro Evolved 2"
   platform: x360
-  kind: port
+  kind: recomp
   tool: XenonRecomp
   wikidata: Q5535519
   added: 2026-12-28
@@ -9764,7 +9766,7 @@
 - repo: DevZer0D4Y/MCX360-EDITION
   game: "Minecraft: Xbox 360 Edition"
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   wikidata: Q135427390
   added: 2026-12-28
@@ -11890,7 +11892,8 @@
 - repo: deaconblue5/GunRun
   game: Metal Slug series
   platform: arcade
-  kind: port
+  kind: recomp
+  note: Metal Slug 1, 2, 2 Turbo, X, 3, 4, 5, 6 and XX recompiled into native PC programs in one launcher.
   added: 2026-12-28
 - repo: PocketLucho/MORTALKOMBAT-RECOMP
   game: Mortal Kombat
