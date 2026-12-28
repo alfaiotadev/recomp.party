@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:53:31.324Z",
+ "generatedAt": "2026-12-28T18:58:47.877Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -100,8 +100,9 @@
   },
   "abdiCobos/DivaExtendRecomp": {
    "id": "divaextendrecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-28"
   },
   "abilliontokens/bustinout-recomp": {
    "id": "bustinout-recomp",
@@ -428,8 +429,9 @@
   },
   "arelkair/wiiparty-recomp": {
    "id": "wiiparty-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-28"
   },
   "arieco57/bo3-recomp": {
    "id": "bo3-recomp",
@@ -482,6 +484,11 @@
    "easy": false,
    "own": false
   },
+  "astromen2009/Syphon-Filter-3-pc-port": {
+   "id": "syphon-filter-3-pc-port",
+   "easy": false,
+   "own": false
+  },
   "Atecep/50Cent-Bulletproof-PC-Port": {
    "id": "50cent-bulletproof-pc-port",
    "easy": true,
@@ -493,6 +500,12 @@
    "easy": true,
    "own": true,
    "since": "2026-12-17"
+  },
+  "Atecep/Headhunter-Redemption-PC-Port": {
+   "id": "headhunter-redemption-pc-port",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-27"
   },
   "Awakenchan/LanternEngine": {
    "id": "lanternengine",
@@ -1434,6 +1447,12 @@
    "own": true,
    "since": "2026-12-10"
   },
+  "DraftmanCorp/Quantum-Redshift-Recompiled": {
+   "id": "quantum-redshift",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-22"
+  },
   "Drakfix/MML_Modernization-Project": {
    "id": "mml-modernization-project",
    "easy": true,
@@ -1496,6 +1515,12 @@
    "id": "valkyrierecomp",
    "easy": false,
    "own": false
+  },
+  "edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix": {
+   "id": "metropolis-street-racer-hd-pc-port-by-edremix",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "efm-games/scarface-recomp": {
    "id": "scarface-recomp",
@@ -1636,8 +1661,9 @@
   },
   "EtherAura/xenogears-pc": {
    "id": "xenogears-pc-2",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-28"
   },
   "ezdahmad/FifaStreet_2": {
    "id": "fifastreet-2",
@@ -2401,6 +2427,11 @@
    "own": true,
    "since": "2026-12-18"
   },
+  "isledecomp/isle-portable": {
+   "id": "isle-portable",
+   "easy": false,
+   "own": false
+  },
   "itar3/Fable2RecompMac": {
    "id": "fable2recompmac",
    "easy": false,
@@ -2864,8 +2895,9 @@
   },
   "kirby1237/PaRappaTheRapperRecomp": {
    "id": "parappatherapperrecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-28"
   },
   "klorfmorf/Goemon64Recomp": {
    "id": "goemon64recomp",
@@ -3109,6 +3141,11 @@
    "easy": false,
    "own": false
   },
+  "LUUKASR1/disgaea3-absence-of-justice-recomp": {
+   "id": "disgaea3-absence-of-justice-recomp",
+   "easy": false,
+   "own": false
+  },
   "LuvAbyss/B3-Express": {
    "id": "b3-express",
    "easy": true,
@@ -3276,7 +3313,7 @@
   "mattiasribera/WarriorsReborn": {
    "id": "warriorsreborn",
    "easy": false,
-   "own": true
+   "own": false
   },
   "mattkuhnQAAI/sfiii-native": {
    "id": "sfiii-native",
@@ -4124,7 +4161,7 @@
   "NoahVl/Birdman64": {
    "id": "birdman64",
    "easy": false,
-   "own": true
+   "own": false
   },
   "novapowers0/BloodyRoar2Recomp": {
    "id": "bloodyroar2recomp",
@@ -4803,6 +4840,12 @@
    "easy": false,
    "own": false
   },
+  "rauwman/vector-evolved": {
+   "id": "geometry-wars-retro-evolved-2-online",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
+  },
   "ravencaio/tlou-remastered-pc": {
    "id": "tlou-remastered-pc",
    "easy": true,
@@ -5276,11 +5319,23 @@
    "own": true,
    "since": "2026-11-26"
   },
+  "Simon3Sarkis/killzone-hd-pc-recomp": {
+   "id": "killzone-hd-pc-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-27"
+  },
   "Simon3Sarkis/super-odyssey-pc-recomp": {
    "id": "super-odyssey-pc-recomp",
    "easy": true,
    "own": true,
    "since": "2026-11-27"
+  },
+  "Simon3Sarkis/twisted-metal-2012-pc-recomp": {
+   "id": "twisted-metal-2012-pc-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-26"
   },
   "Sinan-Karakaya/DQ8-Recompiled": {
    "id": "dq8-recompiled",
