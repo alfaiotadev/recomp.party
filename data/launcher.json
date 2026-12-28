@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:58:47.877Z",
+ "generatedAt": "2026-12-28T22:43:18.058Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -1625,7 +1625,7 @@
   "emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp": {
    "id": "tmnt-iv-turtles-in-time-pc-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "emurphy04/LBPPC": {
    "id": "lbppc",
@@ -3006,9 +3006,8 @@
   },
   "linkssy2/Condemned-2-Bloodshot-Bloodier-Edition": {
    "id": "condemned-2-bloodshot-bloodier-edition",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-12"
+   "easy": false,
+   "own": false
   },
   "linkssy2/Crackdown-The-Agency-Edition": {
    "id": "crackdown-the-agency-edition",
@@ -5525,7 +5524,7 @@
   "SpeedBreakerProject/speedbreaker": {
    "id": "speedbreaker",
    "easy": false,
-   "own": false
+   "own": true
   },
   "SpeedBreakerProject/speedbreaker-carbon": {
    "id": "speedbreaker-carbon",
@@ -6259,6 +6258,12 @@
    "id": "yugiohforbiddenmemoriesrecomp",
    "easy": false,
    "own": false
+  },
+  "undecuple/project-helghast": {
+   "id": "project-helghast",
+   "easy": true,
+   "own": true,
+   "since": "2026-10-28"
   },
   "Unkn0wnAli4n/TOoT-R": {
    "id": "toot-r",
