@@ -3057,6 +3057,12 @@
   tool: Longshot
   wikidata: Q119819453
   added: 2026-11-27
+- repo: STS78721/WildWinds
+  game: "The Legend of Zelda: Breath of the Wild"
+  platform: switch2
+  kind: port
+  wikidata: Q17185964
+  added: 2026-12-28
 - repo: dsi-hub/HookLink
   game: "The Legend of Zelda: Ocarina of Time"
   platform: switch2
@@ -3422,6 +3428,11 @@
   kind: recomp
   wikidata: Q2221461
   added: 2026-12-02
+- repo: GoldieLeGenie/DQV-Recompiled
+  game: "Dragon Quest V: Hand of the Heavenly Bride"
+  platform: nds
+  kind: recomp
+  added: 2026-12-28
 - repo: JonathanDC64/FFCCEOT-Recomp
   game: "Final Fantasy Crystal Chronicles: Echoes of Time"
   platform: nds
@@ -3952,6 +3963,14 @@
   based_on: [gibletto/mvc2-naomi-dc]
   wikidata: Q383700
   added: 2026-12-27
+- repo: edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix
+  game: Metropolis Street Racer
+  platform: dc
+  kind: port
+  tool: dreamcomp
+  based_on: [cherryduck/dreamcomp]
+  wikidata: Q1431340
+  added: 2026-12-28
 - repo: Qilin1066/MetropolisStreetRacer--QilinRecomp
   game: Metropolis Street Racer
   platform: dc
@@ -4879,6 +4898,12 @@
   tool: PsyCross
   wikidata: Q939837
   added: 2026-11-16
+- repo: astromen2009/Syphon-Filter-3-pc-port
+  game: Syphon Filter 3
+  platform: ps1
+  kind: port
+  wikidata: Q692320
+  added: 2026-12-28
 - repo: FishB0nes98/Tekken3Recompiled
   game: Tekken 3
   platform: ps1
@@ -5695,6 +5720,13 @@
   tool: PS2Recomp
   wikidata: Q7460610
   added: 2026-12-02
+- repo: frangarcj/p3fes-recompiled
+  game: "Shin Megami Tensei: Persona 3 FES"
+  platform: ps2
+  kind: recomp
+  tool: PS2Recomp
+  wikidata: Q121368251
+  added: 2026-12-28
 - repo: Raikaru/Orpheus
   game: "Shin Megami Tensei: Persona 3 FES"
   platform: ps2
@@ -6220,6 +6252,12 @@
   tool: ps3recomp
   wikidata: Q107424221
   added: 2026-11-09
+- repo: Simon3Sarkis/killzone-hd-pc-recomp
+  game: Killzone HD
+  platform: ps3
+  kind: recomp
+  wikidata: Q107424221
+  added: 2026-12-28
 - repo: tekulvw/mag-recomp
   game: MAG
   platform: ps3
@@ -6368,6 +6406,12 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q2287952
   added: 2026-12-02
+- repo: Simon3Sarkis/twisted-metal-2012-pc-recomp
+  game: Twisted Metal
+  platform: ps3
+  kind: port
+  wikidata: Q2982122
+  added: 2026-12-28
 - repo: TheEvilMF/Calypso
   game: Twisted Metal (2012)
   platform: ps3
@@ -6548,6 +6592,12 @@
   kind: port
   wikidata: Q23013629
   added: 2026-11-13
+- repo: junminlee2004/GRRport
+  game: Gravity Rush Remastered
+  platform: ps4
+  kind: port
+  wikidata: Q107424188
+  added: 2026-12-28
 - repo: LucaPazienza/gravityrush_pc
   game: Gravity Rush Remastered
   platform: ps4
@@ -7620,6 +7670,12 @@
   kind: recomp
   wikidata: Q749023
   added: 2026-12-02
+- repo: Atecep/Headhunter-Redemption-PC-Port
+  game: "Headhunter: Redemption"
+  platform: xbox
+  kind: port
+  wikidata: Q5689598
+  added: 2026-12-28
 - repo: dalves408/hunter-redeemer-recomp
   game: "Hunter: The Reckoning - Redeemer"
   platform: xbox
@@ -7962,6 +8018,12 @@
   tool: XenonRecomp
   wikidata: Q3927068
   added: 2026-12-26
+- repo: DraftmanCorp/Quantum-Redshift-Recompiled
+  game: Quantum Redshift
+  platform: xbox
+  kind: recomp
+  wikidata: Q3927068
+  added: 2026-12-28
 - repo: Mortify7612/RallisportChallenge2-decomp
   game: RalliSport Challenge 2
   platform: xbox
@@ -9320,6 +9382,13 @@
   tool: ReXGlue
   wikidata: Q3281061
   added: 2026-11-11
+- repo: rauwman/vector-evolved
+  game: "Geometry Wars: Retro Evolved 2"
+  platform: x360
+  kind: port
+  tool: XenonRecomp
+  wikidata: Q5535519
+  added: 2026-12-28
 - repo: saulob/geometry-wars-retro-evolved-2-recompiled
   game: "Geometry Wars: Retro Evolved 2"
   platform: x360
@@ -9692,6 +9761,13 @@
   based_on: [RenanQueiroz/mcla-recomp]
   wikidata: Q1514674
   added: 2026-11-25
+- repo: DevZer0D4Y/MCX360-EDITION
+  game: "Minecraft: Xbox 360 Edition"
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  wikidata: Q135427390
+  added: 2026-12-28
 - repo: josiahg2502-glitch/MonopolyRecompiled
   game: Monopoly
   platform: x360
@@ -11094,6 +11170,13 @@
   kind: port
   wikidata: Q472909
   added: 2026-12-27
+- repo: isledecomp/isle-portable
+  game: LEGO Island
+  platform: pc
+  kind: port
+  based_on: [isledecomp/isle]
+  wikidata: Q4992301
+  added: 2026-12-28
 - repo: ttom795/LMS_Android
   game: LEGO Marvel Super Heroes
   platform: pc
@@ -11804,6 +11887,11 @@
   kind: port
   wikidata: Q383700
   added: 2026-11-22
+- repo: deaconblue5/GunRun
+  game: Metal Slug series
+  platform: arcade
+  kind: port
+  added: 2026-12-28
 - repo: PocketLucho/MORTALKOMBAT-RECOMP
   game: Mortal Kombat
   platform: arcade
@@ -12121,6 +12209,12 @@
   kind: tool
   based_on: [seedds/nxnative]
   added: 2026-11-19
+- repo: drakolordx7/nxrecomp
+  game: NXRecomp
+  platform: switch
+  kind: tool
+  tool: NXRecomp
+  added: 2026-12-28
 - repo: TheLostPantheon/nativ
   game: Project Nativ
   platform: vita

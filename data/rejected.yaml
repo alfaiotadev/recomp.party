@@ -1550,3 +1550,43 @@
   reason: This repository is a mod for mkw-recomp, not a standalone static
     recompilation or source port; mods are excluded per guidelines.
   date: 2026-12-27
+- repo: Azrapha3l/zebes
+  reason: Repository appears to be an early scaffold/milestone-1 groundwork for a
+    Wii recompilation with no playable release, so it is not yet a playable
+    native port for the list.
+  date: 2026-12-28
+- repo: EmperorRK/TOTK-Unbound
+  reason: README claims a native Switch recompilation with features and releases
+    not backed by credible recompilation evidence, so it appears to be a
+    fake/misleading lure rather than a legitimate playable port.
+  date: 2026-12-28
+- repo: EstebanPdN/wind-waker-3d
+  reason: The repo is a source-preview with no packaged release yet and the README
+    states there is no playable downloadable build, so it does not meet the
+    playable/release requirement.
+  date: 2026-12-28
+- repo: Project-Holon/kenon
+  reason: This is a modding/editor suite for a Black/White native port, not a
+    playable game recompilation or source port itself.
+  date: 2026-12-28
+- repo: Kaito-Shirakumo/Project-Lumen-Etherion
+  reason: Claims to be a Wii U static recompilation but is a ChatGPT/Codex-made
+    project with suspiciously generic/lure-like README elements and no credible
+    backing decompilation or recompiler evidence, so it is not a trustworthy
+    playable recomp/port.
+  date: 2026-12-28
+- repo: Louka2b/BlueOrb
+  reason: Claims to be a static recompilation of 3DS/GB Pokémon games, but the
+    small codebase and implausible feature set strongly indicate a fake/malware
+    lure rather than a genuine playable recompile.
+  date: 2026-12-28
+- repo: Tzeentchnet/MetalGearAcid-Recomp
+  reason: Repository appears to be source-only scaffolding for a PSP recompilation
+    (mostly Python/CMake and no generated game C) with no downloadable playable
+    build, so it is not a playable recomp/port release.
+  date: 2026-12-28
+- repo: LinkFarore/Fusion3DS
+  reason: This is an emulator (based on Azahar) with AOT recompilation features,
+    not a game-specific static recompilation or source port eligible for the
+    list.
+  date: 2026-12-28
