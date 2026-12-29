@@ -1988,9 +1988,10 @@
   wikidata: Q5267229
   added: 2026-12-20
 - repo: Xymifun/LegacyEX-PC
-  game: "Minecraft: Console Edition"
+  game: "Minecraft: Legacy Console Edition"
   platform: wiiu
   kind: port
+  wikidata: Q105729657
   added: 2026-12-29
 - repo: BoyClinton/Cha-Cha
   game: Monster Hunter 3 Ultimate
@@ -2371,12 +2372,6 @@
   kind: recomp
   wikidata: Q17006956
   added: 2026-10-28
-- repo: Furion-93/lamorn-archive
-  game: "Metroid Prime 4: Beyond"
-  platform: switch
-  kind: recomp
-  wikidata: Q30749509
-  added: 2026-12-29
 - repo: jaigner-hub/metroid-prime-4-recomp
   game: "Metroid Prime 4: Beyond"
   platform: switch
@@ -3196,13 +3191,6 @@
   tool: gbrecompiled
   wikidata: Q596392
   added: 2026-11-13
-- repo: etroimcasso/Kirpich
-  game: Tetris
-  platform: gb
-  kind: port
-  based_on: [RetroPlusPlus/Polyrhythm]
-  wikidata: Q3519191
-  added: 2026-12-29
 - repo: GABRIELNNK/Bigodao
   game: "Wario Land: Super Mario Land 3"
   platform: gb
@@ -9450,6 +9438,7 @@
   game: Full Auto
   platform: x360
   kind: recomp
+  wikidata: Q60649050
   added: 2026-12-29
 - repo: nikolaygorb/FuseRecomp
   game: FUSE
@@ -9722,7 +9711,7 @@
 - repo: NitroGear504-1/Iron-Man-Recomp
   game: Iron Man (2008)
   platform: x360
-  kind: port
+  kind: recomp
   tool: ReXGlue
   wikidata: Q1369354
   added: 2026-12-29
@@ -10972,7 +10961,8 @@
 - repo: phys-winner/pc_decomp_bs2
   game: BioShock 2 Classic
   platform: pc
-  kind: port
+  kind: recomp
+  wikidata: Q302839
   added: 2026-12-29
 - repo: eendor/bookworm-adventures-android-recomp
   game: Bookworm Adventures
@@ -11096,6 +11086,7 @@
   game: Daytona USA Deluxe
   platform: pc
   kind: recomp
+  wikidata: Q1326048
   added: 2026-12-29
 - repo: exsilium/3ds-d2
   game: "Diablo II: Lord of Destruction"
@@ -11790,11 +11781,6 @@
   based_on: [the-deshpande/usm_switch]
   wikidata: Q2583842
   added: 2026-12-20
-- repo: arewhyand/white-album-2-mobile-port
-  game: WHITE ALBUM 2
-  platform: pc
-  kind: port
-  added: 2026-12-29
 - repo: dorakyuraduang/whitealbum2-Android
   game: WHITE ALBUM2
   platform: pc
