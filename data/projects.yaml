@@ -1851,6 +1851,12 @@
   kind: recomp
   wikidata: Q122394838
   added: 2026-11-27
+- repo: VictorMarcinschi/ShatteredMemories
+  game: "Silent Hill: Shattered Memories"
+  platform: wii
+  kind: recomp
+  wikidata: Q1754133
+  added: 2026-12-29
 - repo: meathax/sinandpun
   game: "Sin & Punishment: Star Successor"
   platform: wii
@@ -1981,6 +1987,11 @@
   kind: recomp
   wikidata: Q5267229
   added: 2026-12-20
+- repo: Xymifun/LegacyEX-PC
+  game: "Minecraft: Console Edition"
+  platform: wiiu
+  kind: port
+  added: 2026-12-29
 - repo: BoyClinton/Cha-Cha
   game: Monster Hunter 3 Ultimate
   platform: wiiu
@@ -2360,6 +2371,12 @@
   kind: recomp
   wikidata: Q17006956
   added: 2026-10-28
+- repo: Furion-93/lamorn-archive
+  game: "Metroid Prime 4: Beyond"
+  platform: switch
+  kind: recomp
+  wikidata: Q30749509
+  added: 2026-12-29
 - repo: jaigner-hub/metroid-prime-4-recomp
   game: "Metroid Prime 4: Beyond"
   platform: switch
@@ -3179,6 +3196,13 @@
   tool: gbrecompiled
   wikidata: Q596392
   added: 2026-11-13
+- repo: etroimcasso/Kirpich
+  game: Tetris
+  platform: gb
+  kind: port
+  based_on: [RetroPlusPlus/Polyrhythm]
+  wikidata: Q3519191
+  added: 2026-12-29
 - repo: GABRIELNNK/Bigodao
   game: "Wario Land: Super Mario Land 3"
   platform: gb
@@ -3593,6 +3617,12 @@
   kind: recomp
   wikidata: Q3197316
   added: 2026-11-29
+- repo: gminustwo/polterscreen
+  game: Luigi's Mansion
+  platform: 3ds
+  kind: recomp
+  wikidata: Q984029
+  added: 2026-12-29
 - repo: Okxmir/luigis-mansion-2-recompiled
   game: Luigi's Mansion 2
   platform: 3ds
@@ -3685,6 +3715,13 @@
   kind: port
   wikidata: Q21076316
   added: 2026-12-14
+- repo: K1ngst0m/Demonica
+  game: "Shin Megami Tensei: Strange Journey Redux"
+  platform: 3ds
+  kind: port
+  based_on: [K1ngst0m/Mido]
+  wikidata: Q48937858
+  added: 2026-12-29
 - repo: gminustwo/3DNewLand
   game: Super Mario 3D Land
   platform: 3ds
@@ -3878,6 +3915,12 @@
   platform: genesis
   kind: recomp
   added: 2026-11-15
+- repo: vittau/top-gear-2-genesis-pc
+  game: Top Gear 2
+  platform: genesis
+  kind: recomp
+  wikidata: Q2549185
+  added: 2026-12-29
 - repo: crabsmack/xmen2-pc
   game: "X-Men 2: Clone Wars"
   platform: genesis
@@ -4814,6 +4857,13 @@
   based_on: [psxrecomp/psxrecomp]
   wikidata: Q6150799
   added: 2026-11-01
+- repo: verdite-project/zeptar
+  game: Shadow Tower
+  platform: ps1
+  kind: port
+  based_on: [verdite-project/shadow-tower-decomp]
+  wikidata: Q6150799
+  added: 2026-12-29
 - repo: platonovns/sh-3ds
   game: Silent Hill
   platform: ps1
@@ -5332,6 +5382,12 @@
   kind: port
   wikidata: Q2289776
   added: 2026-12-13
+- repo: mugigi/OpenFayth
+  game: Final Fantasy X
+  platform: ps2
+  kind: recomp
+  wikidata: Q223381
+  added: 2026-12-29
 - repo: Squall1904/ffx-recomp
   game: Final Fantasy X
   platform: ps2
@@ -5362,6 +5418,12 @@
   based_on: [PotatoRecomp/PS2-ELFRecomp]
   wikidata: Q2553176
   added: 2026-12-21
+- repo: almost-drowned-rat/God-of-War-Recompiled
+  game: God of War
+  platform: ps2
+  kind: recomp
+  wikidata: Q817369
+  added: 2026-12-29
 - repo: danielalves96/gow-pc-port
   game: God of War
   platform: ps2
@@ -5943,6 +6005,14 @@
   kind: recomp
   wikidata: Q4052993
   added: 2026-11-17
+- repo: Mcm190/WildArms3Recomp
+  game: Wild Arms 3
+  platform: ps2
+  kind: recomp
+  tool: ps2-native-recomp
+  based_on: [exoteric33/ps2-native-recomp]
+  wikidata: Q2058722
+  added: 2026-12-29
 - repo: BigDaddyJRich/hctp-recomp
   game: WWE SmackDown! Here Comes the Pain
   platform: ps2
@@ -6349,6 +6419,12 @@
   based_on: [sp00nznet/ps3recomp]
   wikidata: Q370549
   added: 2026-12-16
+- repo: Simon3Sarkis/resistance-fall-of-man-pc-recomp
+  game: "Resistance: Fall of Man"
+  platform: ps3
+  kind: recomp
+  wikidata: Q370549
+  added: 2026-12-29
 - repo: Qilin1066/RidgeRacer7--QilinRecomp
   game: Ridge Racer 7
   platform: ps3
@@ -7991,6 +8067,13 @@
   kind: recomp
   wikidata: Q715292
   added: 2026-10-31
+- repo: jeremybris/WarriorWithin-Recompiled
+  game: "Prince of Persia: Warrior Within"
+  platform: xbox
+  kind: recomp
+  tool: Xbox XBE Recomp
+  wikidata: Q743155
+  added: 2026-12-29
 - repo: hk21x/pgr1-recomp
   game: Project Gotham Racing
   platform: xbox
@@ -8126,6 +8209,12 @@
   based_on: [TGP482/XboxXBE-Recomp]
   wikidata: Q878492
   added: 2026-10-28
+- repo: fthomys/heros-tail-recompiled
+  game: "Spyro: A Hero's Tail"
+  platform: xbox
+  kind: recomp
+  wikidata: Q943546
+  added: 2026-12-29
 - repo: Starkka15/spyro-aht-pc
   game: "Spyro: A Hero's Tail"
   platform: xbox
@@ -9174,6 +9263,13 @@
   tool: ReXGlue
   wikidata: Q984024
   added: 2026-11-14
+- repo: DraftmanCorp/Fairytale-Fights-Recompiled
+  game: Fairytale Fights
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1393464
+  added: 2026-12-29
 - repo: bassobr/Far-Cry-Instincts-Predator-Recomp
   game: Far Cry Instincts Predator
   platform: x360
@@ -9283,6 +9379,13 @@
   tool: ReXGlue
   wikidata: Q17156024
   added: 2026-10-31
+- repo: santiagax99/fh2-recompiled-nx
+  game: Forza Horizon 2
+  platform: x360
+  kind: recomp
+  based_on: [Gabrick75/fh2-recompiled, KazekiKitten/fh1-nx]
+  wikidata: Q17156024
+  added: 2026-12-29
 - repo: 0herculabs/hl360-Forza2
   game: Forza Motorsport 2
   platform: x360
@@ -9343,6 +9446,11 @@
   kind: recomp
   wikidata: Q81841
   added: 2026-12-02
+- repo: BlashtedPC/Full-Auto-Xbox-360-Recompilation
+  game: Full Auto
+  platform: x360
+  kind: recomp
+  added: 2026-12-29
 - repo: nikolaygorb/FuseRecomp
   game: FUSE
   platform: x360
@@ -9611,6 +9719,13 @@
   tool: XenonRecomp
   wikidata: Q2564619
   added: 2026-11-12
+- repo: NitroGear504-1/Iron-Man-Recomp
+  game: Iron Man (2008)
+  platform: x360
+  kind: port
+  tool: ReXGlue
+  wikidata: Q1369354
+  added: 2026-12-29
 - repo: saulob/iron-man-2-recompiled
   game: Iron Man 2
   platform: x360
@@ -10591,6 +10706,13 @@
   kind: recomp
   wikidata: Q1620251
   added: 2026-10-28
+- repo: itsv1eds/watchdogs-nx
+  game: Watch Dogs
+  platform: x360
+  kind: recomp
+  tool: ReXGlue
+  wikidata: Q1371726
+  added: 2026-12-29
 - repo: nikolaygorb/WetRecomp
   game: Wet
   platform: x360
@@ -10847,6 +10969,11 @@
   kind: recomp
   wikidata: Q57270
   added: 2026-11-24
+- repo: phys-winner/pc_decomp_bs2
+  game: BioShock 2 Classic
+  platform: pc
+  kind: port
+  added: 2026-12-29
 - repo: eendor/bookworm-adventures-android-recomp
   game: Bookworm Adventures
   platform: pc
@@ -10965,6 +11092,11 @@
   tool: x86recomp
   wikidata: Q131905970
   added: 2026-11-22
+- repo: MDashK/Daytona-USA-Deluxe-Recomp
+  game: Daytona USA Deluxe
+  platform: pc
+  kind: recomp
+  added: 2026-12-29
 - repo: exsilium/3ds-d2
   game: "Diablo II: Lord of Destruction"
   platform: pc
@@ -11445,6 +11577,12 @@
   based_on: [cutarev/sh3-nx]
   wikidata: Q837338
   added: 2026-12-25
+- repo: prasys/te-taone-3000
+  game: SimCity 3000 Unlimited
+  platform: pc
+  kind: recomp
+  wikidata: Q122189904
+  added: 2026-12-29
 - repo: cosmo-jar/Singularity-recompiled
   game: Singularity
   platform: pc
@@ -11652,6 +11790,11 @@
   based_on: [the-deshpande/usm_switch]
   wikidata: Q2583842
   added: 2026-12-20
+- repo: arewhyand/white-album-2-mobile-port
+  game: WHITE ALBUM 2
+  platform: pc
+  kind: port
+  added: 2026-12-29
 - repo: dorakyuraduang/whitealbum2-Android
   game: WHITE ALBUM2
   platform: pc
@@ -11754,6 +11897,12 @@
   tool: Dynarmic
   wikidata: Q13361405
   added: 2026-11-29
+- repo: jeffboiardee/Lenneth-Recomp
+  game: "Valkyrie Profile: Lenneth"
+  platform: android
+  kind: recomp
+  wikidata: Q60098859
+  added: 2026-12-29
 
 # --- iOS -------------------------------------------------------------------------
 - repo: YuriDrak/mikuflick-recomp
