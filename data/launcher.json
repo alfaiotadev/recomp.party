@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:22:14.033Z",
+ "generatedAt": "2026-12-29T20:11:34.510Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -342,7 +342,7 @@
   "alondero/worlddriverchampionship-recomp": {
    "id": "worlddriverchampionship-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "AmarilloNL/ssx-recomp": {
    "id": "ssx-recomp",
@@ -1118,8 +1118,9 @@
   },
   "dalves408/mvsc2-recomp": {
    "id": "mvsc2-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-29"
   },
   "dalves408/nhlhitz2003recomp": {
    "id": "nhlhitz2003recomp",
@@ -2167,7 +2168,7 @@
   "Harold0777/eagle_five_recomp": {
    "id": "eagle-five-recomp",
    "easy": false,
-   "own": true
+   "own": false
   },
   "HarvestMoon64Recomp/HarvestMoon64Recomp": {
    "id": "harvestmoon64recomp",
@@ -2748,6 +2749,12 @@
    "id": "gr2port",
    "easy": false,
    "own": true
+  },
+  "junminlee2004/GRRport": {
+   "id": "grrport",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-29"
   },
   "jyjubileu/PS2Native-Maximo-Recomp": {
    "id": "ps2native-maximo-recomp",
