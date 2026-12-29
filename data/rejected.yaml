@@ -1590,3 +1590,20 @@
     not a game-specific static recompilation or source port eligible for the
     list.
   date: 2026-12-28
+- repo: etroimcasso/Kirpich
+  reason: A from-scratch native reimplementation of Game Boy Tetris on the
+    Polyrhythm engine (game logic is hand-written C++, the ROM is used only to
+    extract assets), not a static recompilation or decomp-based port of the
+    original game code.
+  date: 2026-12-29
+- repo: arewhyand/white-album-2-mobile-port
+  reason: A mobile UI re-skin built on top of the already-listed
+    dorakyuraduang/whitealbum2-Android port (and galhack's iOS work), i.e. a
+    derivative of an existing listed port rather than an independent port.
+  date: 2026-12-29
+- repo: Furion-93/lamorn-archive
+  reason: Implausible "decompilation + PC port" of the brand-new first-party
+    Switch game Metroid Prime 4: Beyond on a throwaway account, with an
+    obfuscated repo name and AI-generated README; not a trustworthy playable
+    recomp.
+  date: 2026-12-29
